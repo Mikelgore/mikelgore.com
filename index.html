@@ -985,71 +985,436 @@
 
 <script>
 var BOOKS = [
-  {t:"The Kill Chain", c:"war", b:"From a former senior advisor to Senator John McCain: an urgent wake-up call about how new technologies are threatening America's military might.", take:"read this if…"},
-  {t:"Project Maven", c:"war", b:"The dramatic story of the secretive decade-long Pentagon campaign to bring AI-powered targeting systems onto the battlefield.", take:"the chapter that matters is…"},
-  {t:"Unit X", c:"war", b:"Shortlisted for the 2024 Financial Times Business Book of the Year — how technology will change the future of warfare.", take:"what it changed in my thinking…"},
-  {t:"On Character", c:"war", b:"Reflections on character and who we choose to be, from the bestselling author of Team of Teams. “How to measure a life?”", take:"read this if…"},
-  {t:"Rewired", a:"McKinsey — second edition", c:"agents", b:"Five experienced McKinsey leaders update their widely read guide to planning and implementing AI transformations, start to finish.", take:"the chapter that matters is…"},
-  {t:"AI Native", a:"Kai-Fu Lee", c:"agents", b:"A sweeping roadmap for business leaders in the AI age, when every organization must rethink how it operates, competes, and creates value.", take:"what it changed in my thinking…"},
-  {t:"Building Applications with AI Agents", c:"agents", b:"As models grow more capable, a new design pattern has emerged: AI agents, combining tools, knowledge, memory, and learning.", take:"read this if…"},
-  {t:"AI Agents in Action", c:"agents", b:"A proven framework for developing practical agents that handle real-world business and personal tasks.", take:"the chapter that matters is…"},
-  {t:"Agentic Artificial Intelligence", c:"agents", b:"A practical, non-technical guide for business leaders and curious minds — agentic AI without the hype or the jargon.", take:"what it changed in my thinking…"},
-  {t:"The Human-Agent Orchestrator", c:"agents", b:"The bottleneck in AI transformation is no longer the technology — it is the management layer. Companies achieving outsized gains aren't using radically better models; they are managing hybrid human-agent teams differently. “Stop clicking, start conducting.”", report:["We are the last generation to manage only humans. The next will manage hybrid teams of humans and AI agents. Most leaders are not ready.","Human-Agent Orchestration is that layer: a new discipline for designing, directing, and scaling work across humans and AI agents. Built from four years of research across 432 organizations and hard lessons learned in the field.","Not how to build AI agents. How to lead them. Old leadership controlled the work. New leadership designs the system that produces it. Stop clicking. Start conducting."]},
-  {t:"Master Ollama: The Speed Playbook", c:"craft", b:"You installed Ollama. Pulled a model. Thirteen minutes later, you got a response. Local AI was supposed to give you speed…", take:"the chapter that matters is…"},
-  {t:"n8n Book for Beginners", c:"craft", b:"Automate. Innovate. Build agentic workflows with n8n — tools that work for you instead of making you work harder.", take:"what it changed in my thinking…"},
-  {t:"Vibe Coding", c:"craft", b:"GenAI is fundamentally changing software development. Programmers no longer need to toil over code and syntax.", take:"read this if…"},
-  {t:"AI Engineering", c:"craft", b:"Lowered barriers to building AI products, and the model-as-a-service approach that turned AI into a powerful development tool.", take:"the chapter that matters is…"},
-  {t:"AI and Machine Learning for Coders", a:"Laurence Moroney", c:"craft", b:"A hands-on, code-first approach for programmers moving into AI — build confidence while you learn the key topics.", take:"what it changed in my thinking…"},
-  {t:"Learning DevSecOps", a:"Steve Suehring", c:"craft", b:"How organizations maintain 24-7 internet-scale operations — and integrate security while deploying new features.", take:"read this if…"},
-  {t:"Ansible for DevOps", c:"craft", b:"A practical, step-by-step guide to using Ansible for DevOps automation, from beginner to intermediate.", take:"the chapter that matters is…"},
-  {t:"Azure AI Engineer Associate (AI-102) Study Guide", c:"craft", b:"With Microsoft Azure leading the pack in AI services, demand for AI skills is higher than ever.", take:"what it changed in my thinking…"},
-  {t:"The Essential Drucker", a:"Peter F. Drucker", c:"mgmt", b:"Father of modern management, social commentator, and preeminent business philosopher — sixty years of analyzing economics and society.", take:"read this if…"},
-  {t:"Managing Oneself", a:"Peter F. Drucker", c:"mgmt", b:"Today's successful careers are not planned out in advance. Take responsibility for managing your future, in and out of the office.", take:"the chapter that matters is…"},
-  {t:"Theory of the Business", a:"Peter F. Drucker", c:"mgmt", b:"Drawn from Drucker's long business, consulting, and writing career.", take:"what it changed in my thinking…"},
-  {t:"Deming's Journey to Profound Knowledge", c:"mgmt", b:"From the birth of modern industry to winning WWII to Japan's Economic Miracle — W. Edwards Deming and quality management.", take:"read this if…"},
-  {t:"Leaders Eat Last", a:"Simon Sinek", c:"mgmt", b:"The New York Times bestseller by the author of Start With Why, with an expanded chapter on leading millennials.", take:"the chapter that matters is…"},
-  {t:"Process Improvement Specialist and Artificial Intelligence", c:"mgmt", b:"See how work actually moves, identify friction without blaming people, use evidence before opinion — and apply AI without handing judgment to the tool.", take:"what it changed in my thinking…"},
-  {t:"Output to Outcome", c:"mgmt", b:"In the Age of AI, the constraint has shifted from producing outputs to delivering outcomes.", take:"read this if…"},
-  {t:"Hyperadaptive", c:"mgmt", b:"This isn't another book about AI technology. It's about the organizational evolution that AI demands.", take:"the chapter that matters is…"},
-  {t:"Progressive Delivery", c:"mgmt", b:"Knocking down the wall between software users and software makers: how do you know you're delivering the right thing to the right person at the right time?", take:"what it changed in my thinking…"},
-  {t:"The Systems Thinker: Analytical Skills", c:"mgmt", b:"Raise the level of your mental performance: the logical structure of good and bad reasoning, evidence, and common fallacies.", take:"read this if…"},
-  {t:"The Infinity Machine", c:"agents", b:"A landmark reckoning, based on unprecedented access, with one of the defining companies of the AI era.", take:"the chapter that matters is…"},
-  {t:"Irreplaceable", c:"agents", b:"Boost your career using AI without losing your job to automation — and avoid the “AI Obesity” trap.", take:"what it changed in my thinking…"},
-  {t:"Generative AI in Practice", c:"agents", b:"Generative AI is rewriting the rulebook — industrial design, writing code, synthetic voices, composing music, genetic breakthroughs.", take:"read this if…"},
-  {t:"Intelligent Automation", c:"agents", b:"The first reference book on intelligent automation, also called hyperautomation.", take:"the chapter that matters is…"},
-  {t:"Understanding Artificial Intelligence: Of Minds and Machines", a:"Patrick Grim", c:"agents", b:"A philosopher traces AI from ancient legends to the neural networks behind today's breakthroughs.", take:"what it changed in my thinking…"},
-  {t:"A World Without Work", c:"mgmt", b:"An Oxford economist's patient, authoritative look at what automation means for work.", take:"read this if…"},
-  {t:"The Singularity Is Nearer", c:"agents", b:"The successor to The Singularity Is Near explores how technology will transform the human race in the decades to come.", take:"the chapter that matters is…"},
-  {t:"The Geek Way", a:"Andrew McAfee", c:"mgmt", b:"The radical mindset that drives extraordinary results — success driven by four behavioral norms: speed, ownership, science, and openness.", report:["The Geek Way = Speed + Ownership + Science + Openness. A cultural operating system for thriving in uncertainty.","Some of the highlights from the book are thought provoking, and bitter lessons to take in. There is a great deal of knowledge and wisdom to be taken away from this book. Andrew is a great writer and very intelligent thinker."]},
-  {t:"Wiring the Winning Organization", a:"Gene Kim & Steven J. Spear", c:"mgmt", b:"Why some organizations consistently outperform their peers — closing the gap between goals and real-world results through simplification, slowification, and amplification.", report:["Slowification makes problem-solving easier. Simplification makes the problems themselves easier to solve. Amplification makes it more obvious when there are problems.","The systematic application of slowification, simplification, and amplification mechanisms reduces the distractions of figuring out how to fit into the larger enterprise and makes it quicker and easier to solve practical problems."]},
-  {t:"The High-Velocity Edge", a:"Steven Spear — second edition", c:"mgmt", b:"How the best organizations outperform in cost, speed, innovation, and service — systemizing innovation into a reliable, everyday capability.", take:"read this if…"},
-  {t:"Unbundling the Enterprise", a:"Stephen Fishman & Matt McLarty", c:"mgmt", b:"APIs, optionality, and the science of happy accidents — unbundle a company's functions into reusable digital building blocks that recombine to seize new opportunities.", report:["The project ahead is about tearing down those walls and “unbundling” the value trapped inside.","We are moving toward a paradigm where we stop being operators of specific software and start being commanders of a unified capability. Instead of going to the tool, we bring the tool's specific “value currency” into a single, custom-designed interface.","This is the shift from managing tools to mastering the mission."]},
-  {t:"Flow Engineering", a:"Steve Pereira & Andrew Davis", c:"mgmt", b:"From value stream mapping to effective action — five key maps, fast-paced workshops, and “flow conversations” that surface tangled dependencies and unspoken assumptions.", take:"the chapter that matters is…"},
-  {t:"Accelerate", a:"Nicole Forsgren, Jez Humble & Gene Kim", c:"craft", b:"Building and scaling high-performing technology organizations — four years of research proving software delivery performance is a key differentiator for any business.", take:"what it changed in my thinking…"},
-  {t:"Team Topologies", a:"Matthew Skelton & Manuel Pais", c:"mgmt", b:"Organizing business and technology teams for fast flow — four fundamental team types and three interaction patterns.", take:"read this if…"},
-  {t:"The Whole Brain Business Book", a:"second edition", c:"mgmt", b:"Unlocking whole-brain thinking in organizations, teams, and individuals — the Herrmann Brain Dominance Instrument and four thinking quadrants: analytical, practical, relational, experimental.", take:"the chapter that matters is…"},
-  {t:"Project Zero Trust", a:"George Finney", c:"craft", b:"A story about aligning security and the business — John Kindervag's 5-step Zero Trust methodology told through a fictional breach.", take:"what it changed in my thinking…"},
-  {t:"A Seat at the Table", a:"Mark Schwartz", c:"mgmt", b:"IT leadership in the age of agility — IT as an integral part of the value-creation engine, not a service desk.", take:"read this if…"},
-  {t:"The Goal", a:"Eliyahu Goldratt — 30th anniversary edition", c:"mgmt", b:"The business novel behind the Theory of Constraints: a plant manager with 90 days to turn around a failing factory, learning to find and manage bottlenecks.", take:"the chapter that matters is…"},
-  {t:"Learning Agile", c:"craft", b:"Understanding Scrum, XP, Lean, and Kanban — grounded in agile's underlying principles, then four well-used methods compared.", take:"what it changed in my thinking…"},
-  {t:"The DevOps Handbook", a:"second edition", c:"craft", b:"The practical framework behind The Phoenix Project — the Three Ways: flow, feedback, and continual learning and experimentation.", take:"read this if…"},
-  {t:"The Unicorn Project", a:"Gene Kim", c:"craft", b:"The Phoenix Project from the developer's side: Maxine, exiled to the troubled project, finds the Coalition of the Willing and the Five Ideals.", take:"the chapter that matters is…"},
-  {t:"The Phoenix Project", c:"craft", b:"The book that started the movement — an IT manager promoted into chaos learns to see IT work as a manufacturing plant, through DevOps and the Theory of Constraints.", take:"what it changed in my thinking…"},
-  {t:"Nexus", a:"Yuval Noah Harari — 2024", c:"agents", b:"A brief history of information networks from the Stone Age to AI.", take:"Connection over truth: information's primary role is to link people into networks, and those networks often prioritize social order and shared fictions over objective reality. AI is not a passive tool — it is an autonomous agent.", takeLabel:"My take — from my Education notes"},
-  {t:"21 Lessons for the 21st Century", a:"Yuval Noah Harari — 2018", c:"agents", b:"Harari on the century ahead: biotech fused with infotech, post-truth, and the collapse of the liberal story.", take:"The most important skill is no longer specific technical knowledge, but the ability to learn, unlearn, and maintain emotional balance throughout constant change.", takeLabel:"My take — from my Education notes"},
-  {t:"Homo Deus", a:"Yuval Noah Harari — 2017", c:"agents", b:"A brief history of tomorrow — the new human agenda of immortality, happiness, and divinity.", take:"Intelligence and consciousness are decoupling: AI is creating highly intelligent non-conscious systems that can outperform humans in tasks from driving to medical diagnosis.", takeLabel:"My take — from my Education notes"},
-  {t:"Sapiens", a:"Yuval Noah Harari — 2015", c:"agents", b:"A brief history of humankind — how shared fictions let Sapiens cooperate in numbers no other animal can match.", take:"The Cognitive Revolution let us communicate about things that don't exist — religion, money, laws, nations — and that shared imagination is the bedrock of civilization.", takeLabel:"My take — from my Education notes"},
-  {t:"Quantum Supremacy", c:"agents", b:"The quantum computer revolution will change everything.", take:"read this if…"},
-  {t:"The Coming Wave", c:"agents", b:"AI, power, and our future.", take:"the chapter that matters is…"},
-  {t:"Ghost Fleet", c:"war", b:"A novel of the next world war.", take:"what it changed in my thinking…"},
-  {t:"Human Compatible", c:"agents", b:"Artificial intelligence and the problem of control.", take:"read this if…"},
-  {t:"AI 2041", c:"agents", b:"Ten visions for our future.", take:"the chapter that matters is…"},
-  {t:"Life 3.0", c:"agents", b:"Being human in the age of artificial intelligence.", take:"what it changed in my thinking…"},
-  {t:"Age of Invisible Machines", c:"agents", b:"A practical guide to a hyper-automated ecosystem.", take:"read this if…"},
-  {t:"Thinking, Fast and Slow", a:"Daniel Kahneman", c:"mgmt", b:"Two systems drive the way we think: System One is fast, intuitive, and emotional; System Two is slower, more deliberative, and more logical.", take:"the chapter that matters is…"},
-  {t:"Team of Teams", c:"war", b:"New rules of engagement for a complex world.", take:"what it changed in my thinking…"},
-  {t:"Psycho-Cybernetics", a:"updated and expanded", c:"mgmt", b:"From the Psychology and Management shelf on Education — Kahneman's theory has since been used to assist in designing a new kind of AI model.", take:"read this if…"}
-
+  {
+    "t": "The Kill Chain",
+    "c": "war",
+    "b": "From a former senior advisor to Senator John McCain: an urgent wake-up call about how new technologies are threatening America's military might.",
+    "take": "read this if…"
+  },
+  {
+    "t": "Project Maven",
+    "c": "war",
+    "b": "The dramatic story of the secretive decade-long Pentagon campaign to bring AI-powered targeting systems onto the battlefield.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "Unit X",
+    "c": "war",
+    "b": "Shortlisted for the 2024 Financial Times Business Book of the Year — how technology will change the future of warfare.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "On Character",
+    "c": "war",
+    "b": "Reflections on character and who we choose to be, from the bestselling author of Team of Teams. “How to measure a life?”",
+    "take": "read this if…"
+  },
+  {
+    "t": "Rewired",
+    "a": "McKinsey — second edition",
+    "c": "agents",
+    "b": "Five experienced McKinsey leaders update their widely read guide to planning and implementing AI transformations, start to finish.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "AI Native",
+    "a": "Kai-Fu Lee",
+    "c": "agents",
+    "b": "A sweeping roadmap for business leaders in the AI age, when every organization must rethink how it operates, competes, and creates value.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "Building Applications with AI Agents",
+    "c": "agents",
+    "b": "As models grow more capable, a new design pattern has emerged: AI agents, combining tools, knowledge, memory, and learning.",
+    "take": "read this if…"
+  },
+  {
+    "t": "AI Agents in Action",
+    "c": "agents",
+    "b": "A proven framework for developing practical agents that handle real-world business and personal tasks.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "Agentic Artificial Intelligence",
+    "c": "agents",
+    "b": "A practical, non-technical guide for business leaders and curious minds — agentic AI without the hype or the jargon.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "The Human-Agent Orchestrator",
+    "c": "agents",
+    "b": "The bottleneck in AI transformation is no longer the technology — it is the management layer. Companies achieving outsized gains aren't using radically better models; they are managing hybrid human-agent teams differently. “Stop clicking, start conducting.”",
+    "report": [
+      "We are the last generation to manage only humans. The next will manage hybrid teams of humans and AI agents. Most leaders are not ready.",
+      "Human-Agent Orchestration is that layer: a new discipline for designing, directing, and scaling work across humans and AI agents. Built from four years of research across 432 organizations and hard lessons learned in the field.",
+      "Not how to build AI agents. How to lead them. Old leadership controlled the work. New leadership designs the system that produces it. Stop clicking. Start conducting."
+    ]
+  },
+  {
+    "t": "Master Ollama: The Speed Playbook",
+    "c": "craft",
+    "b": "You installed Ollama. Pulled a model. Thirteen minutes later, you got a response. Local AI was supposed to give you speed…",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "n8n Book for Beginners",
+    "c": "craft",
+    "b": "Automate. Innovate. Build agentic workflows with n8n — tools that work for you instead of making you work harder.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "Vibe Coding",
+    "c": "craft",
+    "b": "GenAI is fundamentally changing software development. Programmers no longer need to toil over code and syntax.",
+    "take": "read this if…"
+  },
+  {
+    "t": "AI Engineering",
+    "c": "craft",
+    "b": "Lowered barriers to building AI products, and the model-as-a-service approach that turned AI into a powerful development tool.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "AI and Machine Learning for Coders",
+    "a": "Laurence Moroney",
+    "c": "craft",
+    "b": "A hands-on, code-first approach for programmers moving into AI — build confidence while you learn the key topics.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "Learning DevSecOps",
+    "a": "Steve Suehring",
+    "c": "craft",
+    "b": "How organizations maintain 24-7 internet-scale operations — and integrate security while deploying new features.",
+    "take": "read this if…"
+  },
+  {
+    "t": "Ansible for DevOps",
+    "c": "craft",
+    "b": "A practical, step-by-step guide to using Ansible for DevOps automation, from beginner to intermediate.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "Azure AI Engineer Associate (AI-102) Study Guide",
+    "c": "craft",
+    "b": "With Microsoft Azure leading the pack in AI services, demand for AI skills is higher than ever.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "The Essential Drucker",
+    "a": "Peter F. Drucker",
+    "c": "mgmt",
+    "b": "Father of modern management, social commentator, and preeminent business philosopher — sixty years of analyzing economics and society.",
+    "take": "read this if…"
+  },
+  {
+    "t": "Managing Oneself",
+    "a": "Peter F. Drucker",
+    "c": "mgmt",
+    "b": "Today's successful careers are not planned out in advance. Take responsibility for managing your future, in and out of the office.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "Theory of the Business",
+    "a": "Peter F. Drucker",
+    "c": "mgmt",
+    "b": "Drawn from Drucker's long business, consulting, and writing career.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "Deming's Journey to Profound Knowledge",
+    "c": "mgmt",
+    "b": "From the birth of modern industry to winning WWII to Japan's Economic Miracle — W. Edwards Deming and quality management.",
+    "take": "read this if…"
+  },
+  {
+    "t": "Leaders Eat Last",
+    "a": "Simon Sinek",
+    "c": "mgmt",
+    "b": "The New York Times bestseller by the author of Start With Why, with an expanded chapter on leading millennials.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "Process Improvement Specialist and Artificial Intelligence",
+    "c": "mgmt",
+    "b": "See how work actually moves, identify friction without blaming people, use evidence before opinion — and apply AI without handing judgment to the tool.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "Output to Outcome",
+    "c": "mgmt",
+    "b": "In the Age of AI, the constraint has shifted from producing outputs to delivering outcomes.",
+    "take": "read this if…"
+  },
+  {
+    "t": "Hyperadaptive",
+    "c": "mgmt",
+    "b": "This isn't another book about AI technology. It's about the organizational evolution that AI demands.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "Progressive Delivery",
+    "c": "mgmt",
+    "b": "Knocking down the wall between software users and software makers: how do you know you're delivering the right thing to the right person at the right time?",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "The Systems Thinker: Analytical Skills",
+    "c": "mgmt",
+    "b": "Raise the level of your mental performance: the logical structure of good and bad reasoning, evidence, and common fallacies.",
+    "take": "read this if…"
+  },
+  {
+    "t": "The Infinity Machine",
+    "c": "agents",
+    "b": "A landmark reckoning, based on unprecedented access, with one of the defining companies of the AI era.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "Irreplaceable",
+    "c": "agents",
+    "b": "Boost your career using AI without losing your job to automation — and avoid the “AI Obesity” trap.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "Generative AI in Practice",
+    "c": "agents",
+    "b": "Generative AI is rewriting the rulebook — industrial design, writing code, synthetic voices, composing music, genetic breakthroughs.",
+    "take": "read this if…"
+  },
+  {
+    "t": "Intelligent Automation",
+    "c": "agents",
+    "b": "The first reference book on intelligent automation, also called hyperautomation.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "Understanding Artificial Intelligence: Of Minds and Machines",
+    "a": "Patrick Grim",
+    "c": "agents",
+    "b": "A philosopher traces AI from ancient legends to the neural networks behind today's breakthroughs.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "A World Without Work",
+    "c": "mgmt",
+    "b": "An Oxford economist's patient, authoritative look at what automation means for work.",
+    "take": "read this if…"
+  },
+  {
+    "t": "The Singularity Is Nearer",
+    "c": "agents",
+    "b": "The successor to The Singularity Is Near explores how technology will transform the human race in the decades to come.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "The Geek Way",
+    "a": "Andrew McAfee",
+    "c": "mgmt",
+    "b": "The radical mindset that drives extraordinary results — success driven by four behavioral norms: speed, ownership, science, and openness.",
+    "report": [
+      "The Geek Way = Speed + Ownership + Science + Openness. A cultural operating system for thriving in uncertainty.",
+      "Some of the highlights from the book are thought provoking, and bitter lessons to take in. There is a great deal of knowledge and wisdom to be taken away from this book. Andrew is a great writer and very intelligent thinker."
+    ]
+  },
+  {
+    "t": "Wiring the Winning Organization",
+    "a": "Gene Kim & Steven J. Spear",
+    "c": "mgmt",
+    "b": "Why some organizations consistently outperform their peers — closing the gap between goals and real-world results through simplification, slowification, and amplification.",
+    "report": [
+      "Slowification makes problem-solving easier. Simplification makes the problems themselves easier to solve. Amplification makes it more obvious when there are problems.",
+      "The systematic application of slowification, simplification, and amplification mechanisms reduces the distractions of figuring out how to fit into the larger enterprise and makes it quicker and easier to solve practical problems."
+    ]
+  },
+  {
+    "t": "The High-Velocity Edge",
+    "a": "Steven Spear — second edition",
+    "c": "mgmt",
+    "b": "How the best organizations outperform in cost, speed, innovation, and service — systemizing innovation into a reliable, everyday capability.",
+    "take": "read this if…"
+  },
+  {
+    "t": "Unbundling the Enterprise",
+    "a": "Stephen Fishman & Matt McLarty",
+    "c": "mgmt",
+    "b": "APIs, optionality, and the science of happy accidents — unbundle a company's functions into reusable digital building blocks that recombine to seize new opportunities.",
+    "report": [
+      "The project ahead is about tearing down those walls and “unbundling” the value trapped inside.",
+      "We are moving toward a paradigm where we stop being operators of specific software and start being commanders of a unified capability. Instead of going to the tool, we bring the tool's specific “value currency” into a single, custom-designed interface.",
+      "This is the shift from managing tools to mastering the mission."
+    ]
+  },
+  {
+    "t": "Flow Engineering",
+    "a": "Steve Pereira & Andrew Davis",
+    "c": "mgmt",
+    "b": "From value stream mapping to effective action — five key maps, fast-paced workshops, and “flow conversations” that surface tangled dependencies and unspoken assumptions.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "Accelerate",
+    "a": "Nicole Forsgren, Jez Humble & Gene Kim",
+    "c": "craft",
+    "b": "Building and scaling high-performing technology organizations — four years of research proving software delivery performance is a key differentiator for any business.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "Team Topologies",
+    "a": "Matthew Skelton & Manuel Pais",
+    "c": "mgmt",
+    "b": "Organizing business and technology teams for fast flow — four fundamental team types and three interaction patterns.",
+    "take": "read this if…"
+  },
+  {
+    "t": "The Whole Brain Business Book",
+    "a": "second edition",
+    "c": "mgmt",
+    "b": "Unlocking whole-brain thinking in organizations, teams, and individuals — the Herrmann Brain Dominance Instrument and four thinking quadrants: analytical, practical, relational, experimental.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "Project Zero Trust",
+    "a": "George Finney",
+    "c": "craft",
+    "b": "A story about aligning security and the business — John Kindervag's 5-step Zero Trust methodology told through a fictional breach.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "A Seat at the Table",
+    "a": "Mark Schwartz",
+    "c": "mgmt",
+    "b": "IT leadership in the age of agility — IT as an integral part of the value-creation engine, not a service desk.",
+    "take": "read this if…"
+  },
+  {
+    "t": "The Goal",
+    "a": "Eliyahu Goldratt — 30th anniversary edition",
+    "c": "mgmt",
+    "b": "The business novel behind the Theory of Constraints: a plant manager with 90 days to turn around a failing factory, learning to find and manage bottlenecks.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "Learning Agile",
+    "c": "craft",
+    "b": "Understanding Scrum, XP, Lean, and Kanban — grounded in agile's underlying principles, then four well-used methods compared.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "The DevOps Handbook",
+    "a": "second edition",
+    "c": "craft",
+    "b": "The practical framework behind The Phoenix Project — the Three Ways: flow, feedback, and continual learning and experimentation.",
+    "take": "read this if…"
+  },
+  {
+    "t": "The Unicorn Project",
+    "a": "Gene Kim",
+    "c": "craft",
+    "b": "The Phoenix Project from the developer's side: Maxine, exiled to the troubled project, finds the Coalition of the Willing and the Five Ideals.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "The Phoenix Project",
+    "c": "craft",
+    "b": "The book that started the movement — an IT manager promoted into chaos learns to see IT work as a manufacturing plant, through DevOps and the Theory of Constraints.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "Nexus",
+    "a": "Yuval Noah Harari — 2024",
+    "c": "agents",
+    "b": "A brief history of information networks from the Stone Age to AI.",
+    "take": "Connection over truth: information's primary role is to link people into networks, and those networks often prioritize social order and shared fictions over objective reality. AI is not a passive tool — it is an autonomous agent.",
+    "takeLabel": "My take — from my Education notes"
+  },
+  {
+    "t": "21 Lessons for the 21st Century",
+    "a": "Yuval Noah Harari — 2018",
+    "c": "agents",
+    "b": "Harari on the century ahead: biotech fused with infotech, post-truth, and the collapse of the liberal story.",
+    "take": "The most important skill is no longer specific technical knowledge, but the ability to learn, unlearn, and maintain emotional balance throughout constant change.",
+    "takeLabel": "My take — from my Education notes"
+  },
+  {
+    "t": "Homo Deus",
+    "a": "Yuval Noah Harari — 2017",
+    "c": "agents",
+    "b": "A brief history of tomorrow — the new human agenda of immortality, happiness, and divinity.",
+    "take": "Intelligence and consciousness are decoupling: AI is creating highly intelligent non-conscious systems that can outperform humans in tasks from driving to medical diagnosis.",
+    "takeLabel": "My take — from my Education notes"
+  },
+  {
+    "t": "Sapiens",
+    "a": "Yuval Noah Harari — 2015",
+    "c": "agents",
+    "b": "A brief history of humankind — how shared fictions let Sapiens cooperate in numbers no other animal can match.",
+    "take": "The Cognitive Revolution let us communicate about things that don't exist — religion, money, laws, nations — and that shared imagination is the bedrock of civilization.",
+    "takeLabel": "My take — from my Education notes"
+  },
+  {
+    "t": "Quantum Supremacy",
+    "c": "agents",
+    "b": "The quantum computer revolution will change everything.",
+    "take": "read this if…"
+  },
+  {
+    "t": "The Coming Wave",
+    "c": "agents",
+    "b": "AI, power, and our future.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "Ghost Fleet",
+    "c": "war",
+    "b": "A novel of the next world war.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "Human Compatible",
+    "c": "agents",
+    "b": "Artificial intelligence and the problem of control.",
+    "take": "read this if…"
+  },
+  {
+    "t": "AI 2041",
+    "c": "agents",
+    "b": "Ten visions for our future.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "Life 3.0",
+    "c": "agents",
+    "b": "Being human in the age of artificial intelligence.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "Age of Invisible Machines",
+    "c": "agents",
+    "b": "A practical guide to a hyper-automated ecosystem.",
+    "take": "read this if…"
+  },
+  {
+    "t": "Thinking, Fast and Slow",
+    "a": "Daniel Kahneman",
+    "c": "mgmt",
+    "b": "Two systems drive the way we think: System One is fast, intuitive, and emotional; System Two is slower, more deliberative, and more logical.",
+    "take": "the chapter that matters is…"
+  },
+  {
+    "t": "Team of Teams",
+    "c": "war",
+    "b": "New rules of engagement for a complex world.",
+    "take": "what it changed in my thinking…"
+  },
+  {
+    "t": "Psycho-Cybernetics",
+    "a": "updated and expanded",
+    "c": "mgmt",
+    "b": "From the Psychology and Management shelf on Education — Kahneman's theory has since been used to assist in designing a new kind of AI model.",
+    "take": "read this if…"
+  }
 ];
 
 var CATS = {war:"War & strategy", agents:"AI & agents", mgmt:"Management & systems", craft:"Craft & tools"};

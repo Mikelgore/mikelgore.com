@@ -7,3 +7,6 @@ package.json
 package-lock.json
 wrangler.jsonc
 README.md
+content
+templates
+scripts
