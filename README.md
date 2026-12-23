@@ -19,3 +19,5 @@ Backend: `test-repo`, in-memory only, preloaded with the real content files by `
 ## Editing without the CMS
 
 Edit the content files or the template, run the build script, check `git status`, commit, and push. Pushing to `main` publishes through Cloudflare Workers Builds.
+
+Preview branch: Decap admin prototype. Saves are in-memory only until GitHub OAuth is configured.
