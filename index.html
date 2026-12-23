@@ -1,0 +1,1214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238a2b3b'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-style='italic' font-size='38' fill='%23fcfcfa' text-anchor='middle'%3Ef%3C/text%3E%3C/svg%3E" />
+<meta name="description" content="folie à millions — the commonplace book of Mikel Gore: five Socratic questions, projects, a 64-book shelf, and workshop notes on cybersecurity, Layers, OSCAL, RMF/CSRMC, and AI/ML." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="folie à millions" />
+<meta property="og:title" content="folie à millions — Mikel Gore" />
+<meta property="og:description" content="The commonplace book of Mikel Gore: questions, quotations, books, and projects — how people and organizations learn, and how easily a crowd can mistake agreement for truth." />
+<meta property="og:url" content="https://www.mikelgore.com/" />
+<meta name="twitter:card" content="summary" />
+<title>folie à millions — Mikel Gore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#fcfcfa; --ink:#1c1e22; --soft:#454a52; --faint:#62666e;
+    --rule:#ddd9d0; --accent:#8a2b3b; --accent-soft:#f6e7e4;
+    --teal:#14666b; --teal-soft:#e0efec;
+    --ochre:#7a5205; --ochre-soft:#f6ecd4;
+    --plum:#5b3a8e; --plum-soft:#ece5f7;
+    --slot:#b9b2a4; --card:#ffffff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#15171b; --ink:#e9e5da; --soft:#c2beb2; --faint:#a9a59a;
+      --rule:#33363d; --accent:#e0a08c; --accent-soft:#2e2126;
+      --teal:#7fc4bd; --teal-soft:#1c2b2c;
+      --ochre:#e3bc72; --ochre-soft:#2c2718;
+      --plum:#bda6e8; --plum-soft:#272136;
+      --slot:#5c594f; --card:#1b1e24;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Newsreader", Georgia, "Times New Roman", serif;
+    font-size:16.5px; line-height:1.6;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  .mono{font-family:"IBM Plex Mono", ui-monospace, monospace}
+  a{color:var(--accent)}
+  ::selection{background:var(--accent); color:var(--paper)}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky; top:0; z-index:10; background:var(--paper);
+    border-bottom:1px solid var(--rule);
+  }
+  .topbar-in{
+    max-width:1060px; margin:0 auto; padding:10px 22px;
+    display:flex; align-items:center; gap:18px; flex-wrap:wrap;
+  }
+  .brand{font-style:italic; font-weight:600; font-size:18px; color:var(--ink); text-decoration:none; margin-right:auto}
+  .brand small{font-style:normal; font-weight:400; color:var(--faint); font-size:13.5px; margin-left:8px}
+  nav{display:flex; gap:4px; flex-wrap:wrap}
+  nav a{
+    font-family:"IBM Plex Mono",monospace; font-size:11.5px; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--soft); text-decoration:none; padding:9px 11px; border-radius:6px; min-height:36px;
+    display:inline-flex; align-items:center;
+  }
+  nav a:hover{color:var(--accent); background:var(--accent-soft)}
+  .mocktag{
+    font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.05em;
+    color:var(--accent); border:1px dashed var(--accent); border-radius:999px; padding:4px 10px;
+  }
+
+  .wrap{max-width:1060px; margin:0 auto; padding:0 22px}
+  .col{max-width:700px}
+
+  /* ---------- title page ---------- */
+  .titlepage{padding:60px 0 26px; text-align:center}
+  .fleuron{color:var(--ochre); font-size:22px; line-height:1}
+  h1{
+    font-size:clamp(42px, 8.5vw, 72px); font-weight:500; font-style:italic;
+    line-height:1.04; margin:22px 0 10px; letter-spacing:-.01em;
+  }
+  .byline{font-size:18px; color:var(--soft)}
+  .byline .name{color:var(--ink); font-weight:600}
+  .titlerule{width:72px; border:0; border-top:2px solid var(--accent); margin:34px auto}
+
+  .intro{max-width:640px; margin:0 auto; text-align:left; position:relative}
+  .intro p{margin:0; font-size:17.5px}
+  .intro p::first-letter{
+    font-size:3.1em; float:left; line-height:.82; padding:6px 10px 0 0;
+    font-weight:600; color:var(--accent);
+  }
+  .drafttag{
+    display:inline-block; margin-top:16px;
+    font-family:"IBM Plex Mono",monospace; font-size:11.5px; letter-spacing:.05em;
+    color:var(--faint);
+  }
+  .drafttag b{color:var(--accent); font-weight:500}
+
+  /* ---------- sections ---------- */
+  section{padding:50px 0 8px}
+  .sec-head{display:flex; align-items:baseline; gap:16px; border-top:1px solid var(--rule); padding-top:26px; margin-bottom:8px}
+  .sec-no{font-family:"IBM Plex Mono",monospace; font-size:13px; color:var(--accent)}
+  h2{font-size:clamp(25px,4vw,33px); font-weight:500; margin:0; line-height:1.15}
+  .sec-sub{color:var(--soft); margin:6px 0 30px; max-width:640px}
+
+  blockquote{margin:0}
+  .epigraph{max-width:680px; margin:34px auto 0; text-align:left}
+  .epigraph p{font-size:18.5px; line-height:1.55; font-style:italic; margin:0}
+  .epigraph p::before{content:"“"; color:var(--accent)}
+  .epigraph footer{margin-top:16px; font-style:normal; color:var(--soft); font-size:15px}
+  .epigraph footer cite{font-style:italic}
+
+  .note{max-width:680px; margin:0 auto}
+  .note p{margin:0 0 18px}
+  .note .aside{color:var(--soft); font-size:15.5px}
+
+  /* ---------- questions ---------- */
+  .questions{list-style:none; margin:10px 0 0; padding:0; counter-reset:q}
+  .questions li{
+    display:grid; grid-template-columns:64px 1fr; gap:6px 20px;
+    padding:20px 0; border-top:1px solid var(--rule);
+  }
+  .questions li:last-child{border-bottom:1px solid var(--rule)}
+  .q-no{
+    font-family:"IBM Plex Mono",monospace; font-size:14px; color:var(--accent);
+    padding-top:9px;
+  }
+  .q-no::after{content:""; display:block; width:26px; border-top:1px solid var(--rule); margin-top:10px}
+  .questions h3{margin:0 0 5px; font-size:21.5px; font-weight:500; line-height:1.25}
+  .questions p{margin:0; color:var(--soft); max-width:600px}
+
+  /* ---------- toyota ---------- */
+  .principles{list-style:none; margin:26px 0 0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:0 44px}
+  .principles li{padding:18px; font-size:16.5px; border-radius:12px}
+  .principles b{font-weight:600}
+  .attrib{margin-top:18px; color:var(--soft); font-size:15px}
+  .attrib .who{color:var(--ink)}
+
+  /* ---------- books ---------- */
+  .filters{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 8px}
+  .filters button{
+    font-family:"IBM Plex Mono",monospace; font-size:12.5px; letter-spacing:.04em;
+    background:none; color:var(--soft); border:1px solid var(--rule); border-radius:999px;
+    padding:9px 16px; min-height:38px; cursor:pointer;
+  }
+  .filters button:hover{border-color:var(--accent); color:var(--accent)}
+  .filters button[aria-pressed="true"]{background:var(--accent); border-color:var(--accent); color:var(--paper)}
+  .count{font-family:"IBM Plex Mono",monospace; font-size:12.5px; color:var(--faint); margin:10px 0 20px}
+
+  .shelf{display:grid; grid-template-columns:1fr 1fr; gap:0 48px}
+  .book{padding:20px 0 18px; border-top:1px solid var(--rule)}
+  .book[hidden]{display:none}
+  .book .cat{
+    font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.09em;
+    text-transform:uppercase; color:var(--accent);
+  }
+  .book h3{margin:6px 0 4px; font-size:19.5px; font-weight:600; line-height:1.25}
+  .book .author{color:var(--faint); font-size:14.5px; font-style:italic; margin:0 0 8px}
+  .book .blurb{margin:0; color:var(--soft); font-size:15.5px; line-height:1.55}
+  .take{
+    margin-top:14px; padding:10px 14px; border:1px dashed var(--slot); border-radius:8px;
+    font-size:14.5px; color:var(--faint); font-style:italic; background:var(--card);
+  }
+  .take b{
+    font-family:"IBM Plex Mono",monospace; font-style:normal; font-weight:500;
+    font-size:11px; letter-spacing:.09em; text-transform:uppercase; color:var(--accent);
+    display:block; margin-bottom:3px;
+  }
+
+
+  .take.written{border-style:solid; color:var(--soft); font-style:normal}
+  details.take.report{border-style:solid; color:var(--soft); font-style:normal; padding:0}
+  details.take.report summary{
+    list-style:none; cursor:pointer; padding:10px 14px; min-height:40px;
+    display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;
+  }
+  details.take.report summary::-webkit-details-marker{display:none}
+  details.take.report summary b{margin:0}
+  details.take.report .read{
+    font-family:"IBM Plex Mono",monospace; font-size:11.5px; color:var(--plum);
+    text-decoration:underline; text-underline-offset:3px;
+  }
+  details.take.report[open] .read{display:none}
+  details.take.report p{margin:0 14px 12px; font-size:14.5px; line-height:1.55}
+  details.take.report p.full{margin-bottom:14px}
+  details.take.report p.full a{color:var(--plum); font-size:14px}
+
+  /* ---------- footer ---------- */
+  .sitefoot{margin-top:90px; border-top:1px solid var(--rule); padding:36px 0 54px; text-align:center}
+  .sitefoot .fleuron{font-size:20px}
+  .sitefoot .line{font-style:italic; font-size:17.5px; margin:14px 0 6px}
+  .sitefoot .small{color:var(--faint); font-size:14px; margin:0}
+  .sitefoot .small .mono{font-size:12px}
+
+
+  /* ---------- color layer ---------- */
+  .topbar::after{
+    content:""; position:absolute; left:0; right:0; bottom:-1px; height:3px;
+    background:linear-gradient(90deg,var(--accent),var(--ochre),var(--teal),var(--plum));
+  }
+  .brand{color:var(--accent)}
+  .mocktag{color:var(--ochre); border-color:var(--ochre); background:var(--ochre-soft)}
+  h1{
+    background:linear-gradient(100deg,var(--accent),var(--plum) 55%,var(--teal));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .titlerule{width:96px; height:3px; border:0; border-radius:2px;
+    background:linear-gradient(90deg,var(--accent),var(--ochre),var(--teal))}
+  .intro p::first-letter{color:var(--teal)}
+  .epigraph{
+    background:linear-gradient(135deg,var(--accent-soft),var(--teal-soft));
+    border:1px solid var(--rule); border-radius:14px; padding:24px 28px;
+  }
+  .sec-no{padding:3px 11px; border-radius:999px; background:var(--accent-soft)}
+  #questions .sec-head{border-top:2px solid var(--teal)}
+  #questions .sec-no{color:var(--teal); background:var(--teal-soft)}
+  #scientists .sec-head{border-top:2px solid var(--ochre)}
+  #scientists .sec-no{color:var(--ochre); background:var(--ochre-soft)}
+  #books .sec-head{border-top:2px solid var(--plum)}
+  #books .sec-no{color:var(--plum); background:var(--plum-soft)}
+  .questions li:nth-child(1) .q-no{color:var(--accent)}
+  .questions li:nth-child(2) .q-no{color:var(--teal)}
+  .questions li:nth-child(3) .q-no{color:var(--ochre)}
+  .questions li:nth-child(4) .q-no{color:var(--plum)}
+  .questions li:nth-child(5) .q-no{color:var(--accent)}
+  .q-no::after{border-top-color:currentColor; opacity:.45}
+  .principles{gap:14px}
+  .principles li:nth-child(odd){background:var(--teal-soft)}
+  .principles li:nth-child(even){background:var(--ochre-soft)}
+  .principles li:nth-child(odd) b{color:var(--teal)}
+  .principles li:nth-child(even) b{color:var(--ochre)}
+  .filters button[data-filter="war"][aria-pressed="true"]{background:var(--accent); border-color:var(--accent)}
+  .filters button[data-filter="agents"][aria-pressed="true"]{background:var(--teal); border-color:var(--teal)}
+  .filters button[data-filter="mgmt"][aria-pressed="true"]{background:var(--plum); border-color:var(--plum)}
+  .filters button[data-filter="craft"][aria-pressed="true"]{background:var(--ochre); border-color:var(--ochre)}
+  .book{border-top:3px solid var(--rule)}
+  .book[data-cat="war"]{border-top-color:var(--accent)} .book[data-cat="war"] .cat{color:var(--accent)}
+  .book[data-cat="agents"]{border-top-color:var(--teal)} .book[data-cat="agents"] .cat{color:var(--teal)}
+  .book[data-cat="mgmt"]{border-top-color:var(--plum)} .book[data-cat="mgmt"] .cat{color:var(--plum)}
+  .book[data-cat="craft"]{border-top-color:var(--ochre)} .book[data-cat="craft"] .cat{color:var(--ochre)}
+  .take{background:var(--plum-soft)}
+  .sitefoot .fleuron{color:var(--teal)}
+  .sitefoot .line{color:var(--plum)}
+  #projects .sec-head{border-top:2px solid var(--accent)}
+  #projects .sec-no{color:var(--accent); background:var(--accent-soft)}
+  #links .sec-head{border-top:2px solid var(--teal)}
+  #links .sec-no{color:var(--teal); background:var(--teal-soft)}
+
+  /* ---------- projects ledger ---------- */
+  .ledger{list-style:none; margin:6px 0 0; padding:0}
+  .ledger li{
+    display:grid; grid-template-columns:150px 1fr auto; gap:8px 26px; align-items:start;
+    padding:22px 0; border-top:1px solid var(--rule);
+  }
+  .ledger li:last-child{border-bottom:1px solid var(--rule)}
+  .ledger .kind{
+    font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.09em;
+    text-transform:uppercase; padding-top:7px;
+  }
+  .ledger li:nth-child(1) .kind{color:var(--accent)}
+  .ledger li:nth-child(2) .kind{color:var(--teal)}
+  .ledger li:nth-child(3) .kind{color:var(--plum)}
+  .ledger h3{margin:0 0 5px; font-size:22px; font-weight:600; line-height:1.2}
+  .ledger p{margin:0; color:var(--soft); max-width:560px}
+  .ledger .go{
+    font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.04em;
+    text-decoration:none; white-space:nowrap; padding:9px 14px; min-height:38px;
+    border:1px solid currentColor; border-radius:999px; display:inline-flex; align-items:center;
+  }
+  .ledger li:nth-child(2) .go{color:var(--teal)}
+  .ledger li:nth-child(3) .go{color:var(--plum)}
+  .ledger .go:hover{background:var(--teal-soft)}
+  .ledger li:nth-child(3) .go:hover{background:var(--plum-soft)}
+  .ledger .nolink{
+    font-family:"IBM Plex Mono",monospace; font-size:11.5px; color:var(--faint);
+    padding-top:10px; white-space:nowrap;
+  }
+
+  /* ---------- constellation directory ---------- */
+  .directory{list-style:none; margin:6px 0 0; padding:0; max-width:820px}
+  .directory li{border-top:1px solid var(--rule)}
+  .directory li:last-child{border-bottom:1px solid var(--rule)}
+  .directory a,.directory .pending{
+    display:flex; align-items:baseline; gap:14px; flex-wrap:wrap;
+    padding:16px 4px; text-decoration:none; color:var(--ink);
+  }
+  .directory .site{font-size:19px; font-weight:600; white-space:nowrap}
+  .directory li:nth-child(1) .site{color:var(--accent)}
+  .directory li:nth-child(2) .site{color:var(--plum)}
+  .directory li:nth-child(3) .site{color:var(--teal)}
+  .directory .what{color:var(--soft); font-size:15.5px}
+  .directory .addr{
+    margin-left:auto; font-family:"IBM Plex Mono",monospace; font-size:11.5px;
+    color:var(--faint); word-break:break-all; text-align:right;
+  }
+  .directory a:hover .addr{color:var(--accent)}
+  .directory .pending .site{color:var(--faint)}
+  .directory .pending .addr{
+    border:1px dashed var(--slot); border-radius:999px; padding:3px 10px; color:var(--ochre);
+  }
+
+  /* ---------- books merge note ---------- */
+  .mergenote{
+    max-width:760px; margin:0 0 26px; padding:16px 20px; border-radius:12px;
+    background:var(--plum-soft); font-size:15.5px; color:var(--soft);
+  }
+  .mergenote b{color:var(--plum); font-weight:600}
+
+
+  /* ---------- workshop sections ---------- */
+  section{scroll-margin-top:76px}
+  #cyber .sec-head{border-top:2px solid var(--accent)} #cyber .sec-no{color:var(--accent); background:var(--accent-soft)}
+  #layers .sec-head{border-top:2px solid var(--plum)} #layers .sec-no{color:var(--plum); background:var(--plum-soft)}
+  #oscal .sec-head{border-top:2px solid var(--teal)} #oscal .sec-no{color:var(--teal); background:var(--teal-soft)}
+  #rmf .sec-head{border-top:2px solid var(--ochre)} #rmf .sec-no{color:var(--ochre); background:var(--ochre-soft)}
+  #aiml .sec-head{border-top:2px solid var(--teal)} #aiml .sec-no{color:var(--teal); background:var(--teal-soft)}
+  #holes .sec-head{border-top:2px solid var(--ochre)} #holes .sec-no{color:var(--ochre); background:var(--ochre-soft)}
+  .subhead{font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.09em; text-transform:uppercase; color:var(--soft); margin:34px 0 14px}
+  .pin{max-width:760px; padding:18px 22px; border-radius:12px; background:var(--accent-soft); margin-bottom:8px}
+  .pin .tag{font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.09em; text-transform:uppercase; color:var(--accent)}
+  .pin h3{margin:6px 0 4px; font-size:20px; font-weight:600; line-height:1.3}
+  .pin h3 a{color:var(--ink); text-decoration:none} .pin h3 a:hover{color:var(--accent); text-decoration:underline}
+  .pin p{margin:0; color:var(--soft); font-size:15px}
+  .repos{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:0 48px}
+  .repos li{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; padding:13px 0; border-top:1px solid var(--rule)}
+  .repos .rname{font-weight:600; font-size:17.5px; color:var(--ink); text-decoration:none}
+  a.rname:hover{color:var(--accent); text-decoration:underline}
+  .repos .rdesc{color:var(--soft); font-size:14.5px; width:100%}
+  .badge{font-family:"IBM Plex Mono",monospace; font-size:10.5px; letter-spacing:.07em; text-transform:uppercase; padding:2px 9px; border-radius:999px}
+  .badge.pub{color:var(--teal); background:var(--teal-soft)}
+  .badge.priv{color:var(--ochre); background:var(--ochre-soft)}
+  .thesis{max-width:760px; margin:0 0 26px; padding:20px 24px; border-radius:12px; background:linear-gradient(135deg,var(--plum-soft),var(--teal-soft))}
+  .thesis p{margin:0; font-size:19px; font-style:italic; line-height:1.5}
+  .thesis .src{margin-top:10px; font-style:normal; font-size:14.5px; color:var(--soft)}
+  .phases{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  .phases li{padding:18px 20px; border-radius:12px; font-size:15.5px; color:var(--soft)}
+  .phases li:nth-child(1){background:var(--accent-soft)} .phases li:nth-child(2){background:var(--teal-soft)}
+  .phases li:nth-child(3){background:var(--ochre-soft)} .phases li:nth-child(4){background:var(--plum-soft)}
+  .phases h3{margin:0 0 6px; font-size:18px; font-weight:600; color:var(--ink)}
+  .phases .pno{font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.09em; text-transform:uppercase; display:block; margin-bottom:5px}
+  .phases li:nth-child(1) .pno{color:var(--accent)} .phases li:nth-child(2) .pno{color:var(--teal)}
+  .phases li:nth-child(3) .pno{color:var(--ochre)} .phases li:nth-child(4) .pno{color:var(--plum)}
+  .phases p{margin:0}
+  .strands{list-style:none; margin:0; padding:0; max-width:860px}
+  .strands li{padding:12px 0; border-top:1px solid var(--rule); color:var(--soft); font-size:15.5px}
+  .strands li:last-child{border-bottom:1px solid var(--rule)}
+  .strands b{color:var(--ink); font-weight:600}
+  .formula{font-family:"IBM Plex Mono",monospace; font-size:14px; color:var(--plum); margin-top:18px}
+  .fullpage{font-family:"IBM Plex Mono",monospace; font-size:12.5px; margin-top:22px}
+  .fullpage a{color:var(--plum)}
+  #oscal .fullpage a{color:var(--teal)} #rmf .fullpage a{color:var(--ochre)} #aiml .fullpage a{color:var(--teal)} #holes .fullpage a{color:var(--ochre)}
+  .points{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  .points li{padding:18px 20px; border-radius:12px; background:var(--teal-soft); font-size:15.5px; color:var(--soft)}
+  .points h3{margin:0 0 6px; font-size:18px; font-weight:600; color:var(--ink)}
+  .points .pno{font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.09em; text-transform:uppercase; color:var(--teal); display:block; margin-bottom:5px}
+  .points p{margin:0}
+  .reslinks{display:flex; flex-wrap:wrap; gap:8px; margin-top:20px}
+  .reslinks a{font-family:"IBM Plex Mono",monospace; font-size:12px; text-decoration:none; padding:8px 14px; min-height:36px; display:inline-flex; align-items:center; border:1px solid var(--rule); border-radius:999px; color:var(--soft)}
+  .reslinks a:hover{border-color:var(--teal); color:var(--teal)}
+  .conops{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  .conops article{padding:22px; border-radius:14px; border:1px solid var(--rule); background:var(--card)}
+  .conops .date{font-family:"IBM Plex Mono",monospace; font-size:11.5px; letter-spacing:.06em; color:var(--ochre); text-transform:uppercase}
+  .conops h3{margin:8px 0 8px; font-size:21px; font-weight:600; line-height:1.25}
+  .conops p{margin:0 0 12px; color:var(--soft); font-size:15.5px}
+  .conops ul{margin:0 0 14px; padding-left:18px; color:var(--soft); font-size:15px}
+  .conops li{margin-bottom:5px}
+  .conops .go{font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--ochre); text-decoration:none; border:1px solid currentColor; border-radius:999px; padding:8px 14px; min-height:36px; display:inline-flex; align-items:center}
+  .conops .go:hover{background:var(--ochre-soft)}
+  .chips{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:8px; max-width:860px}
+  .chips li{font-size:14.5px; color:var(--soft); background:var(--teal-soft); border-radius:999px; padding:7px 14px}
+  .hole-search{display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-bottom:6px}
+  .hole-search input{font-family:"IBM Plex Mono",monospace; font-size:13.5px; color:var(--ink); background:var(--card); border:1px solid var(--rule); border-radius:999px; padding:10px 18px; min-height:42px; width:min(340px,100%)}
+  .hole-search input:focus{outline:2px solid var(--ochre); outline-offset:1px}
+  .hole-count{font-family:"IBM Plex Mono",monospace; font-size:12.5px; color:var(--faint)}
+  .holes{list-style:none; margin:10px 0 0; padding:0; display:grid; grid-template-columns:1fr 1fr 1fr; gap:0 36px; counter-reset:hole}
+  .holes li{border-top:1px solid var(--rule)}
+  .holes li[hidden]{display:none}
+  .holes a{display:grid; grid-template-columns:34px 1fr; gap:2px 8px; padding:11px 2px; text-decoration:none; min-height:44px}
+  .holes .n{font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--ochre); padding-top:3px}
+  .holes .d{font-weight:600; font-size:15.5px; color:var(--ink); word-break:break-word}
+  .holes a:hover .d{color:var(--ochre); text-decoration:underline}
+  .holes .w{grid-column:2; color:var(--soft); font-size:13.5px; line-height:1.45}
+  .directory li:nth-child(4) .site{color:var(--ochre)}
+  @media (max-width:900px){ .holes{grid-template-columns:1fr 1fr} }
+  @media (max-width:720px){
+    body{font-size:16px}
+    .titlepage{padding:42px 0 16px}
+    section{padding:40px 0 4px}
+    .principles,.shelf{grid-template-columns:1fr}
+    .ledger li{grid-template-columns:1fr; gap:4px}
+    .ledger .kind{padding-top:0}
+    .ledger .go,.ledger .nolink{justify-self:start; margin-top:8px}
+    .directory .addr{margin-left:0; text-align:left; width:100%}
+    .questions li{grid-template-columns:44px 1fr; gap:4px 14px}
+    .questions h3{font-size:20px}
+    .brand small{display:none}
+    .topbar-in{gap:2px 10px; padding:8px 16px}
+    .brand{font-size:16.5px}
+    nav a{padding:8px 7px; font-size:11.5px}
+    .mocktag{font-size:10px; padding:3px 8px}
+    .epigraph p{font-size:17px}
+    .repos,.phases,.points,.conops,.holes{grid-template-columns:1fr}
+  }
+
+  /* ---------- tightening pass ---------- */
+  html{scroll-padding-top:84px}
+  section{scroll-margin-top:84px}
+  .skip{position:absolute; left:16px; top:-60px; z-index:30; background:var(--accent); color:var(--paper);
+    font-family:"IBM Plex Mono",monospace; font-size:13px; padding:12px 18px; border-radius:0 0 8px 8px;
+    text-decoration:none; transition:top .18s ease}
+  .skip:focus{top:0; color:var(--paper)}
+  :focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:4px}
+  a,button,summary,input{transition:color .18s ease, background-color .18s ease, border-color .18s ease, opacity .18s ease}
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{transition:none !important; animation:none !important}
+  }
+  @media (forced-colors: active){
+    h1{background:none; color:CanvasText; -webkit-text-fill-color:CanvasText}
+    .topbar::after{background:CanvasText}
+    .filters button[aria-pressed="true"]{forced-color-adjust:none; background:Highlight; color:HighlightText}
+  }
+  /* burgundy primary; teal/plum/ochre reserved for book categories */
+  .topbar::after{background:var(--accent); height:2px}
+  .mocktag{color:var(--accent); border-color:var(--accent); background:var(--accent-soft)}
+  h1{background:none; color:var(--accent); -webkit-text-fill-color:currentColor}
+  .fleuron,.sitefoot .fleuron{color:var(--accent)}
+  .titlerule{background:var(--accent)}
+  .intro p::first-letter{color:var(--accent)}
+  .epigraph{background:var(--accent-soft)}
+  .sec-head{border-top:1px solid var(--rule) !important}
+  .sec-no{color:var(--accent) !important; background:var(--accent-soft) !important}
+  .questions .q-no{color:var(--accent)}
+  .principles li{background:var(--card); border:1px solid var(--rule)}
+  .principles li b{color:var(--accent)}
+  .take{background:var(--card)}
+  details.take.report .read,details.take.report p.full a{color:var(--accent)}
+  .mergenote{background:var(--accent-soft)} .mergenote b{color:var(--accent)}
+  .ledger .kind{color:var(--accent) !important}
+  .ledger .go{color:var(--accent) !important}
+  .ledger .go:hover{background:var(--accent-soft) !important}
+  .directory .site{color:var(--accent) !important}
+  .directory .pending .addr{color:var(--soft)}
+  .thesis{background:var(--accent-soft)}
+  .phases li,.points li{background:var(--card); border:1px solid var(--rule)}
+  .phases .pno,.points .pno{color:var(--accent) !important}
+  .formula{color:var(--accent)}
+  .fullpage a{color:var(--accent) !important}
+  .reslinks a:hover{border-color:var(--accent); color:var(--accent)}
+  .badge.pub,.badge.priv{color:var(--accent); background:var(--accent-soft)}
+  .conops .date{color:var(--accent)} .conops .go{color:var(--accent)}
+  .conops .go:hover{background:var(--accent-soft)}
+  .chips li{background:var(--accent-soft)}
+  .hole-search input:focus{outline:2px solid var(--accent); outline-offset:1px}
+  .holes .n{color:var(--accent)} .holes a:hover .d{color:var(--accent)}
+  .sitefoot .line{color:var(--ink)}
+  /* nav: grouped, active state, workshop menu */
+  .topbar-in{flex-wrap:nowrap; min-height:60px}
+  nav{align-items:center; flex-wrap:nowrap}
+  nav a,nav .navbtn{min-height:44px}
+  nav a.active,nav .navbtn.active{color:var(--accent); background:var(--accent-soft); font-weight:500}
+  .navgroup{position:relative}
+  .navbtn{font-family:"IBM Plex Mono",monospace; font-size:11.5px; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--soft); background:none; border:0; padding:9px 11px; border-radius:6px; cursor:pointer;
+    display:inline-flex; align-items:center; gap:5px}
+  .navbtn:hover{color:var(--accent); background:var(--accent-soft)}
+  .navbtn .chev{font-size:9px}
+  .submenu{position:absolute; top:calc(100% + 8px); left:0; min-width:190px; padding:6px;
+    background:var(--card); border:1px solid var(--rule); border-radius:10px;
+    box-shadow:0 14px 34px rgba(0,0,0,.14); display:none; flex-direction:column}
+  .submenu.open{display:flex}
+  .submenu a{justify-content:flex-start; text-transform:none; letter-spacing:.02em; font-size:13px; padding:10px 12px}
+  .menubtn{display:none; font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.06em;
+    text-transform:uppercase; color:var(--accent); background:var(--accent-soft); border:1px solid var(--rule);
+    border-radius:999px; padding:0 16px; min-height:44px; cursor:pointer; align-items:center; gap:7px}
+  /* 44px targets */
+  .filters button{min-height:44px}
+  .ledger .go,.conops .go,.reslinks a{min-height:44px}
+  .hole-search input{min-height:44px}
+  details.take.report summary{min-height:44px}
+  .showall{display:inline-flex; align-items:center; gap:8px; margin:22px 0 6px; min-height:44px;
+    font-family:"IBM Plex Mono",monospace; font-size:12.5px; letter-spacing:.04em; cursor:pointer;
+    color:var(--accent); background:none; border:1px solid var(--accent); border-radius:999px; padding:10px 20px}
+  .showall:hover{background:var(--accent-soft)}
+  .showall[hidden]{display:none}
+  .backtoplink{display:inline-flex; align-items:center; min-height:44px; padding:10px 20px;
+    font-family:"IBM Plex Mono",monospace; font-size:12.5px; letter-spacing:.04em;
+    color:var(--accent); text-decoration:none; border:1px solid var(--accent); border-radius:999px}
+  .backtoplink:hover{background:var(--accent-soft)}
+  @media (max-width:860px){
+    .topbar-in{gap:10px; padding:8px 16px}
+    .brand{margin-right:auto}
+    .menubtn{display:inline-flex}
+    nav{display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; align-items:stretch;
+      background:var(--paper); border-bottom:1px solid var(--rule); padding:8px 16px 14px; gap:2px}
+    nav.open{display:flex}
+    nav a{font-size:13px; padding:10px 12px}
+    .navgroup{position:static}
+    .navbtn{width:100%; justify-content:space-between; font-size:13px; padding:10px 12px}
+    .submenu{position:static; box-shadow:none; border:0; border-radius:0; padding:0 0 4px 16px; min-width:0}
+  }
+  .questions li .q-no{color:var(--accent) !important}
+  .principles li{background:var(--card) !important}
+  .principles li b{color:var(--accent) !important}
+  .phases li{background:var(--card) !important}
+  .points li{background:var(--card) !important}
+  @media (max-width:1020px){ .brand small{display:none} }
+  @media (max-width:430px){ .mocktag{display:none} }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar" id="top">
+  <div class="topbar-in">
+    <a class="brand" href="#top">folie à millions<small>Mikel Gore</small></a>
+    <nav aria-label="Site" id="sitenav">
+      <a href="#questions" data-sec="questions">Questions</a>
+      <a href="#projects" data-sec="projects">Projects</a>
+      <a href="#books" data-sec="books">Books</a>
+      <span class="navgroup">
+        <button type="button" class="navbtn" id="workshop-btn" aria-expanded="false" aria-haspopup="true">Workshop <span class="chev" aria-hidden="true">▾</span></button>
+        <span class="submenu" id="workshop-menu" role="menu" aria-label="Workshop sections">
+          <a href="#cyber" data-sec="cyber" role="menuitem">Cybersecurity</a>
+          <a href="#layers" data-sec="layers" role="menuitem">Layers</a>
+          <a href="#oscal" data-sec="oscal" role="menuitem">OSCAL</a>
+          <a href="#rmf" data-sec="rmf" role="menuitem">RMF / CSRMC</a>
+          <a href="#aiml" data-sec="aiml" role="menuitem">AI / ML</a>
+        </span>
+      </span>
+      <a href="#holes" data-sec="holes">Rabbit holes</a>
+      <a href="#links" data-sec="links">Links</a>
+      <a href="https://mikelgore.blogspot.com/" target="_blank" rel="noopener">Blog ↗</a>
+    </nav>
+    <button type="button" class="menubtn" id="menubtn" aria-expanded="false" aria-controls="sitenav">Menu <span aria-hidden="true">☰</span></button>
+  </div>
+</header>
+
+<main class="wrap" id="main" tabindex="-1">
+
+  <!-- Title page -->
+  <div class="titlepage">
+    <div class="fleuron" aria-hidden="true">❦</div>
+    <h1>folie à millions</h1>
+    <p class="byline">the commonplace book of <span class="name">Mikel Gore</span></p>
+    <hr class="titlerule">
+    <div class="intro">
+      <p>This is where I keep the questions, quotations, books, and projects that keep me honest — notes on how people and organizations learn, how AI is changing the work, and how easily a crowd can mistake agreement for truth. If there's a method here, it's the five questions below.</p>
+    </div>
+
+    <blockquote class="epigraph">
+      <p>It is naively assumed that the fact that the majority of people share certain ideas or feelings proves the validity of these ideas and feelings. Nothing is further from the truth. Consensual validation as such has no bearing on reason or mental health. Just as there is a “folie a deux” there is a folie a millions. The fact that millions of people share the same vices does not make these vices virtues, the fact that they share so many errors does not make the errors to be truths, and the fact that millions of people share the same forms of mental pathology does not make these people sane.”</p>
+      <footer>— Erich Fromm, <cite>The Sane Society</cite></footer>
+    </blockquote>
+  </div>
+
+  <!-- Opening note -->
+  <section aria-label="Opening note" style="padding-top:36px">
+    <div class="note">
+      <p>The capability to tell imaginative stories, and “believe” them, separates humans from all other animals. The inability to differentiate between imagination and reality is insanity. This very “madness” is the bedrock of human civilization.</p>
+      <p class="aside">Escaping the madness of millions — that is the project of this page. It starts with five questions.</p>
+    </div>
+  </section>
+
+  <!-- Questions -->
+  <section id="questions">
+    <div class="sec-head"><span class="sec-no">I.</span><h2>The Socratic Method: 5 Questions</h2></div>
+    <p class="sec-sub">Five questions to ask of any belief — especially your own, and especially when everyone around you already agrees.</p>
+    <ol class="questions">
+      <li>
+        <span class="q-no">Q.1</span>
+        <div>
+          <h3>How do you know that's true?</h3>
+          <p>Most of what we call knowledge is repetition, things we heard, absorbed, and never checked. This asks where a belief actually came from, and whether it has ever been examined.</p>
+        </div>
+      </li>
+      <li>
+        <span class="q-no">Q.2</span>
+        <div>
+          <h3>What are you assuming?</h3>
+          <p>Every argument rests on assumptions nobody said out loud. Name them, and sometimes the whole argument falls over. Sometimes it gets stronger. Either way, you finally know what you're standing on.</p>
+        </div>
+      </li>
+      <li>
+        <span class="q-no">Q.3</span>
+        <div>
+          <h3>What evidence would change your mind?</h3>
+          <p>If no evidence could change your mind, you're not reasoning. You're defending an identity. A thinker can name the proof that would move him. A believer can't.</p>
+        </div>
+      </li>
+      <li>
+        <span class="q-no">Q.4</span>
+        <div>
+          <h3>What would someone who disagrees with you say?</h3>
+          <p>State the other side fairly enough that they'd recognize it as their own. Until you can do that, you don't understand the argument. You only understand your half of it.</p>
+        </div>
+      </li>
+      <li>
+        <span class="q-no">Q.5</span>
+        <div>
+          <h3>What would happen if everyone thought like you?</h3>
+          <p>Scale the idea up. If the world breaks when everyone does it, or it only works because most people don't, it isn't a principle. It's a convenience.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Toyota -->
+  <section id="scientists">
+    <div class="sec-head"><span class="sec-no">II.</span><h2>A community of scientists</h2></div>
+    <p class="sec-sub">Toyota creates <em>a community of scientists</em>, where:</p>
+    <ul class="principles">
+      <li>Every activity is a <b>hypothesis</b> tested in real time.</li>
+      <li>Every connection between people is <b>direct and unambiguous</b>.</li>
+      <li>Every product pathway is <b>simple and specified</b>.</li>
+      <li>Every improvement is carried out using the <b>scientific method</b> — by the people doing the work, with guidance from a teacher.</li>
+    </ul>
+    <p class="attrib">— <span class="who">Steve Spear</span>, on the Toyota Production System</p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="sec-head"><span class="sec-no">III.</span><h2>Projects</h2></div>
+    <p class="sec-sub">Things I'm building and tracking — mostly to learn in public, and to keep the work where I can find it again.</p>
+    <ul class="ledger">
+      <li>
+        <span class="kind">Local · four models</span>
+        <div>
+          <h3>Roundtable</h3>
+          <p>Claude, ChatGPT, Gemini, and Meta each answer the same question independently — then cross-examine one another before a synthesis. Agreement is cheap; watching where they disagree is the point.</p>
+        </div>
+        <span class="nolink">runs locally — no public link</span>
+      </li>
+      <li>
+        <span class="kind">Integration tracker</span>
+        <div>
+          <h3>Watchdog</h3>
+          <p>Progress on the CAE integration with Watchdog, kept current as the work moves.</p>
+        </div>
+        <a class="go" href="https://watchdog-cae.mikelgore.chatgpt.site/" target="_blank" rel="noopener">Visit Watchdog ↗</a>
+      </li>
+      <li>
+        <span class="kind">Reading desk</span>
+        <div>
+          <h3>Margin</h3>
+          <p>My personal book tracking — what I'm reading, and what I made of it, in the margins where it belongs.</p>
+        </div>
+        <a class="go" href="https://margin-reading-desk.mikelgore.chatgpt.site/" target="_blank" rel="noopener">Visit Margin ↗</a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Books -->
+  <section id="books">
+    <div class="sec-head"><span class="sec-no">IV.</span><h2>Recent Books</h2></div>
+    <p class="sec-sub">Books and Education, merged into one shelf — war and AI, agents and automation, Drucker, Deming, Harari, and Kahneman. Where I've written a book report, it's attached under the title; the dashed boxes are verdicts still to write.</p>
+
+    <div class="filters" role="group" aria-label="Filter books by shelf">
+      <button type="button" data-filter="all" aria-pressed="true">All shelves</button>
+      <button type="button" data-filter="war" aria-pressed="false">War &amp; strategy</button>
+      <button type="button" data-filter="agents" aria-pressed="false">AI &amp; agents</button>
+      <button type="button" data-filter="mgmt" aria-pressed="false">Management &amp; systems</button>
+      <button type="button" data-filter="craft" aria-pressed="false">Craft &amp; tools</button>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+
+    <div class="shelf" id="shelf"></div>
+    <button type="button" class="showall" id="books-toggle" aria-expanded="false" aria-controls="shelf"></button>
+  </section>
+
+
+  <!-- Cybersecurity -->
+  <section id="cyber">
+    <div class="sec-head"><span class="sec-no">V.</span><h2>Cybersecurity</h2></div>
+    <p class="sec-sub">The working shelf: papers pinned at the top, the two tracking sites, and the code — public where it can be, private where it must be.</p>
+
+    <div class="pin">
+      <span class="tag">Pinned paper</span>
+      <h3><a href="https://arxiv.org/pdf/1804.04014" target="_blank" rel="noopener">PowerHammer: Exfiltrating Data from Air-Gapped Computers through Power Lines ↗</a></h3>
+      <p>Mordechai Guri, Boris Zadov, Dima Bykhovsky, Yuval Elovici — Ben-Gurion University of the Negev, Israel Cyber-Security Research Center. arXiv:1804.04014. Even the power line talks.</p>
+    </div>
+
+    <p class="subhead">Tracking sites</p>
+    <ul class="directory">
+      <li>
+        <a href="https://margin-reading-desk.mikelgore.chatgpt.site/" target="_blank" rel="noopener">
+          <span class="site">Margin</span>
+          <span class="what">A living map of what I'm building, what I'm learning, and the connections in between.</span>
+          <span class="addr">margin-reading-desk.mikelgore.chatgpt.site ↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://watchdog-cae.mikelgore.chatgpt.site/" target="_blank" rel="noopener">
+          <span class="site">Watchdog Integration</span>
+          <span class="what">Tracking Watchdog's path into CAE and the systems administration suite.</span>
+          <span class="addr">watchdog-cae.mikelgore.chatgpt.site ↗</span>
+        </a>
+      </li>
+    </ul>
+
+    <p class="subhead">On GitHub — <a href="https://github.com/Mikelgore" target="_blank" rel="noopener">github.com/Mikelgore ↗</a></p>
+    <ul class="repos">
+      <li><span class="rname">Watchdog</span><span class="badge priv">Private</span></li>
+      <li><span class="rname">cae-engine</span><span class="badge priv">Private</span></li>
+      <li><a class="rname" href="https://github.com/Mikelgore/Roundtable" target="_blank" rel="noopener">Roundtable ↗</a><span class="badge pub">Public</span></li>
+      <li><a class="rname" href="https://github.com/Mikelgore/AMSP" target="_blank" rel="noopener">AMSP ↗</a><span class="badge pub">Public</span></li>
+      <li><span class="rname">cae-skills</span><span class="badge priv">Private</span><span class="rdesc">Security-practice agent skills</span></li>
+      <li><span class="rname">The-Adaptation-Engine</span><span class="badge priv">Private</span><span class="rdesc">Manuscript — Continuous Adaptation Engine</span></li>
+      <li><a class="rname" href="https://github.com/Mikelgore/UI" target="_blank" rel="noopener">UI ↗</a><span class="badge pub">Public</span><span class="rdesc">A flexible technician-facing web console for integrating tools</span></li>
+      <li><a class="rname" href="https://github.com/Mikelgore/AI-RMF" target="_blank" rel="noopener">AI-RMF ↗</a><span class="badge pub">Public</span><span class="rdesc">Documents that help with the RMF process for AI projects</span></li>
+      <li><a class="rname" href="https://github.com/Mikelgore/deep_motion_mag" target="_blank" rel="noopener">deep_motion_mag ↗</a><span class="badge pub">Public</span><span class="rdesc">Forked from 12dmodel/deep_motion_mag</span></li>
+    </ul>
+  </section>
+
+  <!-- Layers -->
+  <section id="layers">
+    <div class="sec-head"><span class="sec-no">VI.</span><h2>Layers</h2></div>
+    <p class="sec-sub">There is much to learn, but there is a pattern and a rhythm to everything. In the end it all ties together — it is up to us to find the connections to complete the circle.</p>
+
+    <div class="thesis">
+      <p>“Progress is the result of rapid, structured experimentation that overrides human bias.”</p>
+      <p class="src">A Unified Theory of Evolutionary Learning — the summary the Layers page builds toward.</p>
+    </div>
+
+    <ol class="phases">
+      <li><span class="pno">Phase 1 · The Foundation</span><h3>Understanding our limits</h3>
+        <p>Before you build a system, understand the hardware running it — humans. Harari: we cooperate through shared fictions, and must recognize them as fictions. Kahneman: System 1 is fast and biased — “what you see is all there is.” We need external structures to force objectivity.</p></li>
+      <li><span class="pno">Phase 2 · The Method</span><h3>Scientific falsification</h3>
+        <p>Treat everything as a hypothesis. Popper: you cannot prove a theory true, only false — so actively try to break your own ideas. JIT converts work into structured experiments; a defect falsifies the design. The Geek Way adds science as a norm: evidence over hierarchy.</p></li>
+      <li><span class="pno">Phase 3 · The Mechanics</span><h3>Speed and iteration</h3>
+        <p>Boyd's OODA loop — Observe, Orient, Decide, Act — cycled faster than the environment changes. Spear's swarming-and-solving is a micro-OODA loop; Kim &amp; Spear's simplification and amplification speed it up, and slowification (deliberate practice) makes speed possible when it counts.</p></li>
+      <li><span class="pno">Phase 4 · The Optimization</span><h3>Probability and creativity</h3>
+        <p>Creativity is a numbers game: the law of large numbers, Zipf's distribution, combinatorial recombination. Balance JIT's rigid structure (order) with swarming's freedom (chaos) — innovation lives at the edge of chaos.</p></li>
+    </ol>
+
+    <p class="subhead">The strands</p>
+    <ul class="strands">
+      <li><b>The High Velocity Edge</b> (Steven Spear) — leaders out-learn the competition: system-level seeing, swarming and solving, spreading new knowledge, leading by developing.</li>
+      <li><b>Wiring the Winning Organization</b> (Gene Kim &amp; Steven Spear) — slowification, simplification, amplification. Put decision-making as close as possible to the work being done.</li>
+      <li><b>Just-in-Time</b> — not inventory control but a mechanism for learning: strict specifications plus embedded diagnostic tests turn work into frequent structured experiments, solved close in time, place, process, and person.</li>
+      <li><b>Harari</b> — <em>Sapiens</em>, <em>Homo Deus</em>, <em>21 Lessons</em>, <em>Nexus</em>: everything is based on a story of some type. To win the listener, avoid negatively triggering System One with yours.</li>
+      <li><b>Kahneman</b> — <em>Thinking, Fast and Slow</em>: the capabilities and biases of fast thinking, and the pervasive influence of intuitive impressions.</li>
+      <li><b>John Boyd</b> — the OODA loop: a continuous cycle of learning and adaptation, won by cycling faster than an opponent.</li>
+      <li><b>Karl Popper</b> — falsification: science progresses by eliminating false theories, not by proving theories true. A theory that explains away every result is unfalsifiable.</li>
+      <li><b>The Geek Way</b> (Andrew McAfee) — science, ownership, speed, openness.</li>
+      <li><b>The Mathematics of Creativity</b> — quantity breeds quality (Simonton, Edison, Picasso); most ideas are noise, the signal is in the outliers; creativity is mostly recombination (Boden); time compounds like interest.</li>
+    </ul>
+    <p class="formula">Creativity = attempts × combinations × time × chaos-order</p>
+  </section>
+
+  <!-- OSCAL -->
+  <section id="oscal">
+    <div class="sec-head"><span class="sec-no">VII.</span><h2>OSCAL</h2></div>
+    <p class="sec-sub">This is how you arrive at the future state of RMF: control-related information in machine-readable formats. The Open Security Controls Assessment Language is a NIST-led initiative to move compliance from slow, paper-based check-the-box to a high-speed, automated mission capability.</p>
+
+    <ol class="points">
+      <li><span class="pno">1 · Continuous readiness</span><h3>From compliance to defensibility</h3>
+        <p>Static Word and Excel packages are out of date the moment they are signed. OSCAL converts them to machine-readable data (XML, JSON, YAML), so leadership sees real-time security posture instead of waiting months for a manual audit.</p></li>
+      <li><span class="pno">2 · Faster ATO</span><h3>Accelerating authorization</h3>
+        <p>Because OSCAL is data-centric, tools can talk to each other: an assessment tool checks a system and updates the Security Assessment Report without manual data entry — audit durations from months to minutes.</p></li>
+      <li><span class="pno">3 · Interoperability</span><h3>One language across the joint force</h3>
+        <p>Every agency uses different templates, so sharing risk data is notoriously difficult. OSCAL is a universal language for controls: a baseline built by one service can be ingested and understood by another instantly, facilitating reciprocity.</p></li>
+      <li><span class="pno">4 · Policy-as-code</span><h3>Intent, operationalized</h3>
+        <p>Policies and requirements baked into the code of the system. Leadership establishes machine-readable baselines, and every system meets the same rigorous standards automatically.</p></li>
+    </ol>
+
+    <p class="subhead">Resources</p>
+    <div class="reslinks">
+      <a href="https://pages.nist.gov/OSCAL/" target="_blank" rel="noopener">NIST OSCAL project ↗</a>
+      <a href="https://github.com/usnistgov/OSCAL/wiki" target="_blank" rel="noopener">OSCAL wiki ↗</a>
+      <a href="https://github.com/usnistgov/oscal-cli" target="_blank" rel="noopener">oscal-cli ↗</a>
+      <a href="https://www.servicenow.com/docs/r/governance-risk-compliance/grc-continuous-authorization-and-monitoring-workspace/oscal-cam-ws.html" target="_blank" rel="noopener">ServiceNow CAM OSCAL ↗</a>
+    </div>
+  </section>
+
+  <!-- RMF / CSRMC -->
+  <section id="rmf">
+    <div class="sec-head"><span class="sec-no">VIII.</span><h2>RMF / CSRMC — the Unified Gateway</h2></div>
+    <p class="sec-sub">Two concept-of-operations papers, a week apart: an inter-agency eMASS data clearing house that enables blind reciprocity — agencies trust the data without seeing whose it is.</p>
+
+    <div class="conops">
+      <article>
+        <span class="date">CONOPS · December 2, 2025</span>
+        <h3>The Unified RMF Gateway (URG)</h3>
+        <p>Thousands of identical systems are independently assessed and authorized, delaying speed to capability. The URG is a middleware clearing house — a secure API gateway between local eMASS instances that indexes control values while stripping source attribution.</p>
+        <ul>
+          <li><b>Blind reciprocity:</b> query by template hash; get back a confidence score, inheritable narratives, and compliance rates across thousands of active ATO packages.</li>
+          <li><b>The anonymization engine:</b> removes IPs, unit names, FQDNs, locations, POCs; retains CCI statuses, config hashes, patch levels, sanitized narratives.</li>
+          <li><b>Value-only storage:</b> the clearing house knows “Setting A = 1,” never whose system it is. Need-to-know by query, not browsing.</li>
+          <li>Aligned to the DoD Cybersecurity Reciprocity Playbook (March 2024): AO consortium, reciprocity search, artifact exchange, dispute resolution.</li>
+        </ul>
+        <a class="go" href="https://www.mikelgore.com/rmf" target="_blank" rel="noopener">Read the full URG CONOPS ↗</a>
+      </article>
+      <article>
+        <span class="date">CONOPS · December 11, 2025</span>
+        <h3>The Unified CSRMC Gateway (UCG)</h3>
+        <p>The same clearing house, recast for the Cybersecurity Risk Management Construct and its five-phase lifecycle — Design, Build, Test, Onboard, Operations. The UCG automates the reciprocity and inheritance tenets so velocity gained in Design and Build isn't lost in Test and Onboard.</p>
+        <ul>
+          <li><b>Compresses the middle:</b> trusted baselines at Design, hash validation at Build, automated comparison against prior evidence at Test, a high-confidence match report at Onboard.</li>
+          <li><b>AO authority unchanged:</b> it does not centralize ATO decisions or mandate reciprocity — risk acceptance stays with the designated AO. It surfaces evidence; it doesn't decide.</li>
+          <li><b>Statistical assurance:</b> cryptographic proof that systems are identical removes human bias from reciprocity.</li>
+          <li>Roadmap: DCSA pilot, gateway build, joint integration, full operational capability.</li>
+        </ul>
+        <a class="go" href="https://www.mikelgore.com/rmf/csrmc-gateway" target="_blank" rel="noopener">Read the full UCG CONOPS ↗</a>
+      </article>
+    </div>
+    <p class="sec-sub" style="margin-top:24px">Both papers make the same bet: the bottleneck is not AO authority but the lack of an enterprise mechanism to reuse validated evidence across organizational boundaries. Package creation from months to days, without increasing risk ownership or staffing.</p>
+  </section>
+
+  <!-- AI/ML -->
+  <section id="aiml">
+    <div class="sec-head"><span class="sec-no">IX.</span><h2>AI / ML Topics</h2></div>
+    <p class="sec-sub">Field notes on agents and AI security — tools worth watching, challenges worth stealing from, and the courses underneath.</p>
+
+    <ul class="ledger">
+      <li>
+        <span class="kind">Agentic IDE</span>
+        <div>
+          <h3>Google Antigravity</h3>
+          <p>An agentic development platform evolving the IDE into the agent-first era: developers manage agents across workspaces — editor, terminal, browser — with verification through tasks and artifacts. Noted November 28, 2025.</p>
+        </div>
+        <a class="go" href="https://antigravity.google/docs/get-started" target="_blank" rel="noopener">Docs ↗</a>
+      </li>
+      <li>
+        <span class="kind">AI security</span>
+        <div>
+          <h3>AI Cyber Challenge — open source archive</h3>
+          <p>DARPA's AIxCC, with ARPA-H, set out to safeguard the software critical to all Americans. All 7 finalist teams released their Cyber Reasoning Systems open-source — competition infrastructure, challenges, the CRUMBS benchmark, and harness documentation. Atlanta's 42 Beyond Bug won; their CRS is public too.</p>
+        </div>
+        <a class="go" href="https://archive.aicyberchallenge.com/" target="_blank" rel="noopener">Archive ↗</a>
+      </li>
+      <li>
+        <span class="kind">Agent · Nov 2025</span>
+        <div>
+          <h3>OpenAI Aardvark</h3>
+          <p>A GPT-5 agent that detects and fixes vulnerabilities: threat-model the repository, scan commits against the model, validate by exploiting in a sandbox, then generate Codex patches for one-click application after review. LLM reasoning instead of fuzzing — it spots logic errors too.</p>
+        </div>
+        <a class="go" href="https://cybersecuritynews.com/aardvark-gpt-5-agent/" target="_blank" rel="noopener">Article ↗</a>
+      </li>
+      <li>
+        <span class="kind">Protocol</span>
+        <div>
+          <h3>Agent Payments Protocol (AP2)</h3>
+          <p>Google's open protocol, built with leading payments and technology companies, to securely initiate agent-led payments across platforms — an extension of Agent2Agent (A2A) and the Model Context Protocol (MCP).</p>
+        </div>
+        <a class="go" href="https://goo.gle/ap2" target="_blank" rel="noopener">AP2 ↗</a>
+      </li>
+      <li>
+        <span class="kind">Worth watching</span>
+        <div>
+          <h3>MCP with Docker — NetworkChuck</h3>
+          <p>“You need to learn MCP right now.” A clear, easy-to-follow walkthrough of the Model Context Protocol: real tools through APIs instead of clunky GUIs, custom MCP servers in Docker, connecting AI to Obsidian, Brave, Kali Linux, and more. Highly recommended.</p>
+        </div>
+        <a class="go" href="https://lnkd.in/eTBvRvd5" target="_blank" rel="noopener">Video ↗</a>
+      </li>
+    </ul>
+
+    <p class="subhead">AI Security Strategy</p>
+    <p style="max-width:760px; color:var(--soft); margin:0">The strategy page anchors on the same AIxCC archive: advance cybersecurity technology <em>and</em> ensure it is applied to secure the code we all rely on — finalist systems, infrastructure, challenges, and benchmarks, open for anyone to test, use, and build on. <a href="https://www.mikelgore.com/aiml-topics/ai-security-strategy" target="_blank" rel="noopener">AI Security Strategy page ↗</a> · <a href="https://aicyberchallenge.com/" target="_blank" rel="noopener">aicyberchallenge.com ↗</a></p>
+
+    <p class="subhead">Courses on the shelf</p>
+    <ul class="chips">
+      <li>OpenAI GPTs: Creating Your Own Custom AI Assistants</li>
+      <li>ChatGPT + Cybersecurity: AI-Powered Tabletops &amp; Training</li>
+      <li>Generative AI for Leaders</li>
+      <li>Generative AI &amp; AI Agent Organizational Strategy for Leaders</li>
+      <li>Generative AI Cybersecurity &amp; Privacy for Leaders: A Primer</li>
+      <li>Trustworthy Generative AI</li>
+      <li>Supervised Machine Learning: Regression and Classification</li>
+      <li>Generative AI with Large Language Models</li>
+      <li>Change Management for Generative AI</li>
+    </ul>
+  </section>
+
+  <!-- Emergency Sites -->
+  <section id="holes">
+    <div class="sec-head"><span class="sec-no">X.</span><h2>Emergency Sites et al.</h2></div>
+    <p class="sec-sub">50 legendary internet rabbit holes you can spend hours exploring — live satellites, ship traffic, historical maps, museum collections. Via Steven @stevencoder9. Keep for emergencies of curiosity.</p>
+    <div class="hole-search">
+      <input type="search" id="hole-q" placeholder="Search the rabbit holes…" aria-label="Search the 50 rabbit-hole links">
+      <span class="hole-count" id="hole-count" aria-live="polite"></span>
+    </div>
+    <ol class="holes" id="holes-list">
+      <li><a href="https://zoom.earth" target="_blank" rel="noopener"><span class="n">1.</span><span class="d">zoom.earth</span><span class="w">Watch the world via live satellite imagery</span></a></li>
+      <li><a href="https://flightradar24.com" target="_blank" rel="noopener"><span class="n">2.</span><span class="d">flightradar24.com</span><span class="w">See every plane currently in the sky</span></a></li>
+      <li><a href="https://marinetraffic.com" target="_blank" rel="noopener"><span class="n">3.</span><span class="d">marinetraffic.com</span><span class="w">Track all ships at sea in real time</span></a></li>
+      <li><a href="https://windy.com" target="_blank" rel="noopener"><span class="n">4.</span><span class="d">windy.com</span><span class="w">Live map of winds and storms</span></a></li>
+      <li><a href="https://lightningmaps.org" target="_blank" rel="noopener"><span class="n">5.</span><span class="d">lightningmaps.org</span><span class="w">Watch lightning strikes hitting Earth in real time</span></a></li>
+      <li><a href="https://earthquake.usgs.gov" target="_blank" rel="noopener"><span class="n">6.</span><span class="d">earthquake.usgs.gov</span><span class="w">Live list of recent earthquakes</span></a></li>
+      <li><a href="https://submarinecablemap.com" target="_blank" rel="noopener"><span class="n">7.</span><span class="d">submarinecablemap.com</span><span class="w">Ocean cables carrying the internet</span></a></li>
+      <li><a href="https://globalforestwatch.org" target="_blank" rel="noopener"><span class="n">8.</span><span class="d">globalforestwatch.org</span><span class="w">Watch forests disappear from space</span></a></li>
+      <li><a href="https://worldometers.info" target="_blank" rel="noopener"><span class="n">9.</span><span class="d">worldometers.info</span><span class="w">The world's statistics, second by second</span></a></li>
+      <li><a href="https://internetlivestats.com" target="_blank" rel="noopener"><span class="n">10.</span><span class="d">internetlivestats.com</span><span class="w">Current number of tweets and searches being posted</span></a></li>
+      <li><a href="https://thetruesize.com" target="_blank" rel="noopener"><span class="n">11.</span><span class="d">thetruesize.com</span><span class="w">Compare the true sizes of countries</span></a></li>
+      <li><a href="https://oldmapsonline.org" target="_blank" rel="noopener"><span class="n">12.</span><span class="d">oldmapsonline.org</span><span class="w">Maps from centuries ago</span></a></li>
+      <li><a href="https://davidrumsey.com" target="_blank" rel="noopener"><span class="n">13.</span><span class="d">davidrumsey.com</span><span class="w">Archive of 150,000 historical maps</span></a></li>
+      <li><a href="https://openstreetmap.org" target="_blank" rel="noopener"><span class="n">14.</span><span class="d">openstreetmap.org</span><span class="w">World map drawn by volunteers</span></a></li>
+      <li><a href="https://window-swap.com" target="_blank" rel="noopener"><span class="n">15.</span><span class="d">window-swap.com</span><span class="w">Look out the window of a random person around the world</span></a></li>
+      <li><a href="https://virtualvacation.us" target="_blank" rel="noopener"><span class="n">16.</span><span class="d">virtualvacation.us</span><span class="w">Virtual walks through cities</span></a></li>
+      <li><a href="https://mapcrunch.com" target="_blank" rel="noopener"><span class="n">17.</span><span class="d">mapcrunch.com</span><span class="w">Teleport to a random spot on Earth</span></a></li>
+      <li><a href="https://atlasobscura.com" target="_blank" rel="noopener"><span class="n">18.</span><span class="d">atlasobscura.com</span><span class="w">Catalog of the world's strangest places</span></a></li>
+      <li><a href="https://neal.fun" target="_blank" rel="noopener"><span class="n">19.</span><span class="d">neal.fun</span><span class="w">Interactive knowledge experiences</span></a></li>
+      <li><a href="https://htwins.net/scale2" target="_blank" rel="noopener"><span class="n">20.</span><span class="d">htwins.net/scale2</span><span class="w">Scale journey from atom to universe</span></a></li>
+      <li><a href="https://eyes.nasa.gov" target="_blank" rel="noopener"><span class="n">21.</span><span class="d">eyes.nasa.gov</span><span class="w">Explore the solar system in 3D</span></a></li>
+      <li><a href="https://stellarium-web.org" target="_blank" rel="noopener"><span class="n">22.</span><span class="d">stellarium-web.org</span><span class="w">Real sky map in your browser</span></a></li>
+      <li><a href="https://apod.nasa.gov" target="_blank" rel="noopener"><span class="n">23.</span><span class="d">apod.nasa.gov</span><span class="w">NASA's astronomy picture of the day</span></a></li>
+      <li><a href="https://images.nasa.gov" target="_blank" rel="noopener"><span class="n">24.</span><span class="d">images.nasa.gov</span><span class="w">NASA's entire visual archive, free</span></a></li>
+      <li><a href="https://pudding.cool" target="_blank" rel="noopener"><span class="n">25.</span><span class="d">pudding.cool</span><span class="w">Visual articles told through data</span></a></li>
+      <li><a href="https://ourworldindata.org" target="_blank" rel="noopener"><span class="n">26.</span><span class="d">ourworldindata.org</span><span class="w">The state of the world with real data</span></a></li>
+      <li><a href="https://gapminder.org" target="_blank" rel="noopener"><span class="n">27.</span><span class="d">gapminder.org</span><span class="w">What we mistakenly think we know about the world</span></a></li>
+      <li><a href="https://informationisbeautiful.net" target="_blank" rel="noopener"><span class="n">28.</span><span class="d">informationisbeautiful.net</span><span class="w">Visualizing complex data</span></a></li>
+      <li><a href="https://data.worldbank.org" target="_blank" rel="noopener"><span class="n">29.</span><span class="d">data.worldbank.org</span><span class="w">World Bank's open data</span></a></li>
+      <li><a href="https://data.tuik.gov.tr" target="_blank" rel="noopener"><span class="n">30.</span><span class="d">data.tuik.gov.tr</span><span class="w">Turkey's official statistics database</span></a></li>
+      <li><a href="https://archive.org" target="_blank" rel="noopener"><span class="n">31.</span><span class="d">archive.org</span><span class="w">Archive of millions of books, films, and software</span></a></li>
+      <li><a href="https://gutenberg.org" target="_blank" rel="noopener"><span class="n">32.</span><span class="d">gutenberg.org</span><span class="w">70,000 free books whose copyrights have expired</span></a></li>
+      <li><a href="https://openlibrary.org" target="_blank" rel="noopener"><span class="n">33.</span><span class="d">openlibrary.org</span><span class="w">Record of every book in the world</span></a></li>
+      <li><a href="https://loc.gov" target="_blank" rel="noopener"><span class="n">34.</span><span class="d">loc.gov</span><span class="w">U.S. Library of Congress digital archive</span></a></li>
+      <li><a href="https://europeana.eu" target="_blank" rel="noopener"><span class="n">35.</span><span class="d">europeana.eu</span><span class="w">Europe's cultural heritage archive</span></a></li>
+      <li><a href="https://dp.la" target="_blank" rel="noopener"><span class="n">36.</span><span class="d">dp.la</span><span class="w">America's digital library collection</span></a></li>
+      <li><a href="https://artsandculture.google.com" target="_blank" rel="noopener"><span class="n">37.</span><span class="d">artsandculture.google.com</span><span class="w">Tour museums from home</span></a></li>
+      <li><a href="https://rijksmuseum.nl" target="_blank" rel="noopener"><span class="n">38.</span><span class="d">rijksmuseum.nl</span><span class="w">Download artworks in high resolution</span></a></li>
+      <li><a href="https://wikiart.org" target="_blank" rel="noopener"><span class="n">39.</span><span class="d">wikiart.org</span><span class="w">Archive of 250,000 artworks</span></a></li>
+      <li><a href="https://publicdomainreview.org" target="_blank" rel="noopener"><span class="n">40.</span><span class="d">publicdomainreview.org</span><span class="w">Forgotten visual treasures of history</span></a></li>
+      <li><a href="https://openculture.com" target="_blank" rel="noopener"><span class="n">41.</span><span class="d">openculture.com</span><span class="w">Free archive of culture and education</span></a></li>
+      <li><a href="https://metmuseum.org" target="_blank" rel="noopener"><span class="n">42.</span><span class="d">metmuseum.org</span><span class="w">Met Museum's open collection</span></a></li>
+      <li><a href="https://musicmap.info" target="_blank" rel="noopener"><span class="n">43.</span><span class="d">musicmap.info</span><span class="w">Family tree of music genres</span></a></li>
+      <li><a href="https://radiooooo.com" target="_blank" rel="noopener"><span class="n">44.</span><span class="d">radiooooo.com</span><span class="w">Pick a country and decade to listen to that era</span></a></li>
+      <li><a href="https://listen.hatnote.com" target="_blank" rel="noopener"><span class="n">45.</span><span class="d">listen.hatnote.com</span><span class="w">Turn Wikipedia edits into audio</span></a></li>
+      <li><a href="https://wikipedia.org" target="_blank" rel="noopener"><span class="n">46.</span><span class="d">wikipedia.org</span><span class="w">Random knowledge well</span></a></li>
+      <li><a href="https://timeanddate.com" target="_blank" rel="noopener"><span class="n">47.</span><span class="d">timeanddate.com</span><span class="w">Time, sunrises, and sky events</span></a></li>
+      <li><a href="https://sciencedaily.com" target="_blank" rel="noopener"><span class="n">48.</span><span class="d">sciencedaily.com</span><span class="w">Live stream of science news</span></a></li>
+      <li><a href="https://arxiv.org" target="_blank" rel="noopener"><span class="n">49.</span><span class="d">arxiv.org</span><span class="w">Free preprints of scientific papers</span></a></li>
+      <li><a href="https://observablehq.com" target="_blank" rel="noopener"><span class="n">50.</span><span class="d">observablehq.com</span><span class="w">Visualize data with live code</span></a></li>
+    </ol>
+    <button type="button" class="showall" id="holes-toggle" aria-expanded="false" aria-controls="holes-list"></button>
+  </section>
+
+  <!-- Constellation -->
+  <section id="links">
+    <div class="sec-head"><span class="sec-no">XI.</span><h2>The constellation</h2></div>
+    <p class="sec-sub">This page is one of several. Each site keeps its own job, and they point at one another.</p>
+    <ul class="directory">
+      <li>
+        <a href="https://goretech.net/" target="_blank" rel="noopener">
+          <span class="site">goretech.net</span>
+          <span class="what">the business site</span>
+          <span class="addr">goretech.net ↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://margin-reading-desk.mikelgore.chatgpt.site/" target="_blank" rel="noopener">
+          <span class="site">Margin</span>
+          <span class="what">the reading desk — personal book tracking</span>
+          <span class="addr">margin-reading-desk.mikelgore.chatgpt.site ↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://watchdog-cae.mikelgore.chatgpt.site/" target="_blank" rel="noopener">
+          <span class="site">Watchdog</span>
+          <span class="what">CAE integration progress</span>
+          <span class="addr">watchdog-cae.mikelgore.chatgpt.site ↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://mikelgore.blogspot.com/" target="_blank" rel="noopener">
+          <span class="site">Blog</span>
+          <span class="what">the running log of what I'm learning</span>
+          <span class="addr">mikelgore.blogspot.com ↗</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <footer class="sitefoot">
+    <div class="fleuron" aria-hidden="true">❦</div>
+    <p class="line">“All land is rented in some form.”</p>
+    <p class="small">folie à millions · Mikel Gore<br>
+    <span class="mono">mikelgore.com</span></p>
+    <p class="small" style="margin-top:18px"><a class="backtoplink" href="#top">↑ Back to top</a></p>
+  </footer>
+
+</main>
+
+
+<script>
+var BOOKS = [
+  {t:"The Kill Chain", c:"war", b:"From a former senior advisor to Senator John McCain: an urgent wake-up call about how new technologies are threatening America's military might.", take:"read this if…"},
+  {t:"Project Maven", c:"war", b:"The dramatic story of the secretive decade-long Pentagon campaign to bring AI-powered targeting systems onto the battlefield.", take:"the chapter that matters is…"},
+  {t:"Unit X", c:"war", b:"Shortlisted for the 2024 Financial Times Business Book of the Year — how technology will change the future of warfare.", take:"what it changed in my thinking…"},
+  {t:"On Character", c:"war", b:"Reflections on character and who we choose to be, from the bestselling author of Team of Teams. “How to measure a life?”", take:"read this if…"},
+  {t:"Rewired", a:"McKinsey — second edition", c:"agents", b:"Five experienced McKinsey leaders update their widely read guide to planning and implementing AI transformations, start to finish.", take:"the chapter that matters is…"},
+  {t:"AI Native", a:"Kai-Fu Lee", c:"agents", b:"A sweeping roadmap for business leaders in the AI age, when every organization must rethink how it operates, competes, and creates value.", take:"what it changed in my thinking…"},
+  {t:"Building Applications with AI Agents", c:"agents", b:"As models grow more capable, a new design pattern has emerged: AI agents, combining tools, knowledge, memory, and learning.", take:"read this if…"},
+  {t:"AI Agents in Action", c:"agents", b:"A proven framework for developing practical agents that handle real-world business and personal tasks.", take:"the chapter that matters is…"},
+  {t:"Agentic Artificial Intelligence", c:"agents", b:"A practical, non-technical guide for business leaders and curious minds — agentic AI without the hype or the jargon.", take:"what it changed in my thinking…"},
+  {t:"The Human-Agent Orchestrator", c:"agents", b:"The bottleneck in AI transformation is no longer the technology — it is the management layer. Companies achieving outsized gains aren't using radically better models; they are managing hybrid human-agent teams differently. “Stop clicking, start conducting.”", report:["We are the last generation to manage only humans. The next will manage hybrid teams of humans and AI agents. Most leaders are not ready.","Human-Agent Orchestration is that layer: a new discipline for designing, directing, and scaling work across humans and AI agents. Built from four years of research across 432 organizations and hard lessons learned in the field.","Not how to build AI agents. How to lead them. Old leadership controlled the work. New leadership designs the system that produces it. Stop clicking. Start conducting."]},
+  {t:"Master Ollama: The Speed Playbook", c:"craft", b:"You installed Ollama. Pulled a model. Thirteen minutes later, you got a response. Local AI was supposed to give you speed…", take:"the chapter that matters is…"},
+  {t:"n8n Book for Beginners", c:"craft", b:"Automate. Innovate. Build agentic workflows with n8n — tools that work for you instead of making you work harder.", take:"what it changed in my thinking…"},
+  {t:"Vibe Coding", c:"craft", b:"GenAI is fundamentally changing software development. Programmers no longer need to toil over code and syntax.", take:"read this if…"},
+  {t:"AI Engineering", c:"craft", b:"Lowered barriers to building AI products, and the model-as-a-service approach that turned AI into a powerful development tool.", take:"the chapter that matters is…"},
+  {t:"AI and Machine Learning for Coders", a:"Laurence Moroney", c:"craft", b:"A hands-on, code-first approach for programmers moving into AI — build confidence while you learn the key topics.", take:"what it changed in my thinking…"},
+  {t:"Learning DevSecOps", a:"Steve Suehring", c:"craft", b:"How organizations maintain 24-7 internet-scale operations — and integrate security while deploying new features.", take:"read this if…"},
+  {t:"Ansible for DevOps", c:"craft", b:"A practical, step-by-step guide to using Ansible for DevOps automation, from beginner to intermediate.", take:"the chapter that matters is…"},
+  {t:"Azure AI Engineer Associate (AI-102) Study Guide", c:"craft", b:"With Microsoft Azure leading the pack in AI services, demand for AI skills is higher than ever.", take:"what it changed in my thinking…"},
+  {t:"The Essential Drucker", a:"Peter F. Drucker", c:"mgmt", b:"Father of modern management, social commentator, and preeminent business philosopher — sixty years of analyzing economics and society.", take:"read this if…"},
+  {t:"Managing Oneself", a:"Peter F. Drucker", c:"mgmt", b:"Today's successful careers are not planned out in advance. Take responsibility for managing your future, in and out of the office.", take:"the chapter that matters is…"},
+  {t:"Theory of the Business", a:"Peter F. Drucker", c:"mgmt", b:"Drawn from Drucker's long business, consulting, and writing career.", take:"what it changed in my thinking…"},
+  {t:"Deming's Journey to Profound Knowledge", c:"mgmt", b:"From the birth of modern industry to winning WWII to Japan's Economic Miracle — W. Edwards Deming and quality management.", take:"read this if…"},
+  {t:"Leaders Eat Last", a:"Simon Sinek", c:"mgmt", b:"The New York Times bestseller by the author of Start With Why, with an expanded chapter on leading millennials.", take:"the chapter that matters is…"},
+  {t:"Process Improvement Specialist and Artificial Intelligence", c:"mgmt", b:"See how work actually moves, identify friction without blaming people, use evidence before opinion — and apply AI without handing judgment to the tool.", take:"what it changed in my thinking…"},
+  {t:"Output to Outcome", c:"mgmt", b:"In the Age of AI, the constraint has shifted from producing outputs to delivering outcomes.", take:"read this if…"},
+  {t:"Hyperadaptive", c:"mgmt", b:"This isn't another book about AI technology. It's about the organizational evolution that AI demands.", take:"the chapter that matters is…"},
+  {t:"Progressive Delivery", c:"mgmt", b:"Knocking down the wall between software users and software makers: how do you know you're delivering the right thing to the right person at the right time?", take:"what it changed in my thinking…"},
+  {t:"The Systems Thinker: Analytical Skills", c:"mgmt", b:"Raise the level of your mental performance: the logical structure of good and bad reasoning, evidence, and common fallacies.", take:"read this if…"},
+  {t:"The Infinity Machine", c:"agents", b:"A landmark reckoning, based on unprecedented access, with one of the defining companies of the AI era.", take:"the chapter that matters is…"},
+  {t:"Irreplaceable", c:"agents", b:"Boost your career using AI without losing your job to automation — and avoid the “AI Obesity” trap.", take:"what it changed in my thinking…"},
+  {t:"Generative AI in Practice", c:"agents", b:"Generative AI is rewriting the rulebook — industrial design, writing code, synthetic voices, composing music, genetic breakthroughs.", take:"read this if…"},
+  {t:"Intelligent Automation", c:"agents", b:"The first reference book on intelligent automation, also called hyperautomation.", take:"the chapter that matters is…"},
+  {t:"Understanding Artificial Intelligence: Of Minds and Machines", a:"Patrick Grim", c:"agents", b:"A philosopher traces AI from ancient legends to the neural networks behind today's breakthroughs.", take:"what it changed in my thinking…"},
+  {t:"A World Without Work", c:"mgmt", b:"An Oxford economist's patient, authoritative look at what automation means for work.", take:"read this if…"},
+  {t:"The Singularity Is Nearer", c:"agents", b:"The successor to The Singularity Is Near explores how technology will transform the human race in the decades to come.", take:"the chapter that matters is…"},
+  {t:"The Geek Way", a:"Andrew McAfee", c:"mgmt", b:"The radical mindset that drives extraordinary results — success driven by four behavioral norms: speed, ownership, science, and openness.", report:["The Geek Way = Speed + Ownership + Science + Openness. A cultural operating system for thriving in uncertainty.","Some of the highlights from the book are thought provoking, and bitter lessons to take in. There is a great deal of knowledge and wisdom to be taken away from this book. Andrew is a great writer and very intelligent thinker."]},
+  {t:"Wiring the Winning Organization", a:"Gene Kim & Steven J. Spear", c:"mgmt", b:"Why some organizations consistently outperform their peers — closing the gap between goals and real-world results through simplification, slowification, and amplification.", report:["Slowification makes problem-solving easier. Simplification makes the problems themselves easier to solve. Amplification makes it more obvious when there are problems.","The systematic application of slowification, simplification, and amplification mechanisms reduces the distractions of figuring out how to fit into the larger enterprise and makes it quicker and easier to solve practical problems."]},
+  {t:"The High-Velocity Edge", a:"Steven Spear — second edition", c:"mgmt", b:"How the best organizations outperform in cost, speed, innovation, and service — systemizing innovation into a reliable, everyday capability.", take:"read this if…"},
+  {t:"Unbundling the Enterprise", a:"Stephen Fishman & Matt McLarty", c:"mgmt", b:"APIs, optionality, and the science of happy accidents — unbundle a company's functions into reusable digital building blocks that recombine to seize new opportunities.", report:["The project ahead is about tearing down those walls and “unbundling” the value trapped inside.","We are moving toward a paradigm where we stop being operators of specific software and start being commanders of a unified capability. Instead of going to the tool, we bring the tool's specific “value currency” into a single, custom-designed interface.","This is the shift from managing tools to mastering the mission."]},
+  {t:"Flow Engineering", a:"Steve Pereira & Andrew Davis", c:"mgmt", b:"From value stream mapping to effective action — five key maps, fast-paced workshops, and “flow conversations” that surface tangled dependencies and unspoken assumptions.", take:"the chapter that matters is…"},
+  {t:"Accelerate", a:"Nicole Forsgren, Jez Humble & Gene Kim", c:"craft", b:"Building and scaling high-performing technology organizations — four years of research proving software delivery performance is a key differentiator for any business.", take:"what it changed in my thinking…"},
+  {t:"Team Topologies", a:"Matthew Skelton & Manuel Pais", c:"mgmt", b:"Organizing business and technology teams for fast flow — four fundamental team types and three interaction patterns.", take:"read this if…"},
+  {t:"The Whole Brain Business Book", a:"second edition", c:"mgmt", b:"Unlocking whole-brain thinking in organizations, teams, and individuals — the Herrmann Brain Dominance Instrument and four thinking quadrants: analytical, practical, relational, experimental.", take:"the chapter that matters is…"},
+  {t:"Project Zero Trust", a:"George Finney", c:"craft", b:"A story about aligning security and the business — John Kindervag's 5-step Zero Trust methodology told through a fictional breach.", take:"what it changed in my thinking…"},
+  {t:"A Seat at the Table", a:"Mark Schwartz", c:"mgmt", b:"IT leadership in the age of agility — IT as an integral part of the value-creation engine, not a service desk.", take:"read this if…"},
+  {t:"The Goal", a:"Eliyahu Goldratt — 30th anniversary edition", c:"mgmt", b:"The business novel behind the Theory of Constraints: a plant manager with 90 days to turn around a failing factory, learning to find and manage bottlenecks.", take:"the chapter that matters is…"},
+  {t:"Learning Agile", c:"craft", b:"Understanding Scrum, XP, Lean, and Kanban — grounded in agile's underlying principles, then four well-used methods compared.", take:"what it changed in my thinking…"},
+  {t:"The DevOps Handbook", a:"second edition", c:"craft", b:"The practical framework behind The Phoenix Project — the Three Ways: flow, feedback, and continual learning and experimentation.", take:"read this if…"},
+  {t:"The Unicorn Project", a:"Gene Kim", c:"craft", b:"The Phoenix Project from the developer's side: Maxine, exiled to the troubled project, finds the Coalition of the Willing and the Five Ideals.", take:"the chapter that matters is…"},
+  {t:"The Phoenix Project", c:"craft", b:"The book that started the movement — an IT manager promoted into chaos learns to see IT work as a manufacturing plant, through DevOps and the Theory of Constraints.", take:"what it changed in my thinking…"},
+  {t:"Nexus", a:"Yuval Noah Harari — 2024", c:"agents", b:"A brief history of information networks from the Stone Age to AI.", take:"Connection over truth: information's primary role is to link people into networks, and those networks often prioritize social order and shared fictions over objective reality. AI is not a passive tool — it is an autonomous agent.", takeLabel:"My take — from my Education notes"},
+  {t:"21 Lessons for the 21st Century", a:"Yuval Noah Harari — 2018", c:"agents", b:"Harari on the century ahead: biotech fused with infotech, post-truth, and the collapse of the liberal story.", take:"The most important skill is no longer specific technical knowledge, but the ability to learn, unlearn, and maintain emotional balance throughout constant change.", takeLabel:"My take — from my Education notes"},
+  {t:"Homo Deus", a:"Yuval Noah Harari — 2017", c:"agents", b:"A brief history of tomorrow — the new human agenda of immortality, happiness, and divinity.", take:"Intelligence and consciousness are decoupling: AI is creating highly intelligent non-conscious systems that can outperform humans in tasks from driving to medical diagnosis.", takeLabel:"My take — from my Education notes"},
+  {t:"Sapiens", a:"Yuval Noah Harari — 2015", c:"agents", b:"A brief history of humankind — how shared fictions let Sapiens cooperate in numbers no other animal can match.", take:"The Cognitive Revolution let us communicate about things that don't exist — religion, money, laws, nations — and that shared imagination is the bedrock of civilization.", takeLabel:"My take — from my Education notes"},
+  {t:"Quantum Supremacy", c:"agents", b:"The quantum computer revolution will change everything.", take:"read this if…"},
+  {t:"The Coming Wave", c:"agents", b:"AI, power, and our future.", take:"the chapter that matters is…"},
+  {t:"Ghost Fleet", c:"war", b:"A novel of the next world war.", take:"what it changed in my thinking…"},
+  {t:"Human Compatible", c:"agents", b:"Artificial intelligence and the problem of control.", take:"read this if…"},
+  {t:"AI 2041", c:"agents", b:"Ten visions for our future.", take:"the chapter that matters is…"},
+  {t:"Life 3.0", c:"agents", b:"Being human in the age of artificial intelligence.", take:"what it changed in my thinking…"},
+  {t:"Age of Invisible Machines", c:"agents", b:"A practical guide to a hyper-automated ecosystem.", take:"read this if…"},
+  {t:"Thinking, Fast and Slow", a:"Daniel Kahneman", c:"mgmt", b:"Two systems drive the way we think: System One is fast, intuitive, and emotional; System Two is slower, more deliberative, and more logical.", take:"the chapter that matters is…"},
+  {t:"Team of Teams", c:"war", b:"New rules of engagement for a complex world.", take:"what it changed in my thinking…"},
+  {t:"Psycho-Cybernetics", a:"updated and expanded", c:"mgmt", b:"From the Psychology and Management shelf on Education — Kahneman's theory has since been used to assist in designing a new kind of AI model.", take:"read this if…"}
+
+];
+
+var CATS = {war:"War & strategy", agents:"AI & agents", mgmt:"Management & systems", craft:"Craft & tools"};
+var shelf = document.getElementById("shelf");
+var count = document.getElementById("count");
+
+BOOKS.forEach(function(book){
+  var el = document.createElement("article");
+  el.className = "book";
+  el.dataset.cat = book.c;
+  var author = book.a ? '<p class="author">' + book.a + '</p>' : '';
+  var takeHtml;
+  if (book.report) {
+    takeHtml = '<details class="take report"><summary><b>My take — book report</b><span class="read">read the excerpt</span></summary>' +
+      book.report.map(function(p){ return '<p>' + p + '</p>'; }).join('') +
+      '<p class="full"><a href="https://www.mikelgore.com/education/book-reports" target="_blank" rel="noopener">Full report on the Book Reports page ↗</a></p></details>';
+  } else {
+    takeHtml = '<div class="take' + (book.takeLabel ? ' written' : '') + '"><b>' +
+      (book.takeLabel || 'My take — to write') + '</b>' + book.take + '</div>';
+  }
+  el.innerHTML =
+    '<span class="cat">' + CATS[book.c] + '</span>' +
+    '<h3>' + book.t + '</h3>' + author +
+    '<p class="blurb">' + book.b + '</p>' + takeHtml;
+  shelf.appendChild(el);
+});
+
+var BOOKS_PAGE = 12, booksExpanded = false, currentFilter = "all";
+var booksToggle = document.getElementById("books-toggle");
+function applyFilter(f){
+  currentFilter = f;
+  var matched = 0, visible = 0;
+  shelf.querySelectorAll(".book").forEach(function(el){
+    var match = (f === "all" || el.dataset.cat === f);
+    if (match) matched++;
+    var show = match && (booksExpanded || visible < BOOKS_PAGE);
+    el.hidden = !show;
+    if (show) visible++;
+  });
+  count.textContent = "Showing " + visible + " of " + matched +
+    (matched === 1 ? " book" : " books") +
+    (f === "all" ? " on the shelf" : " on this shelf");
+  if (matched > BOOKS_PAGE) {
+    booksToggle.hidden = false;
+    booksToggle.textContent = booksExpanded
+      ? "Show fewer books ↑"
+      : "Show all " + matched + " books ↓";
+    booksToggle.setAttribute("aria-expanded", booksExpanded ? "true" : "false");
+  } else {
+    booksToggle.hidden = true;
+  }
+}
+booksToggle.addEventListener("click", function(){
+  booksExpanded = !booksExpanded;
+  applyFilter(currentFilter);
+  if (!booksExpanded) document.getElementById("books").scrollIntoView();
+});
+document.querySelectorAll(".filters button").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    document.querySelectorAll(".filters button").forEach(function(b){
+      b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+    });
+    booksExpanded = false;
+    applyFilter(btn.dataset.filter);
+  });
+});
+
+var holeQ = document.getElementById("hole-q");
+var holeList = document.getElementById("holes-list");
+var holeCount = document.getElementById("hole-count");
+var HOLES_PAGE = 12, holesExpanded = false;
+var holesToggle = document.getElementById("holes-toggle");
+function filterHoles(){
+  var q = holeQ.value.trim().toLowerCase(), matched = 0, visible = 0;
+  holeList.querySelectorAll("li").forEach(function(li){
+    var match = !q || li.textContent.toLowerCase().indexOf(q) !== -1;
+    if (match) matched++;
+    var show = match && (!!q || holesExpanded || visible < HOLES_PAGE);
+    li.hidden = !show;
+    if (show) visible++;
+  });
+  holeCount.textContent = q
+    ? matched + " of 50 rabbit holes match"
+    : "Showing " + visible + " of 50 rabbit holes";
+  if (!q && matched > HOLES_PAGE) {
+    holesToggle.hidden = false;
+    holesToggle.textContent = holesExpanded
+      ? "Show fewer rabbit holes ↑"
+      : "Show all 50 rabbit holes ↓";
+    holesToggle.setAttribute("aria-expanded", holesExpanded ? "true" : "false");
+  } else {
+    holesToggle.hidden = true;
+  }
+}
+holesToggle.addEventListener("click", function(){
+  holesExpanded = !holesExpanded;
+  filterHoles();
+  if (!holesExpanded) document.getElementById("holes").scrollIntoView();
+});
+holeQ.addEventListener("input", filterHoles);
+filterHoles();
+applyFilter("all");
+
+/* nav menus */
+var menubtn = document.getElementById("menubtn");
+var sitenav = document.getElementById("sitenav");
+var wsBtn = document.getElementById("workshop-btn");
+var wsMenu = document.getElementById("workshop-menu");
+function setMenu(open){
+  sitenav.classList.toggle("open", open);
+  menubtn.setAttribute("aria-expanded", open ? "true" : "false");
+}
+function setWorkshop(open){
+  wsMenu.classList.toggle("open", open);
+  wsBtn.setAttribute("aria-expanded", open ? "true" : "false");
+}
+menubtn.addEventListener("click", function(){
+  setMenu(!sitenav.classList.contains("open"));
+});
+wsBtn.addEventListener("click", function(e){
+  e.stopPropagation();
+  setWorkshop(!wsMenu.classList.contains("open"));
+});
+document.addEventListener("click", function(e){
+  if (!wsMenu.contains(e.target) && e.target !== wsBtn) setWorkshop(false);
+});
+document.addEventListener("keydown", function(e){
+  if (e.key === "Escape") { setWorkshop(false); setMenu(false); }
+});
+sitenav.querySelectorAll("a").forEach(function(a){
+  a.addEventListener("click", function(){ setMenu(false); setWorkshop(false); });
+});
+
+/* active-section indicator */
+var navLinks = {};
+sitenav.querySelectorAll("a[data-sec]").forEach(function(a){ navLinks[a.dataset.sec] = a; });
+var workshopSecs = {cyber:1, layers:1, oscal:1, rmf:1, aiml:1};
+function setActive(id){
+  Object.keys(navLinks).forEach(function(k){
+    var on = (k === id);
+    navLinks[k].classList.toggle("active", on);
+    if (on) navLinks[k].setAttribute("aria-current", "true");
+    else navLinks[k].removeAttribute("aria-current");
+  });
+  wsBtn.classList.toggle("active", !!workshopSecs[id]);
+}
+if ("IntersectionObserver" in window) {
+  var spy = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (en.isIntersecting) setActive(en.target.id);
+    });
+  }, {rootMargin: "-30% 0px -60% 0px"});
+  ["questions","projects","books","cyber","layers","oscal","rmf","aiml","holes","links"]
+    .forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) spy.observe(el);
+    });
+}
+
+</script>
+</body>
+</html>
