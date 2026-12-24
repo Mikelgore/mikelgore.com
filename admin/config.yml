@@ -1,9 +1,10 @@
-# Decap CMS prototype for mikelgore.com.
-# Backend is test-repo: in-memory only. Edits made here do NOT save to GitHub
-# and disappear on reload. Real saving needs the GitHub backend plus an OAuth
-# proxy; see README.md on this branch.
+# Decap CMS for mikelgore.com. Sign-in is GitHub via the mikelgore-cms-auth
+# Worker; only accounts with push access to the repo can save.
 backend:
-  name: test-repo
+  name: github
+  repo: Mikelgore/mikelgore.com
+  branch: feature/decap-admin
+  base_url: https://mikelgore-cms-auth.mikel-goretech.workers.dev
 media_folder: images/uploads
 public_folder: /images/uploads
 collections:
