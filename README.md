@@ -22,3 +22,4 @@ Edit the content files or the template, run the build script, check `git status`
 
 Preview branch: Decap admin prototype. Saves are in-memory only until GitHub OAuth is configured.
 Preview command fixed to wrangler versions upload on Dec 23, 2026.
+CMS auth Worker source added Dec 23, 2026.
