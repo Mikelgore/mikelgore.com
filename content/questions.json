@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "question": "How do you know that's true?",
+      "explanation": "Most of what we call knowledge is repetition, things we heard, absorbed, and never checked. This asks where a belief actually came from, and whether it has ever been examined."
+    },
+    {
+      "question": "What are you assuming?",
+      "explanation": "Every argument rests on assumptions nobody said out loud. Name them, and sometimes the whole argument falls over. Sometimes it gets stronger. Either way, you finally know what you're standing on."
+    },
+    {
+      "question": "What evidence would change your mind?",
+      "explanation": "If no evidence could change your mind, you're not reasoning. You're defending an identity. A thinker can name the proof that would move him. A believer can't."
+    },
+    {
+      "question": "What would someone who disagrees with you say?",
+      "explanation": "State the other side fairly enough that they'd recognize it as their own. Until you can do that, you don't understand the argument. You only understand your half of it."
+    },
+    {
+      "question": "What would happen if everyone thought like you?",
+      "explanation": "Scale the idea up. If the world breaks when everyone does it, or it only works because most people don't, it isn't a principle. It's a convenience."
+    }
+  ]
+}

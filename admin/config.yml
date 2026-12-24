@@ -1,0 +1,56 @@
+# Decap CMS for mikelgore.com. Sign-in is GitHub via the mikelgore-cms-auth
+# Worker; only accounts with push access to the repo can save.
+backend:
+  name: github
+  repo: Mikelgore/mikelgore.com
+  branch: main
+  base_url: https://mikelgore-cms-auth.mikel-goretech.workers.dev
+media_folder: images/uploads
+public_folder: /images/uploads
+collections:
+  - name: site
+    label: Site
+    files:
+      - name: site
+        label: Title and intro
+        file: content/site.json
+        fields:
+          - { label: Title, name: title, widget: string }
+          - { label: Byline (HTML), name: byline_html, widget: string }
+          - { label: Intro paragraph, name: intro, widget: text }
+      - name: questions
+        label: Five questions
+        file: content/questions.json
+        fields:
+          - label: Questions
+            name: items
+            widget: list
+            fields:
+              - { label: Question, name: question, widget: string }
+              - { label: Explanation, name: explanation, widget: text }
+      - name: books
+        label: Book shelf
+        file: content/books.json
+        fields:
+          - label: Books
+            name: books
+            widget: list
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Author or edition, name: author, widget: string, required: false }
+              - label: Category
+                name: category
+                widget: select
+                options:
+                  - { label: War and strategy, value: war }
+                  - { label: AI and agents, value: agents }
+                  - { label: Management and systems, value: mgmt }
+                  - { label: Craft and tools, value: craft }
+              - { label: Blurb, name: blurb, widget: text }
+              - { label: My take prompt, name: take, widget: string, required: false }
+              - { label: My take label, name: take_label, widget: string, required: false }
+              - label: Book report paragraphs
+                name: report
+                widget: list
+                required: false
+                field: { label: Paragraph, name: paragraph, widget: text }
