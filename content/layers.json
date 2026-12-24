@@ -1,0 +1,41 @@
+{
+  "heading": "Layers",
+  "sub_html": "There is much to learn, but there is a pattern and a rhythm to everything. In the end it all ties together — it is up to us to find the connections to complete the circle.",
+  "thesis": "“Progress is the result of rapid, structured experimentation that overrides human bias.”",
+  "thesis_source": "A Unified Theory of Evolutionary Learning — the summary the Layers page builds toward.",
+  "phases": [
+    {
+      "label": "Phase 1 · The Foundation",
+      "title": "Understanding our limits",
+      "body": "Before you build a system, understand the hardware running it — humans. Harari: we cooperate through shared fictions, and must recognize them as fictions. Kahneman: System 1 is fast and biased — “what you see is all there is.” We need external structures to force objectivity."
+    },
+    {
+      "label": "Phase 2 · The Method",
+      "title": "Scientific falsification",
+      "body": "Treat everything as a hypothesis. Popper: you cannot prove a theory true, only false — so actively try to break your own ideas. JIT converts work into structured experiments; a defect falsifies the design. The Geek Way adds science as a norm: evidence over hierarchy."
+    },
+    {
+      "label": "Phase 3 · The Mechanics",
+      "title": "Speed and iteration",
+      "body": "Boyd's OODA loop — Observe, Orient, Decide, Act — cycled faster than the environment changes. Spear's swarming-and-solving is a micro-OODA loop; Kim & Spear's simplification and amplification speed it up, and slowification (deliberate practice) makes speed possible when it counts."
+    },
+    {
+      "label": "Phase 4 · The Optimization",
+      "title": "Probability and creativity",
+      "body": "Creativity is a numbers game: the law of large numbers, Zipf's distribution, combinatorial recombination. Balance JIT's rigid structure (order) with swarming's freedom (chaos) — innovation lives at the edge of chaos."
+    }
+  ],
+  "strands_heading": "The strands",
+  "strands_html": [
+    "<b>The High Velocity Edge</b> (Steven Spear) — leaders out-learn the competition: system-level seeing, swarming and solving, spreading new knowledge, leading by developing.",
+    "<b>Wiring the Winning Organization</b> (Gene Kim &amp; Steven Spear) — slowification, simplification, amplification. Put decision-making as close as possible to the work being done.",
+    "<b>Just-in-Time</b> — not inventory control but a mechanism for learning: strict specifications plus embedded diagnostic tests turn work into frequent structured experiments, solved close in time, place, process, and person.",
+    "<b>Harari</b> — <em>Sapiens</em>, <em>Homo Deus</em>, <em>21 Lessons</em>, <em>Nexus</em>: everything is based on a story of some type. To win the listener, avoid negatively triggering System One with yours.",
+    "<b>Kahneman</b> — <em>Thinking, Fast and Slow</em>: the capabilities and biases of fast thinking, and the pervasive influence of intuitive impressions.",
+    "<b>John Boyd</b> — the OODA loop: a continuous cycle of learning and adaptation, won by cycling faster than an opponent.",
+    "<b>Karl Popper</b> — falsification: science progresses by eliminating false theories, not by proving theories true. A theory that explains away every result is unfalsifiable.",
+    "<b>The Geek Way</b> (Andrew McAfee) — science, ownership, speed, openness.",
+    "<b>The Mathematics of Creativity</b> — quantity breeds quality (Simonton, Edison, Picasso); most ideas are noise, the signal is in the outliers; creativity is mostly recombination (Boden); time compounds like interest."
+  ],
+  "formula": "Creativity = attempts × combinations × time × chaos-order"
+}

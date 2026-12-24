@@ -549,400 +549,52 @@
       <p>{{site.intro}}</p>
     </div>
 
-    <blockquote class="epigraph">
-      <p>It is naively assumed that the fact that the majority of people share certain ideas or feelings proves the validity of these ideas and feelings. Nothing is further from the truth. Consensual validation as such has no bearing on reason or mental health. Just as there is a “folie a deux” there is a folie a millions. The fact that millions of people share the same vices does not make these vices virtues, the fact that they share so many errors does not make the errors to be truths, and the fact that millions of people share the same forms of mental pathology does not make these people sane.”</p>
-      <footer>— Erich Fromm, <cite>The Sane Society</cite></footer>
-    </blockquote>
+{{epigraph}}
   </div>
 
   <!-- Opening note -->
   <section aria-label="Opening note" style="padding-top:36px">
-    <div class="note">
-      <p>The capability to tell imaginative stories, and “believe” them, separates humans from all other animals. The inability to differentiate between imagination and reality is insanity. This very “madness” is the bedrock of human civilization.</p>
-      <p class="aside">Escaping the madness of millions — that is the project of this page. It starts with five questions.</p>
-    </div>
+{{opening_note}}
   </section>
 
   <!-- Questions -->
-  <section id="questions">
-    <div class="sec-head"><span class="sec-no">I.</span><h2>The Socratic Method: 5 Questions</h2></div>
-    <p class="sec-sub">Five questions to ask of any belief — especially your own, and especially when everyone around you already agrees.</p>
-    <ol class="questions">
-{{questions}}
-    </ol>
-  </section>
+  <section id="questions">{{section_questions}}</section>
 
   <!-- Toyota -->
-  <section id="scientists">
-    <div class="sec-head"><span class="sec-no">II.</span><h2>A community of scientists</h2></div>
-    <p class="sec-sub">Toyota creates <em>a community of scientists</em>, where:</p>
-    <ul class="principles">
-      <li>Every activity is a <b>hypothesis</b> tested in real time.</li>
-      <li>Every connection between people is <b>direct and unambiguous</b>.</li>
-      <li>Every product pathway is <b>simple and specified</b>.</li>
-      <li>Every improvement is carried out using the <b>scientific method</b> — by the people doing the work, with guidance from a teacher.</li>
-    </ul>
-    <p class="attrib">— <span class="who">Steve Spear</span>, on the Toyota Production System</p>
-  </section>
+  <section id="scientists">{{section_scientists}}</section>
 
   <!-- Projects -->
-  <section id="projects">
-    <div class="sec-head"><span class="sec-no">III.</span><h2>Projects</h2></div>
-    <p class="sec-sub">Things I'm building and tracking — mostly to learn in public, and to keep the work where I can find it again.</p>
-    <ul class="ledger">
-      <li>
-        <span class="kind">Local · four models</span>
-        <div>
-          <h3>Roundtable</h3>
-          <p>Claude, ChatGPT, Gemini, and Meta each answer the same question independently — then cross-examine one another before a synthesis. Agreement is cheap; watching where they disagree is the point.</p>
-        </div>
-        <span class="nolink">runs locally — no public link</span>
-      </li>
-      <li>
-        <span class="kind">Integration tracker</span>
-        <div>
-          <h3>Watchdog</h3>
-          <p>Progress on the CAE integration with Watchdog, kept current as the work moves.</p>
-        </div>
-        <a class="go" href="https://watchdog-cae.mikelgore.chatgpt.site/" target="_blank" rel="noopener">Visit Watchdog ↗</a>
-      </li>
-      <li>
-        <span class="kind">Reading desk</span>
-        <div>
-          <h3>Margin</h3>
-          <p>My personal book tracking — what I'm reading, and what I made of it, in the margins where it belongs.</p>
-        </div>
-        <a class="go" href="https://margin-reading-desk.mikelgore.chatgpt.site/" target="_blank" rel="noopener">Visit Margin ↗</a>
-      </li>
-    </ul>
-  </section>
+  <section id="projects">{{section_projects}}</section>
 
   <!-- Books -->
-  <section id="books">
-    <div class="sec-head"><span class="sec-no">IV.</span><h2>Recent Books</h2></div>
-    <p class="sec-sub">Books and Education, merged into one shelf — war and AI, agents and automation, Drucker, Deming, Harari, and Kahneman. Where I've written a book report, it's attached under the title; the dashed boxes are verdicts still to write.</p>
-
-    <div class="filters" role="group" aria-label="Filter books by shelf">
-      <button type="button" data-filter="all" aria-pressed="true">All shelves</button>
-      <button type="button" data-filter="war" aria-pressed="false">War &amp; strategy</button>
-      <button type="button" data-filter="agents" aria-pressed="false">AI &amp; agents</button>
-      <button type="button" data-filter="mgmt" aria-pressed="false">Management &amp; systems</button>
-      <button type="button" data-filter="craft" aria-pressed="false">Craft &amp; tools</button>
-    </div>
-    <p class="count" id="count" aria-live="polite"></p>
-
-    <div class="shelf" id="shelf"></div>
-    <button type="button" class="showall" id="books-toggle" aria-expanded="false" aria-controls="shelf"></button>
-  </section>
+  <section id="books">{{section_books}}</section>
 
 
   <!-- Cybersecurity -->
-  <section id="cyber">
-    <div class="sec-head"><span class="sec-no">V.</span><h2>Cybersecurity</h2></div>
-    <p class="sec-sub">The working shelf: papers pinned at the top, the two tracking sites, and the code — public where it can be, private where it must be.</p>
-
-    <div class="pin">
-      <span class="tag">Pinned paper</span>
-      <h3><a href="https://arxiv.org/pdf/1804.04014" target="_blank" rel="noopener">PowerHammer: Exfiltrating Data from Air-Gapped Computers through Power Lines ↗</a></h3>
-      <p>Mordechai Guri, Boris Zadov, Dima Bykhovsky, Yuval Elovici — Ben-Gurion University of the Negev, Israel Cyber-Security Research Center. arXiv:1804.04014. Even the power line talks.</p>
-    </div>
-
-    <p class="subhead">Tracking sites</p>
-    <ul class="directory">
-      <li>
-        <a href="https://margin-reading-desk.mikelgore.chatgpt.site/" target="_blank" rel="noopener">
-          <span class="site">Margin</span>
-          <span class="what">A living map of what I'm building, what I'm learning, and the connections in between.</span>
-          <span class="addr">margin-reading-desk.mikelgore.chatgpt.site ↗</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://watchdog-cae.mikelgore.chatgpt.site/" target="_blank" rel="noopener">
-          <span class="site">Watchdog Integration</span>
-          <span class="what">Tracking Watchdog's path into CAE and the systems administration suite.</span>
-          <span class="addr">watchdog-cae.mikelgore.chatgpt.site ↗</span>
-        </a>
-      </li>
-    </ul>
-
-    <p class="subhead">On GitHub — <a href="https://github.com/Mikelgore" target="_blank" rel="noopener">github.com/Mikelgore ↗</a></p>
-    <ul class="repos">
-      <li><span class="rname">Watchdog</span><span class="badge priv">Private</span></li>
-      <li><span class="rname">cae-engine</span><span class="badge priv">Private</span></li>
-      <li><a class="rname" href="https://github.com/Mikelgore/Roundtable" target="_blank" rel="noopener">Roundtable ↗</a><span class="badge pub">Public</span></li>
-      <li><a class="rname" href="https://github.com/Mikelgore/AMSP" target="_blank" rel="noopener">AMSP ↗</a><span class="badge pub">Public</span></li>
-      <li><span class="rname">cae-skills</span><span class="badge priv">Private</span><span class="rdesc">Security-practice agent skills</span></li>
-      <li><span class="rname">The-Adaptation-Engine</span><span class="badge priv">Private</span><span class="rdesc">Manuscript — Continuous Adaptation Engine</span></li>
-      <li><a class="rname" href="https://github.com/Mikelgore/UI" target="_blank" rel="noopener">UI ↗</a><span class="badge pub">Public</span><span class="rdesc">A flexible technician-facing web console for integrating tools</span></li>
-      <li><a class="rname" href="https://github.com/Mikelgore/AI-RMF" target="_blank" rel="noopener">AI-RMF ↗</a><span class="badge pub">Public</span><span class="rdesc">Documents that help with the RMF process for AI projects</span></li>
-      <li><a class="rname" href="https://github.com/Mikelgore/deep_motion_mag" target="_blank" rel="noopener">deep_motion_mag ↗</a><span class="badge pub">Public</span><span class="rdesc">Forked from 12dmodel/deep_motion_mag</span></li>
-    </ul>
-  </section>
+  <section id="cyber">{{section_cyber}}</section>
 
   <!-- Layers -->
-  <section id="layers">
-    <div class="sec-head"><span class="sec-no">VI.</span><h2>Layers</h2></div>
-    <p class="sec-sub">There is much to learn, but there is a pattern and a rhythm to everything. In the end it all ties together — it is up to us to find the connections to complete the circle.</p>
-
-    <div class="thesis">
-      <p>“Progress is the result of rapid, structured experimentation that overrides human bias.”</p>
-      <p class="src">A Unified Theory of Evolutionary Learning — the summary the Layers page builds toward.</p>
-    </div>
-
-    <ol class="phases">
-      <li><span class="pno">Phase 1 · The Foundation</span><h3>Understanding our limits</h3>
-        <p>Before you build a system, understand the hardware running it — humans. Harari: we cooperate through shared fictions, and must recognize them as fictions. Kahneman: System 1 is fast and biased — “what you see is all there is.” We need external structures to force objectivity.</p></li>
-      <li><span class="pno">Phase 2 · The Method</span><h3>Scientific falsification</h3>
-        <p>Treat everything as a hypothesis. Popper: you cannot prove a theory true, only false — so actively try to break your own ideas. JIT converts work into structured experiments; a defect falsifies the design. The Geek Way adds science as a norm: evidence over hierarchy.</p></li>
-      <li><span class="pno">Phase 3 · The Mechanics</span><h3>Speed and iteration</h3>
-        <p>Boyd's OODA loop — Observe, Orient, Decide, Act — cycled faster than the environment changes. Spear's swarming-and-solving is a micro-OODA loop; Kim &amp; Spear's simplification and amplification speed it up, and slowification (deliberate practice) makes speed possible when it counts.</p></li>
-      <li><span class="pno">Phase 4 · The Optimization</span><h3>Probability and creativity</h3>
-        <p>Creativity is a numbers game: the law of large numbers, Zipf's distribution, combinatorial recombination. Balance JIT's rigid structure (order) with swarming's freedom (chaos) — innovation lives at the edge of chaos.</p></li>
-    </ol>
-
-    <p class="subhead">The strands</p>
-    <ul class="strands">
-      <li><b>The High Velocity Edge</b> (Steven Spear) — leaders out-learn the competition: system-level seeing, swarming and solving, spreading new knowledge, leading by developing.</li>
-      <li><b>Wiring the Winning Organization</b> (Gene Kim &amp; Steven Spear) — slowification, simplification, amplification. Put decision-making as close as possible to the work being done.</li>
-      <li><b>Just-in-Time</b> — not inventory control but a mechanism for learning: strict specifications plus embedded diagnostic tests turn work into frequent structured experiments, solved close in time, place, process, and person.</li>
-      <li><b>Harari</b> — <em>Sapiens</em>, <em>Homo Deus</em>, <em>21 Lessons</em>, <em>Nexus</em>: everything is based on a story of some type. To win the listener, avoid negatively triggering System One with yours.</li>
-      <li><b>Kahneman</b> — <em>Thinking, Fast and Slow</em>: the capabilities and biases of fast thinking, and the pervasive influence of intuitive impressions.</li>
-      <li><b>John Boyd</b> — the OODA loop: a continuous cycle of learning and adaptation, won by cycling faster than an opponent.</li>
-      <li><b>Karl Popper</b> — falsification: science progresses by eliminating false theories, not by proving theories true. A theory that explains away every result is unfalsifiable.</li>
-      <li><b>The Geek Way</b> (Andrew McAfee) — science, ownership, speed, openness.</li>
-      <li><b>The Mathematics of Creativity</b> — quantity breeds quality (Simonton, Edison, Picasso); most ideas are noise, the signal is in the outliers; creativity is mostly recombination (Boden); time compounds like interest.</li>
-    </ul>
-    <p class="formula">Creativity = attempts × combinations × time × chaos-order</p>
-  </section>
+  <section id="layers">{{section_layers}}</section>
 
   <!-- OSCAL -->
-  <section id="oscal">
-    <div class="sec-head"><span class="sec-no">VII.</span><h2>OSCAL</h2></div>
-    <p class="sec-sub">This is how you arrive at the future state of RMF: control-related information in machine-readable formats. The Open Security Controls Assessment Language is a NIST-led initiative to move compliance from slow, paper-based check-the-box to a high-speed, automated mission capability.</p>
-
-    <ol class="points">
-      <li><span class="pno">1 · Continuous readiness</span><h3>From compliance to defensibility</h3>
-        <p>Static Word and Excel packages are out of date the moment they are signed. OSCAL converts them to machine-readable data (XML, JSON, YAML), so leadership sees real-time security posture instead of waiting months for a manual audit.</p></li>
-      <li><span class="pno">2 · Faster ATO</span><h3>Accelerating authorization</h3>
-        <p>Because OSCAL is data-centric, tools can talk to each other: an assessment tool checks a system and updates the Security Assessment Report without manual data entry — audit durations from months to minutes.</p></li>
-      <li><span class="pno">3 · Interoperability</span><h3>One language across the joint force</h3>
-        <p>Every agency uses different templates, so sharing risk data is notoriously difficult. OSCAL is a universal language for controls: a baseline built by one service can be ingested and understood by another instantly, facilitating reciprocity.</p></li>
-      <li><span class="pno">4 · Policy-as-code</span><h3>Intent, operationalized</h3>
-        <p>Policies and requirements baked into the code of the system. Leadership establishes machine-readable baselines, and every system meets the same rigorous standards automatically.</p></li>
-    </ol>
-
-    <p class="subhead">Resources</p>
-    <div class="reslinks">
-      <a href="https://pages.nist.gov/OSCAL/" target="_blank" rel="noopener">NIST OSCAL project ↗</a>
-      <a href="https://github.com/usnistgov/OSCAL/wiki" target="_blank" rel="noopener">OSCAL wiki ↗</a>
-      <a href="https://github.com/usnistgov/oscal-cli" target="_blank" rel="noopener">oscal-cli ↗</a>
-      <a href="https://www.servicenow.com/docs/r/governance-risk-compliance/grc-continuous-authorization-and-monitoring-workspace/oscal-cam-ws.html" target="_blank" rel="noopener">ServiceNow CAM OSCAL ↗</a>
-    </div>
-  </section>
+  <section id="oscal">{{section_oscal}}</section>
 
   <!-- RMF / CSRMC -->
-  <section id="rmf">
-    <div class="sec-head"><span class="sec-no">VIII.</span><h2>RMF / CSRMC — the Unified Gateway</h2></div>
-    <p class="sec-sub">Two concept-of-operations papers, a week apart: an inter-agency eMASS data clearing house that enables blind reciprocity — agencies trust the data without seeing whose it is.</p>
-
-    <div class="conops">
-      <article>
-        <span class="date">CONOPS · December 2, 2025</span>
-        <h3>The Unified RMF Gateway (URG)</h3>
-        <p>Thousands of identical systems are independently assessed and authorized, delaying speed to capability. The URG is a middleware clearing house — a secure API gateway between local eMASS instances that indexes control values while stripping source attribution.</p>
-        <ul>
-          <li><b>Blind reciprocity:</b> query by template hash; get back a confidence score, inheritable narratives, and compliance rates across thousands of active ATO packages.</li>
-          <li><b>The anonymization engine:</b> removes IPs, unit names, FQDNs, locations, POCs; retains CCI statuses, config hashes, patch levels, sanitized narratives.</li>
-          <li><b>Value-only storage:</b> the clearing house knows “Setting A = 1,” never whose system it is. Need-to-know by query, not browsing.</li>
-          <li>Aligned to the DoD Cybersecurity Reciprocity Playbook (March 2024): AO consortium, reciprocity search, artifact exchange, dispute resolution.</li>
-        </ul>
-        <a class="go" href="https://www.mikelgore.com/rmf" target="_blank" rel="noopener">Read the full URG CONOPS ↗</a>
-      </article>
-      <article>
-        <span class="date">CONOPS · December 11, 2025</span>
-        <h3>The Unified CSRMC Gateway (UCG)</h3>
-        <p>The same clearing house, recast for the Cybersecurity Risk Management Construct and its five-phase lifecycle — Design, Build, Test, Onboard, Operations. The UCG automates the reciprocity and inheritance tenets so velocity gained in Design and Build isn't lost in Test and Onboard.</p>
-        <ul>
-          <li><b>Compresses the middle:</b> trusted baselines at Design, hash validation at Build, automated comparison against prior evidence at Test, a high-confidence match report at Onboard.</li>
-          <li><b>AO authority unchanged:</b> it does not centralize ATO decisions or mandate reciprocity — risk acceptance stays with the designated AO. It surfaces evidence; it doesn't decide.</li>
-          <li><b>Statistical assurance:</b> cryptographic proof that systems are identical removes human bias from reciprocity.</li>
-          <li>Roadmap: DCSA pilot, gateway build, joint integration, full operational capability.</li>
-        </ul>
-        <a class="go" href="https://www.mikelgore.com/rmf/csrmc-gateway" target="_blank" rel="noopener">Read the full UCG CONOPS ↗</a>
-      </article>
-    </div>
-    <p class="sec-sub" style="margin-top:24px">Both papers make the same bet: the bottleneck is not AO authority but the lack of an enterprise mechanism to reuse validated evidence across organizational boundaries. Package creation from months to days, without increasing risk ownership or staffing.</p>
-  </section>
+  <section id="rmf">{{section_rmf}}</section>
 
   <!-- AI/ML -->
-  <section id="aiml">
-    <div class="sec-head"><span class="sec-no">IX.</span><h2>AI / ML Topics</h2></div>
-    <p class="sec-sub">Field notes on agents and AI security — tools worth watching, challenges worth stealing from, and the courses underneath.</p>
-
-    <ul class="ledger">
-      <li>
-        <span class="kind">Agentic IDE</span>
-        <div>
-          <h3>Google Antigravity</h3>
-          <p>An agentic development platform evolving the IDE into the agent-first era: developers manage agents across workspaces — editor, terminal, browser — with verification through tasks and artifacts. Noted November 28, 2025.</p>
-        </div>
-        <a class="go" href="https://antigravity.google/docs/get-started" target="_blank" rel="noopener">Docs ↗</a>
-      </li>
-      <li>
-        <span class="kind">AI security</span>
-        <div>
-          <h3>AI Cyber Challenge — open source archive</h3>
-          <p>DARPA's AIxCC, with ARPA-H, set out to safeguard the software critical to all Americans. All 7 finalist teams released their Cyber Reasoning Systems open-source — competition infrastructure, challenges, the CRUMBS benchmark, and harness documentation. Atlanta's 42 Beyond Bug won; their CRS is public too.</p>
-        </div>
-        <a class="go" href="https://archive.aicyberchallenge.com/" target="_blank" rel="noopener">Archive ↗</a>
-      </li>
-      <li>
-        <span class="kind">Agent · Nov 2025</span>
-        <div>
-          <h3>OpenAI Aardvark</h3>
-          <p>A GPT-5 agent that detects and fixes vulnerabilities: threat-model the repository, scan commits against the model, validate by exploiting in a sandbox, then generate Codex patches for one-click application after review. LLM reasoning instead of fuzzing — it spots logic errors too.</p>
-        </div>
-        <a class="go" href="https://cybersecuritynews.com/aardvark-gpt-5-agent/" target="_blank" rel="noopener">Article ↗</a>
-      </li>
-      <li>
-        <span class="kind">Protocol</span>
-        <div>
-          <h3>Agent Payments Protocol (AP2)</h3>
-          <p>Google's open protocol, built with leading payments and technology companies, to securely initiate agent-led payments across platforms — an extension of Agent2Agent (A2A) and the Model Context Protocol (MCP).</p>
-        </div>
-        <a class="go" href="https://goo.gle/ap2" target="_blank" rel="noopener">AP2 ↗</a>
-      </li>
-      <li>
-        <span class="kind">Worth watching</span>
-        <div>
-          <h3>MCP with Docker — NetworkChuck</h3>
-          <p>“You need to learn MCP right now.” A clear, easy-to-follow walkthrough of the Model Context Protocol: real tools through APIs instead of clunky GUIs, custom MCP servers in Docker, connecting AI to Obsidian, Brave, Kali Linux, and more. Highly recommended.</p>
-        </div>
-        <a class="go" href="https://lnkd.in/eTBvRvd5" target="_blank" rel="noopener">Video ↗</a>
-      </li>
-    </ul>
-
-    <p class="subhead">AI Security Strategy</p>
-    <p style="max-width:760px; color:var(--soft); margin:0">The strategy page anchors on the same AIxCC archive: advance cybersecurity technology <em>and</em> ensure it is applied to secure the code we all rely on — finalist systems, infrastructure, challenges, and benchmarks, open for anyone to test, use, and build on. <a href="https://www.mikelgore.com/aiml-topics/ai-security-strategy" target="_blank" rel="noopener">AI Security Strategy page ↗</a> · <a href="https://aicyberchallenge.com/" target="_blank" rel="noopener">aicyberchallenge.com ↗</a></p>
-
-    <p class="subhead">Courses on the shelf</p>
-    <ul class="chips">
-      <li>OpenAI GPTs: Creating Your Own Custom AI Assistants</li>
-      <li>ChatGPT + Cybersecurity: AI-Powered Tabletops &amp; Training</li>
-      <li>Generative AI for Leaders</li>
-      <li>Generative AI &amp; AI Agent Organizational Strategy for Leaders</li>
-      <li>Generative AI Cybersecurity &amp; Privacy for Leaders: A Primer</li>
-      <li>Trustworthy Generative AI</li>
-      <li>Supervised Machine Learning: Regression and Classification</li>
-      <li>Generative AI with Large Language Models</li>
-      <li>Change Management for Generative AI</li>
-    </ul>
-  </section>
+  <section id="aiml">{{section_aiml}}</section>
 
   <!-- Emergency Sites -->
-  <section id="holes">
-    <div class="sec-head"><span class="sec-no">X.</span><h2>Emergency Sites et al.</h2></div>
-    <p class="sec-sub">50 legendary internet rabbit holes you can spend hours exploring — live satellites, ship traffic, historical maps, museum collections. Via Steven @stevencoder9. Keep for emergencies of curiosity.</p>
-    <div class="hole-search">
-      <input type="search" id="hole-q" placeholder="Search the rabbit holes…" aria-label="Search the 50 rabbit-hole links">
-      <span class="hole-count" id="hole-count" aria-live="polite"></span>
-    </div>
-    <ol class="holes" id="holes-list">
-      <li><a href="https://zoom.earth" target="_blank" rel="noopener"><span class="n">1.</span><span class="d">zoom.earth</span><span class="w">Watch the world via live satellite imagery</span></a></li>
-      <li><a href="https://flightradar24.com" target="_blank" rel="noopener"><span class="n">2.</span><span class="d">flightradar24.com</span><span class="w">See every plane currently in the sky</span></a></li>
-      <li><a href="https://marinetraffic.com" target="_blank" rel="noopener"><span class="n">3.</span><span class="d">marinetraffic.com</span><span class="w">Track all ships at sea in real time</span></a></li>
-      <li><a href="https://windy.com" target="_blank" rel="noopener"><span class="n">4.</span><span class="d">windy.com</span><span class="w">Live map of winds and storms</span></a></li>
-      <li><a href="https://lightningmaps.org" target="_blank" rel="noopener"><span class="n">5.</span><span class="d">lightningmaps.org</span><span class="w">Watch lightning strikes hitting Earth in real time</span></a></li>
-      <li><a href="https://earthquake.usgs.gov" target="_blank" rel="noopener"><span class="n">6.</span><span class="d">earthquake.usgs.gov</span><span class="w">Live list of recent earthquakes</span></a></li>
-      <li><a href="https://submarinecablemap.com" target="_blank" rel="noopener"><span class="n">7.</span><span class="d">submarinecablemap.com</span><span class="w">Ocean cables carrying the internet</span></a></li>
-      <li><a href="https://globalforestwatch.org" target="_blank" rel="noopener"><span class="n">8.</span><span class="d">globalforestwatch.org</span><span class="w">Watch forests disappear from space</span></a></li>
-      <li><a href="https://worldometers.info" target="_blank" rel="noopener"><span class="n">9.</span><span class="d">worldometers.info</span><span class="w">The world's statistics, second by second</span></a></li>
-      <li><a href="https://internetlivestats.com" target="_blank" rel="noopener"><span class="n">10.</span><span class="d">internetlivestats.com</span><span class="w">Current number of tweets and searches being posted</span></a></li>
-      <li><a href="https://thetruesize.com" target="_blank" rel="noopener"><span class="n">11.</span><span class="d">thetruesize.com</span><span class="w">Compare the true sizes of countries</span></a></li>
-      <li><a href="https://oldmapsonline.org" target="_blank" rel="noopener"><span class="n">12.</span><span class="d">oldmapsonline.org</span><span class="w">Maps from centuries ago</span></a></li>
-      <li><a href="https://davidrumsey.com" target="_blank" rel="noopener"><span class="n">13.</span><span class="d">davidrumsey.com</span><span class="w">Archive of 150,000 historical maps</span></a></li>
-      <li><a href="https://openstreetmap.org" target="_blank" rel="noopener"><span class="n">14.</span><span class="d">openstreetmap.org</span><span class="w">World map drawn by volunteers</span></a></li>
-      <li><a href="https://window-swap.com" target="_blank" rel="noopener"><span class="n">15.</span><span class="d">window-swap.com</span><span class="w">Look out the window of a random person around the world</span></a></li>
-      <li><a href="https://virtualvacation.us" target="_blank" rel="noopener"><span class="n">16.</span><span class="d">virtualvacation.us</span><span class="w">Virtual walks through cities</span></a></li>
-      <li><a href="https://mapcrunch.com" target="_blank" rel="noopener"><span class="n">17.</span><span class="d">mapcrunch.com</span><span class="w">Teleport to a random spot on Earth</span></a></li>
-      <li><a href="https://atlasobscura.com" target="_blank" rel="noopener"><span class="n">18.</span><span class="d">atlasobscura.com</span><span class="w">Catalog of the world's strangest places</span></a></li>
-      <li><a href="https://neal.fun" target="_blank" rel="noopener"><span class="n">19.</span><span class="d">neal.fun</span><span class="w">Interactive knowledge experiences</span></a></li>
-      <li><a href="https://htwins.net/scale2" target="_blank" rel="noopener"><span class="n">20.</span><span class="d">htwins.net/scale2</span><span class="w">Scale journey from atom to universe</span></a></li>
-      <li><a href="https://eyes.nasa.gov" target="_blank" rel="noopener"><span class="n">21.</span><span class="d">eyes.nasa.gov</span><span class="w">Explore the solar system in 3D</span></a></li>
-      <li><a href="https://stellarium-web.org" target="_blank" rel="noopener"><span class="n">22.</span><span class="d">stellarium-web.org</span><span class="w">Real sky map in your browser</span></a></li>
-      <li><a href="https://apod.nasa.gov" target="_blank" rel="noopener"><span class="n">23.</span><span class="d">apod.nasa.gov</span><span class="w">NASA's astronomy picture of the day</span></a></li>
-      <li><a href="https://images.nasa.gov" target="_blank" rel="noopener"><span class="n">24.</span><span class="d">images.nasa.gov</span><span class="w">NASA's entire visual archive, free</span></a></li>
-      <li><a href="https://pudding.cool" target="_blank" rel="noopener"><span class="n">25.</span><span class="d">pudding.cool</span><span class="w">Visual articles told through data</span></a></li>
-      <li><a href="https://ourworldindata.org" target="_blank" rel="noopener"><span class="n">26.</span><span class="d">ourworldindata.org</span><span class="w">The state of the world with real data</span></a></li>
-      <li><a href="https://gapminder.org" target="_blank" rel="noopener"><span class="n">27.</span><span class="d">gapminder.org</span><span class="w">What we mistakenly think we know about the world</span></a></li>
-      <li><a href="https://informationisbeautiful.net" target="_blank" rel="noopener"><span class="n">28.</span><span class="d">informationisbeautiful.net</span><span class="w">Visualizing complex data</span></a></li>
-      <li><a href="https://data.worldbank.org" target="_blank" rel="noopener"><span class="n">29.</span><span class="d">data.worldbank.org</span><span class="w">World Bank's open data</span></a></li>
-      <li><a href="https://data.tuik.gov.tr" target="_blank" rel="noopener"><span class="n">30.</span><span class="d">data.tuik.gov.tr</span><span class="w">Turkey's official statistics database</span></a></li>
-      <li><a href="https://archive.org" target="_blank" rel="noopener"><span class="n">31.</span><span class="d">archive.org</span><span class="w">Archive of millions of books, films, and software</span></a></li>
-      <li><a href="https://gutenberg.org" target="_blank" rel="noopener"><span class="n">32.</span><span class="d">gutenberg.org</span><span class="w">70,000 free books whose copyrights have expired</span></a></li>
-      <li><a href="https://openlibrary.org" target="_blank" rel="noopener"><span class="n">33.</span><span class="d">openlibrary.org</span><span class="w">Record of every book in the world</span></a></li>
-      <li><a href="https://loc.gov" target="_blank" rel="noopener"><span class="n">34.</span><span class="d">loc.gov</span><span class="w">U.S. Library of Congress digital archive</span></a></li>
-      <li><a href="https://europeana.eu" target="_blank" rel="noopener"><span class="n">35.</span><span class="d">europeana.eu</span><span class="w">Europe's cultural heritage archive</span></a></li>
-      <li><a href="https://dp.la" target="_blank" rel="noopener"><span class="n">36.</span><span class="d">dp.la</span><span class="w">America's digital library collection</span></a></li>
-      <li><a href="https://artsandculture.google.com" target="_blank" rel="noopener"><span class="n">37.</span><span class="d">artsandculture.google.com</span><span class="w">Tour museums from home</span></a></li>
-      <li><a href="https://rijksmuseum.nl" target="_blank" rel="noopener"><span class="n">38.</span><span class="d">rijksmuseum.nl</span><span class="w">Download artworks in high resolution</span></a></li>
-      <li><a href="https://wikiart.org" target="_blank" rel="noopener"><span class="n">39.</span><span class="d">wikiart.org</span><span class="w">Archive of 250,000 artworks</span></a></li>
-      <li><a href="https://publicdomainreview.org" target="_blank" rel="noopener"><span class="n">40.</span><span class="d">publicdomainreview.org</span><span class="w">Forgotten visual treasures of history</span></a></li>
-      <li><a href="https://openculture.com" target="_blank" rel="noopener"><span class="n">41.</span><span class="d">openculture.com</span><span class="w">Free archive of culture and education</span></a></li>
-      <li><a href="https://metmuseum.org" target="_blank" rel="noopener"><span class="n">42.</span><span class="d">metmuseum.org</span><span class="w">Met Museum's open collection</span></a></li>
-      <li><a href="https://musicmap.info" target="_blank" rel="noopener"><span class="n">43.</span><span class="d">musicmap.info</span><span class="w">Family tree of music genres</span></a></li>
-      <li><a href="https://radiooooo.com" target="_blank" rel="noopener"><span class="n">44.</span><span class="d">radiooooo.com</span><span class="w">Pick a country and decade to listen to that era</span></a></li>
-      <li><a href="https://listen.hatnote.com" target="_blank" rel="noopener"><span class="n">45.</span><span class="d">listen.hatnote.com</span><span class="w">Turn Wikipedia edits into audio</span></a></li>
-      <li><a href="https://wikipedia.org" target="_blank" rel="noopener"><span class="n">46.</span><span class="d">wikipedia.org</span><span class="w">Random knowledge well</span></a></li>
-      <li><a href="https://timeanddate.com" target="_blank" rel="noopener"><span class="n">47.</span><span class="d">timeanddate.com</span><span class="w">Time, sunrises, and sky events</span></a></li>
-      <li><a href="https://sciencedaily.com" target="_blank" rel="noopener"><span class="n">48.</span><span class="d">sciencedaily.com</span><span class="w">Live stream of science news</span></a></li>
-      <li><a href="https://arxiv.org" target="_blank" rel="noopener"><span class="n">49.</span><span class="d">arxiv.org</span><span class="w">Free preprints of scientific papers</span></a></li>
-      <li><a href="https://observablehq.com" target="_blank" rel="noopener"><span class="n">50.</span><span class="d">observablehq.com</span><span class="w">Visualize data with live code</span></a></li>
-    </ol>
-    <button type="button" class="showall" id="holes-toggle" aria-expanded="false" aria-controls="holes-list"></button>
-  </section>
+  <section id="holes">{{section_holes}}</section>
 
   <!-- Constellation -->
-  <section id="links">
-    <div class="sec-head"><span class="sec-no">XI.</span><h2>The constellation</h2></div>
-    <p class="sec-sub">This page is one of several. Each site keeps its own job, and they point at one another.</p>
-    <ul class="directory">
-      <li>
-        <a href="https://goretech.net/" target="_blank" rel="noopener">
-          <span class="site">goretech.net</span>
-          <span class="what">the business site</span>
-          <span class="addr">goretech.net ↗</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://margin-reading-desk.mikelgore.chatgpt.site/" target="_blank" rel="noopener">
-          <span class="site">Margin</span>
-          <span class="what">the reading desk — personal book tracking</span>
-          <span class="addr">margin-reading-desk.mikelgore.chatgpt.site ↗</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://watchdog-cae.mikelgore.chatgpt.site/" target="_blank" rel="noopener">
-          <span class="site">Watchdog</span>
-          <span class="what">CAE integration progress</span>
-          <span class="addr">watchdog-cae.mikelgore.chatgpt.site ↗</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://mikelgore.blogspot.com/" target="_blank" rel="noopener">
-          <span class="site">Blog</span>
-          <span class="what">the running log of what I'm learning</span>
-          <span class="addr">mikelgore.blogspot.com ↗</span>
-        </a>
-      </li>
-    </ul>
-  </section>
+  <section id="links">{{section_links}}</section>
 
   <footer class="sitefoot">
     <div class="fleuron" aria-hidden="true">❦</div>
-    <p class="line">“All land is rented in some form.”</p>
-    <p class="small">folie à millions · Mikel Gore<br>
-    <span class="mono">mikelgore.com</span></p>
+    {{footer_line}}
+    {{footer_small}}
     <p class="small" style="margin-top:18px"><a class="backtoplink" href="#top">↑ Back to top</a></p>
   </footer>
 

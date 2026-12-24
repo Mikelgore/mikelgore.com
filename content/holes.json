@@ -1,0 +1,256 @@
+{
+  "heading": "Emergency Sites et al.",
+  "sub_html": "50 legendary internet rabbit holes you can spend hours exploring — live satellites, ship traffic, historical maps, museum collections. Via Steven @stevencoder9. Keep for emergencies of curiosity.",
+  "links": [
+    {
+      "url": "https://zoom.earth",
+      "domain": "zoom.earth",
+      "what": "Watch the world via live satellite imagery"
+    },
+    {
+      "url": "https://flightradar24.com",
+      "domain": "flightradar24.com",
+      "what": "See every plane currently in the sky"
+    },
+    {
+      "url": "https://marinetraffic.com",
+      "domain": "marinetraffic.com",
+      "what": "Track all ships at sea in real time"
+    },
+    {
+      "url": "https://windy.com",
+      "domain": "windy.com",
+      "what": "Live map of winds and storms"
+    },
+    {
+      "url": "https://lightningmaps.org",
+      "domain": "lightningmaps.org",
+      "what": "Watch lightning strikes hitting Earth in real time"
+    },
+    {
+      "url": "https://earthquake.usgs.gov",
+      "domain": "earthquake.usgs.gov",
+      "what": "Live list of recent earthquakes"
+    },
+    {
+      "url": "https://submarinecablemap.com",
+      "domain": "submarinecablemap.com",
+      "what": "Ocean cables carrying the internet"
+    },
+    {
+      "url": "https://globalforestwatch.org",
+      "domain": "globalforestwatch.org",
+      "what": "Watch forests disappear from space"
+    },
+    {
+      "url": "https://worldometers.info",
+      "domain": "worldometers.info",
+      "what": "The world's statistics, second by second"
+    },
+    {
+      "url": "https://internetlivestats.com",
+      "domain": "internetlivestats.com",
+      "what": "Current number of tweets and searches being posted"
+    },
+    {
+      "url": "https://thetruesize.com",
+      "domain": "thetruesize.com",
+      "what": "Compare the true sizes of countries"
+    },
+    {
+      "url": "https://oldmapsonline.org",
+      "domain": "oldmapsonline.org",
+      "what": "Maps from centuries ago"
+    },
+    {
+      "url": "https://davidrumsey.com",
+      "domain": "davidrumsey.com",
+      "what": "Archive of 150,000 historical maps"
+    },
+    {
+      "url": "https://openstreetmap.org",
+      "domain": "openstreetmap.org",
+      "what": "World map drawn by volunteers"
+    },
+    {
+      "url": "https://window-swap.com",
+      "domain": "window-swap.com",
+      "what": "Look out the window of a random person around the world"
+    },
+    {
+      "url": "https://virtualvacation.us",
+      "domain": "virtualvacation.us",
+      "what": "Virtual walks through cities"
+    },
+    {
+      "url": "https://mapcrunch.com",
+      "domain": "mapcrunch.com",
+      "what": "Teleport to a random spot on Earth"
+    },
+    {
+      "url": "https://atlasobscura.com",
+      "domain": "atlasobscura.com",
+      "what": "Catalog of the world's strangest places"
+    },
+    {
+      "url": "https://neal.fun",
+      "domain": "neal.fun",
+      "what": "Interactive knowledge experiences"
+    },
+    {
+      "url": "https://htwins.net/scale2",
+      "domain": "htwins.net/scale2",
+      "what": "Scale journey from atom to universe"
+    },
+    {
+      "url": "https://eyes.nasa.gov",
+      "domain": "eyes.nasa.gov",
+      "what": "Explore the solar system in 3D"
+    },
+    {
+      "url": "https://stellarium-web.org",
+      "domain": "stellarium-web.org",
+      "what": "Real sky map in your browser"
+    },
+    {
+      "url": "https://apod.nasa.gov",
+      "domain": "apod.nasa.gov",
+      "what": "NASA's astronomy picture of the day"
+    },
+    {
+      "url": "https://images.nasa.gov",
+      "domain": "images.nasa.gov",
+      "what": "NASA's entire visual archive, free"
+    },
+    {
+      "url": "https://pudding.cool",
+      "domain": "pudding.cool",
+      "what": "Visual articles told through data"
+    },
+    {
+      "url": "https://ourworldindata.org",
+      "domain": "ourworldindata.org",
+      "what": "The state of the world with real data"
+    },
+    {
+      "url": "https://gapminder.org",
+      "domain": "gapminder.org",
+      "what": "What we mistakenly think we know about the world"
+    },
+    {
+      "url": "https://informationisbeautiful.net",
+      "domain": "informationisbeautiful.net",
+      "what": "Visualizing complex data"
+    },
+    {
+      "url": "https://data.worldbank.org",
+      "domain": "data.worldbank.org",
+      "what": "World Bank's open data"
+    },
+    {
+      "url": "https://data.tuik.gov.tr",
+      "domain": "data.tuik.gov.tr",
+      "what": "Turkey's official statistics database"
+    },
+    {
+      "url": "https://archive.org",
+      "domain": "archive.org",
+      "what": "Archive of millions of books, films, and software"
+    },
+    {
+      "url": "https://gutenberg.org",
+      "domain": "gutenberg.org",
+      "what": "70,000 free books whose copyrights have expired"
+    },
+    {
+      "url": "https://openlibrary.org",
+      "domain": "openlibrary.org",
+      "what": "Record of every book in the world"
+    },
+    {
+      "url": "https://loc.gov",
+      "domain": "loc.gov",
+      "what": "U.S. Library of Congress digital archive"
+    },
+    {
+      "url": "https://europeana.eu",
+      "domain": "europeana.eu",
+      "what": "Europe's cultural heritage archive"
+    },
+    {
+      "url": "https://dp.la",
+      "domain": "dp.la",
+      "what": "America's digital library collection"
+    },
+    {
+      "url": "https://artsandculture.google.com",
+      "domain": "artsandculture.google.com",
+      "what": "Tour museums from home"
+    },
+    {
+      "url": "https://rijksmuseum.nl",
+      "domain": "rijksmuseum.nl",
+      "what": "Download artworks in high resolution"
+    },
+    {
+      "url": "https://wikiart.org",
+      "domain": "wikiart.org",
+      "what": "Archive of 250,000 artworks"
+    },
+    {
+      "url": "https://publicdomainreview.org",
+      "domain": "publicdomainreview.org",
+      "what": "Forgotten visual treasures of history"
+    },
+    {
+      "url": "https://openculture.com",
+      "domain": "openculture.com",
+      "what": "Free archive of culture and education"
+    },
+    {
+      "url": "https://metmuseum.org",
+      "domain": "metmuseum.org",
+      "what": "Met Museum's open collection"
+    },
+    {
+      "url": "https://musicmap.info",
+      "domain": "musicmap.info",
+      "what": "Family tree of music genres"
+    },
+    {
+      "url": "https://radiooooo.com",
+      "domain": "radiooooo.com",
+      "what": "Pick a country and decade to listen to that era"
+    },
+    {
+      "url": "https://listen.hatnote.com",
+      "domain": "listen.hatnote.com",
+      "what": "Turn Wikipedia edits into audio"
+    },
+    {
+      "url": "https://wikipedia.org",
+      "domain": "wikipedia.org",
+      "what": "Random knowledge well"
+    },
+    {
+      "url": "https://timeanddate.com",
+      "domain": "timeanddate.com",
+      "what": "Time, sunrises, and sky events"
+    },
+    {
+      "url": "https://sciencedaily.com",
+      "domain": "sciencedaily.com",
+      "what": "Live stream of science news"
+    },
+    {
+      "url": "https://arxiv.org",
+      "domain": "arxiv.org",
+      "what": "Free preprints of scientific papers"
+    },
+    {
+      "url": "https://observablehq.com",
+      "domain": "observablehq.com",
+      "what": "Visualize data with live code"
+    }
+  ]
+}

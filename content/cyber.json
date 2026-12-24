@@ -1,0 +1,74 @@
+{
+  "heading": "Cybersecurity",
+  "sub_html": "The working shelf: papers pinned at the top, the two tracking sites, and the code — public where it can be, private where it must be.",
+  "pin": {
+    "tag": "Pinned paper",
+    "title": "PowerHammer: Exfiltrating Data from Air-Gapped Computers through Power Lines",
+    "url": "https://arxiv.org/pdf/1804.04014",
+    "body": "Mordechai Guri, Boris Zadov, Dima Bykhovsky, Yuval Elovici — Ben-Gurion University of the Negev, Israel Cyber-Security Research Center. arXiv:1804.04014. Even the power line talks."
+  },
+  "tracking_heading": "Tracking sites",
+  "tracking": [
+    {
+      "name": "Margin",
+      "what": "A living map of what I'm building, what I'm learning, and the connections in between.",
+      "addr": "margin-reading-desk.mikelgore.chatgpt.site ↗",
+      "url": "https://margin-reading-desk.mikelgore.chatgpt.site/"
+    },
+    {
+      "name": "Watchdog Integration",
+      "what": "Tracking Watchdog's path into CAE and the systems administration suite.",
+      "addr": "watchdog-cae.mikelgore.chatgpt.site ↗",
+      "url": "https://watchdog-cae.mikelgore.chatgpt.site/"
+    }
+  ],
+  "github_heading_html": "On GitHub — <a href=\"https://github.com/Mikelgore\" target=\"_blank\" rel=\"noopener\">github.com/Mikelgore ↗</a>",
+  "repos": [
+    {
+      "name": "Watchdog",
+      "visibility": "Private"
+    },
+    {
+      "name": "cae-engine",
+      "visibility": "Private"
+    },
+    {
+      "name": "Roundtable",
+      "visibility": "Public",
+      "url": "https://github.com/Mikelgore/Roundtable"
+    },
+    {
+      "name": "AMSP",
+      "visibility": "Public",
+      "url": "https://github.com/Mikelgore/AMSP"
+    },
+    {
+      "name": "cae-skills",
+      "visibility": "Private",
+      "desc": "Security-practice agent skills"
+    },
+    {
+      "name": "The-Adaptation-Engine",
+      "visibility": "Private",
+      "desc": "Manuscript — Continuous Adaptation Engine"
+    },
+    {
+      "name": "UI",
+      "visibility": "Public",
+      "url": "https://github.com/Mikelgore/UI",
+      "desc": "A flexible technician-facing web console for integrating tools"
+    },
+    {
+      "name": "AI-RMF",
+      "visibility": "Public",
+      "url": "https://github.com/Mikelgore/AI-RMF",
+      "desc": "Documents that help with the RMF process for AI projects"
+    },
+    {
+      "name": "deep_motion_mag",
+      "visibility": "Public",
+      "url": "https://github.com/Mikelgore/deep_motion_mag",
+      "desc": "Forked from 12dmodel/deep_motion_mag"
+    }
+  ]
+}

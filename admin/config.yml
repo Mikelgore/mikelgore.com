@@ -1,9 +1,10 @@
 # Decap CMS for mikelgore.com. Sign-in is GitHub via the mikelgore-cms-auth
 # Worker; only accounts with push access to the repo can save.
+# Every visible section is editable here; design, CSS, and nav stay in code.
 backend:
   name: github
   repo: Mikelgore/mikelgore.com
-  branch: main
+  branch: feature/decap-all-sections
   base_url: https://mikelgore-cms-auth.mikel-goretech.workers.dev
 media_folder: images/uploads
 public_folder: /images/uploads
@@ -18,39 +19,229 @@ collections:
           - { label: Title, name: title, widget: string }
           - { label: Byline (HTML), name: byline_html, widget: string }
           - { label: Intro paragraph, name: intro, widget: text }
+      - name: opening
+        label: Epigraph and opening note
+        file: content/opening.json
+        fields:
+          - { label: Epigraph quote, name: epigraph, widget: text }
+          - { label: Epigraph attribution (HTML), name: epigraph_attribution_html, widget: string }
+          - { label: Opening note, name: note, widget: text }
+          - { label: Opening aside, name: aside, widget: text }
       - name: questions
-        label: Five questions
+        label: I. Five questions
         file: content/questions.json
         fields:
+          - { label: Section heading, name: heading, widget: string }
+          - { label: Section intro (HTML allowed), name: sub_html, widget: text }
           - label: Questions
             name: items
             widget: list
             fields:
-              - { label: Question, name: question, widget: string }
-              - { label: Explanation, name: explanation, widget: text }
+                - { label: Question, name: question, widget: string }
+                - { label: Explanation, name: explanation, widget: text }
       - name: books
-        label: Book shelf
+        label: IV. Book shelf
         file: content/books.json
         fields:
+          - { label: Section heading, name: heading, widget: string }
+          - { label: Section intro (HTML allowed), name: sub_html, widget: text }
           - label: Books
             name: books
             widget: list
             fields:
-              - { label: Title, name: title, widget: string }
-              - { label: Author or edition, name: author, widget: string, required: false }
-              - label: Category
-                name: category
-                widget: select
-                options:
-                  - { label: War and strategy, value: war }
-                  - { label: AI and agents, value: agents }
-                  - { label: Management and systems, value: mgmt }
-                  - { label: Craft and tools, value: craft }
-              - { label: Blurb, name: blurb, widget: text }
-              - { label: My take prompt, name: take, widget: string, required: false }
-              - { label: My take label, name: take_label, widget: string, required: false }
-              - label: Book report paragraphs
-                name: report
-                widget: list
-                required: false
-                field: { label: Paragraph, name: paragraph, widget: text }
+                - { label: Title, name: title, widget: string }
+                - { label: Author or edition, name: author, widget: string, required: false }
+                - label: Category
+                  name: category
+                  widget: select
+                  options:
+                    - { label: War and strategy, value: war }
+                    - { label: AI and agents, value: agents }
+                    - { label: Management and systems, value: mgmt }
+                    - { label: Craft and tools, value: craft }
+                - { label: Blurb, name: blurb, widget: text }
+                - { label: My take prompt, name: take, widget: string, required: false }
+                - { label: My take label, name: take_label, widget: string, required: false }
+                - label: Book report paragraphs
+                  name: report
+                  widget: list
+                  required: false
+                  field: { label: Paragraph, name: paragraph, widget: text }
+      - name: constellation
+        label: XI. Constellation and footer
+        file: content/constellation.json
+        fields:
+          - { label: Section heading, name: heading, widget: string }
+          - { label: Section intro (HTML allowed), name: sub_html, widget: text }
+          - label: Links
+            name: links
+            widget: list
+            fields:
+                - { label: Name, name: name, widget: string }
+                - { label: Description, name: what, widget: string }
+                - { label: Address shown, name: addr, widget: string }
+                - { label: URL, name: url, widget: string }
+          - { label: Footer line, name: footer_line, widget: string }
+          - { label: Footer small print (HTML), name: footer_small_html, widget: text }
+  - name: sections
+    label: Sections
+    files:
+      - name: scientists
+        label: II. Community of scientists
+        file: content/scientists.json
+        fields:
+          - { label: Section heading, name: heading, widget: string }
+          - { label: Section intro (HTML allowed), name: sub_html, widget: text }
+          - label: Principles (HTML allowed)
+            name: principles_html
+            widget: list
+            field: { label: Item, name: item, widget: text }
+          - { label: Attribution (HTML), name: attribution_html, widget: string }
+      - name: projects
+        label: III. Projects
+        file: content/projects.json
+        fields:
+          - { label: Section heading, name: heading, widget: string }
+          - { label: Section intro (HTML allowed), name: sub_html, widget: text }
+          - label: Project cards
+            name: items
+            widget: list
+            fields:
+                - { label: Kind label, name: kind, widget: string }
+                - { label: Title, name: title, widget: string }
+                - { label: Body, name: body, widget: text }
+                - { label: Link label, name: link_label, widget: string, required: false }
+                - { label: Link URL, name: link_url, widget: string, required: false }
+                - { label: No-link note (instead of link), name: nolink, widget: string, required: false }
+      - name: cyber
+        label: V. Cybersecurity
+        file: content/cyber.json
+        fields:
+          - { label: Section heading, name: heading, widget: string }
+          - { label: Section intro (HTML allowed), name: sub_html, widget: text }
+          - label: Pinned paper
+            name: pin
+            widget: object
+            fields:
+                - { label: Tag, name: tag, widget: string }
+                - { label: Title, name: title, widget: string }
+                - { label: URL, name: url, widget: string }
+                - { label: Body, name: body, widget: text }
+          - { label: Tracking sites heading, name: tracking_heading, widget: string }
+          - label: Tracking sites
+            name: tracking
+            widget: list
+            fields:
+                - { label: Name, name: name, widget: string }
+                - { label: Description, name: what, widget: string }
+                - { label: Address shown, name: addr, widget: string }
+                - { label: URL, name: url, widget: string }
+          - { label: GitHub heading (HTML), name: github_heading_html, widget: string }
+          - label: Repositories
+            name: repos
+            widget: list
+            fields:
+                - { label: Name, name: name, widget: string }
+                - label: Visibility
+                  name: visibility
+                  widget: select
+                  options: [Public, Private]
+                - { label: URL (public repos), name: url, widget: string, required: false }
+                - { label: Description, name: desc, widget: string, required: false }
+      - name: layers
+        label: VI. Layers
+        file: content/layers.json
+        fields:
+          - { label: Section heading, name: heading, widget: string }
+          - { label: Section intro (HTML allowed), name: sub_html, widget: text }
+          - { label: Thesis quote, name: thesis, widget: text }
+          - { label: Thesis source, name: thesis_source, widget: string }
+          - label: Phases
+            name: phases
+            widget: list
+            fields:
+                - { label: Label, name: label, widget: string }
+                - { label: Title, name: title, widget: string }
+                - { label: Body, name: body, widget: text }
+          - { label: Strands heading, name: strands_heading, widget: string }
+          - label: Strands (HTML allowed)
+            name: strands_html
+            widget: list
+            field: { label: Item, name: item, widget: text }
+          - { label: Formula, name: formula, widget: string }
+      - name: oscal
+        label: VII. OSCAL
+        file: content/oscal.json
+        fields:
+          - { label: Section heading, name: heading, widget: string }
+          - { label: Section intro (HTML allowed), name: sub_html, widget: text }
+          - label: Points
+            name: points
+            widget: list
+            fields:
+                - { label: Label, name: label, widget: string }
+                - { label: Title, name: title, widget: string }
+                - { label: Body, name: body, widget: text }
+          - { label: Resources heading, name: resources_heading, widget: string }
+          - label: Resource links
+            name: resources
+            widget: list
+            fields:
+                - { label: Label, name: label, widget: string }
+                - { label: URL, name: url, widget: string }
+      - name: rmf
+        label: VIII. RMF / CSRMC
+        file: content/rmf.json
+        fields:
+          - { label: Section heading, name: heading, widget: string }
+          - { label: Section intro (HTML allowed), name: sub_html, widget: text }
+          - label: CONOPS cards
+            name: cards
+            widget: list
+            fields:
+                - { label: Date label, name: date, widget: string }
+                - { label: Title, name: title, widget: string }
+                - { label: Body, name: body, widget: text }
+                - label: Bullets (HTML allowed)
+                  name: bullets_html
+                  widget: list
+                  field: { label: Item, name: item, widget: text }
+                - { label: Link label, name: link_label, widget: string }
+                - { label: Link URL, name: link_url, widget: string }
+          - { label: Closing note, name: closing, widget: text }
+      - name: aiml
+        label: IX. AI / ML Topics
+        file: content/aiml.json
+        fields:
+          - { label: Section heading, name: heading, widget: string }
+          - { label: Section intro (HTML allowed), name: sub_html, widget: text }
+          - label: Topic cards
+            name: items
+            widget: list
+            fields:
+                - { label: Kind label, name: kind, widget: string }
+                - { label: Title, name: title, widget: string }
+                - { label: Body, name: body, widget: text }
+                - { label: Link label, name: link_label, widget: string, required: false }
+                - { label: Link URL, name: link_url, widget: string, required: false }
+                - { label: No-link note (instead of link), name: nolink, widget: string, required: false }
+          - { label: Strategy heading, name: strategy_heading, widget: string }
+          - { label: Strategy note (HTML), name: strategy_html, widget: text }
+          - { label: Courses heading, name: courses_heading, widget: string }
+          - label: Courses
+            name: courses
+            widget: list
+            field: { label: Item, name: item, widget: string }
+      - name: holes
+        label: X. Emergency Sites (rabbit holes)
+        file: content/holes.json
+        fields:
+          - { label: Section heading, name: heading, widget: string }
+          - { label: Section intro (HTML allowed), name: sub_html, widget: text }
+          - label: Links
+            name: links
+            widget: list
+            fields:
+                - { label: Domain shown, name: domain, widget: string }
+                - { label: What it is, name: what, widget: string }
+                - { label: URL, name: url, widget: string }

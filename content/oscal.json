@@ -1,0 +1,45 @@
+{
+  "heading": "OSCAL",
+  "sub_html": "This is how you arrive at the future state of RMF: control-related information in machine-readable formats. The Open Security Controls Assessment Language is a NIST-led initiative to move compliance from slow, paper-based check-the-box to a high-speed, automated mission capability.",
+  "points": [
+    {
+      "label": "1 · Continuous readiness",
+      "title": "From compliance to defensibility",
+      "body": "Static Word and Excel packages are out of date the moment they are signed. OSCAL converts them to machine-readable data (XML, JSON, YAML), so leadership sees real-time security posture instead of waiting months for a manual audit."
+    },
+    {
+      "label": "2 · Faster ATO",
+      "title": "Accelerating authorization",
+      "body": "Because OSCAL is data-centric, tools can talk to each other: an assessment tool checks a system and updates the Security Assessment Report without manual data entry — audit durations from months to minutes."
+    },
+    {
+      "label": "3 · Interoperability",
+      "title": "One language across the joint force",
+      "body": "Every agency uses different templates, so sharing risk data is notoriously difficult. OSCAL is a universal language for controls: a baseline built by one service can be ingested and understood by another instantly, facilitating reciprocity."
+    },
+    {
+      "label": "4 · Policy-as-code",
+      "title": "Intent, operationalized",
+      "body": "Policies and requirements baked into the code of the system. Leadership establishes machine-readable baselines, and every system meets the same rigorous standards automatically."
+    }
+  ],
+  "resources_heading": "Resources",
+  "resources": [
+    {
+      "label": "NIST OSCAL project",
+      "url": "https://pages.nist.gov/OSCAL/"
+    },
+    {
+      "label": "OSCAL wiki",
+      "url": "https://github.com/usnistgov/OSCAL/wiki"
+    },
+    {
+      "label": "oscal-cli",
+      "url": "https://github.com/usnistgov/oscal-cli"
+    },
+    {
+      "label": "ServiceNow CAM OSCAL",
+      "url": "https://www.servicenow.com/docs/r/governance-risk-compliance/grc-continuous-authorization-and-monitoring-workspace/oscal-cam-ws.html"
+    }
+  ]
+}

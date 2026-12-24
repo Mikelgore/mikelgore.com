@@ -1,0 +1,55 @@
+{
+  "heading": "AI / ML Topics",
+  "sub_html": "Field notes on agents and AI security — tools worth watching, challenges worth stealing from, and the courses underneath.",
+  "items": [
+    {
+      "kind": "Agentic IDE",
+      "title": "Google Antigravity",
+      "body": "An agentic development platform evolving the IDE into the agent-first era: developers manage agents across workspaces — editor, terminal, browser — with verification through tasks and artifacts. Noted November 28, 2025.",
+      "link_label": "Docs ↗",
+      "link_url": "https://antigravity.google/docs/get-started"
+    },
+    {
+      "kind": "AI security",
+      "title": "AI Cyber Challenge — open source archive",
+      "body": "DARPA's AIxCC, with ARPA-H, set out to safeguard the software critical to all Americans. All 7 finalist teams released their Cyber Reasoning Systems open-source — competition infrastructure, challenges, the CRUMBS benchmark, and harness documentation. Atlanta's 42 Beyond Bug won; their CRS is public too.",
+      "link_label": "Archive ↗",
+      "link_url": "https://archive.aicyberchallenge.com/"
+    },
+    {
+      "kind": "Agent · Nov 2025",
+      "title": "OpenAI Aardvark",
+      "body": "A GPT-5 agent that detects and fixes vulnerabilities: threat-model the repository, scan commits against the model, validate by exploiting in a sandbox, then generate Codex patches for one-click application after review. LLM reasoning instead of fuzzing — it spots logic errors too.",
+      "link_label": "Article ↗",
+      "link_url": "https://cybersecuritynews.com/aardvark-gpt-5-agent/"
+    },
+    {
+      "kind": "Protocol",
+      "title": "Agent Payments Protocol (AP2)",
+      "body": "Google's open protocol, built with leading payments and technology companies, to securely initiate agent-led payments across platforms — an extension of Agent2Agent (A2A) and the Model Context Protocol (MCP).",
+      "link_label": "AP2 ↗",
+      "link_url": "https://goo.gle/ap2"
+    },
+    {
+      "kind": "Worth watching",
+      "title": "MCP with Docker — NetworkChuck",
+      "body": "“You need to learn MCP right now.” A clear, easy-to-follow walkthrough of the Model Context Protocol: real tools through APIs instead of clunky GUIs, custom MCP servers in Docker, connecting AI to Obsidian, Brave, Kali Linux, and more. Highly recommended.",
+      "link_label": "Video ↗",
+      "link_url": "https://lnkd.in/eTBvRvd5"
+    }
+  ],
+  "strategy_heading": "AI Security Strategy",
+  "strategy_html": "The strategy page anchors on the same AIxCC archive: advance cybersecurity technology <em>and</em> ensure it is applied to secure the code we all rely on — finalist systems, infrastructure, challenges, and benchmarks, open for anyone to test, use, and build on. <a href=\"https://www.mikelgore.com/aiml-topics/ai-security-strategy\" target=\"_blank\" rel=\"noopener\">AI Security Strategy page ↗</a> · <a href=\"https://aicyberchallenge.com/\" target=\"_blank\" rel=\"noopener\">aicyberchallenge.com ↗</a>",
+  "courses_heading": "Courses on the shelf",
+  "courses": [
+    "OpenAI GPTs: Creating Your Own Custom AI Assistants",
+    "ChatGPT + Cybersecurity: AI-Powered Tabletops & Training",
+    "Generative AI for Leaders",
+    "Generative AI & AI Agent Organizational Strategy for Leaders",
+    "Generative AI Cybersecurity & Privacy for Leaders: A Primer",
+    "Trustworthy Generative AI",
+    "Supervised Machine Learning: Regression and Classification",
+    "Generative AI with Large Language Models",
+    "Change Management for Generative AI"
+  ]
+}

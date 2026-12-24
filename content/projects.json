@@ -1,0 +1,26 @@
+{
+  "heading": "Projects",
+  "sub_html": "Things I'm building and tracking — mostly to learn in public, and to keep the work where I can find it again.",
+  "items": [
+    {
+      "kind": "Local · four models",
+      "title": "Roundtable",
+      "body": "Claude, ChatGPT, Gemini, and Meta each answer the same question independently — then cross-examine one another before a synthesis. Agreement is cheap; watching where they disagree is the point.",
+      "nolink": "runs locally — no public link"
+    },
+    {
+      "kind": "Integration tracker",
+      "title": "Watchdog",
+      "body": "Progress on the CAE integration with Watchdog, kept current as the work moves.",
+      "link_label": "Visit Watchdog ↗",
+      "link_url": "https://watchdog-cae.mikelgore.chatgpt.site/"
+    },
+    {
+      "kind": "Reading desk",
+      "title": "Margin",
+      "body": "My personal book tracking — what I'm reading, and what I made of it, in the margins where it belongs.",
+      "link_label": "Visit Margin ↗",
+      "link_url": "https://margin-reading-desk.mikelgore.chatgpt.site/"
+    }
+  ]
+}

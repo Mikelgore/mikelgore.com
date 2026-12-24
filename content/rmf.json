@@ -1,0 +1,33 @@
+{
+  "heading": "RMF / CSRMC — the Unified Gateway",
+  "sub_html": "Two concept-of-operations papers, a week apart: an inter-agency eMASS data clearing house that enables blind reciprocity — agencies trust the data without seeing whose it is.",
+  "cards": [
+    {
+      "date": "CONOPS · December 2, 2025",
+      "title": "The Unified RMF Gateway (URG)",
+      "body": "Thousands of identical systems are independently assessed and authorized, delaying speed to capability. The URG is a middleware clearing house — a secure API gateway between local eMASS instances that indexes control values while stripping source attribution.",
+      "bullets_html": [
+        "<b>Blind reciprocity:</b> query by template hash; get back a confidence score, inheritable narratives, and compliance rates across thousands of active ATO packages.",
+        "<b>The anonymization engine:</b> removes IPs, unit names, FQDNs, locations, POCs; retains CCI statuses, config hashes, patch levels, sanitized narratives.",
+        "<b>Value-only storage:</b> the clearing house knows “Setting A = 1,” never whose system it is. Need-to-know by query, not browsing.",
+        "Aligned to the DoD Cybersecurity Reciprocity Playbook (March 2024): AO consortium, reciprocity search, artifact exchange, dispute resolution."
+      ],
+      "link_label": "Read the full URG CONOPS ↗",
+      "link_url": "https://www.mikelgore.com/rmf"
+    },
+    {
+      "date": "CONOPS · December 11, 2025",
+      "title": "The Unified CSRMC Gateway (UCG)",
+      "body": "The same clearing house, recast for the Cybersecurity Risk Management Construct and its five-phase lifecycle — Design, Build, Test, Onboard, Operations. The UCG automates the reciprocity and inheritance tenets so velocity gained in Design and Build isn't lost in Test and Onboard.",
+      "bullets_html": [
+        "<b>Compresses the middle:</b> trusted baselines at Design, hash validation at Build, automated comparison against prior evidence at Test, a high-confidence match report at Onboard.",
+        "<b>AO authority unchanged:</b> it does not centralize ATO decisions or mandate reciprocity — risk acceptance stays with the designated AO. It surfaces evidence; it doesn't decide.",
+        "<b>Statistical assurance:</b> cryptographic proof that systems are identical removes human bias from reciprocity.",
+        "Roadmap: DCSA pilot, gateway build, joint integration, full operational capability."
+      ],
+      "link_label": "Read the full UCG CONOPS ↗",
+      "link_url": "https://www.mikelgore.com/rmf/csrmc-gateway"
+    }
+  ],
+  "closing": "Both papers make the same bet: the bottleneck is not AO authority but the lack of an enterprise mechanism to reuse validated evidence across organizational boundaries. Package creation from months to days, without increasing risk ownership or staffing."
+}

@@ -1,0 +1,32 @@
+{
+  "heading": "The constellation",
+  "sub_html": "This page is one of several. Each site keeps its own job, and they point at one another.",
+  "links": [
+    {
+      "name": "goretech.net",
+      "what": "the business site",
+      "addr": "goretech.net ↗",
+      "url": "https://goretech.net/"
+    },
+    {
+      "name": "Margin",
+      "what": "the reading desk — personal book tracking",
+      "addr": "margin-reading-desk.mikelgore.chatgpt.site ↗",
+      "url": "https://margin-reading-desk.mikelgore.chatgpt.site/"
+    },
+    {
+      "name": "Watchdog",
+      "what": "CAE integration progress",
+      "addr": "watchdog-cae.mikelgore.chatgpt.site ↗",
+      "url": "https://watchdog-cae.mikelgore.chatgpt.site/"
+    },
+    {
+      "name": "Blog",
+      "what": "the running log of what I'm learning",
+      "addr": "mikelgore.blogspot.com ↗",
+      "url": "https://mikelgore.blogspot.com/"
+    }
+  ],
+  "footer_line": "“All land is rented in some form.”",
+  "footer_small_html": "folie à millions · Mikel Gore<br>\n    <span class=\"mono\">mikelgore.com</span>"
+}
