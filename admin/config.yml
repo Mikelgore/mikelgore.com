@@ -3,7 +3,7 @@
 backend:
   name: github
   repo: Mikelgore/mikelgore.com
-  branch: feature/decap-admin
+  branch: main
   base_url: https://mikelgore-cms-auth.mikel-goretech.workers.dev
 media_folder: images/uploads
 public_folder: /images/uploads
