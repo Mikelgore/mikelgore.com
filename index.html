@@ -527,6 +527,7 @@
           <a href="#oscal" data-sec="oscal" role="menuitem">OSCAL</a>
           <a href="#rmf" data-sec="rmf" role="menuitem">RMF / CSRMC</a>
           <a href="#aiml" data-sec="aiml" role="menuitem">AI / ML</a>
+          <a href="#zerotrust" data-sec="zerotrust" role="menuitem">Zero Trust</a>
         </span>
       </span>
       <a href="#holes" data-sec="holes">Rabbit holes</a>
@@ -630,7 +631,7 @@
           <h3>Roundtable</h3>
           <p>Claude, ChatGPT, Gemini, and Meta each answer the same question independently — then cross-examine one another before a synthesis. Agreement is cheap; watching where they disagree is the point.</p>
         </div>
-        <span class="nolink">runs locally — no public link</span>
+        <a class="go" href="https://github.com/Mikelgore/Roundtable" target="_blank" rel="noopener">View the repo ↗</a>
       </li>
       <li>
         <span class="kind">Integration tracker</span>
@@ -667,6 +668,9 @@
 
     <div class="shelf" id="shelf"></div>
     <button type="button" class="showall" id="books-toggle" aria-expanded="false" aria-controls="shelf"></button>
+    <p class="fullpage"><a href="/books">Recent books with covers →</a></p>
+    <p class="fullpage"><a href="/education">The full Education page →</a></p>
+    <p class="fullpage"><a href="/education/book-reports">Book reports →</a></p>
   </section>
 
 
@@ -711,6 +715,7 @@
       <li><a class="rname" href="https://github.com/Mikelgore/AI-RMF" target="_blank" rel="noopener">AI-RMF ↗</a><span class="badge pub">Public</span><span class="rdesc">Documents that help with the RMF process for AI projects</span></li>
       <li><a class="rname" href="https://github.com/Mikelgore/deep_motion_mag" target="_blank" rel="noopener">deep_motion_mag ↗</a><span class="badge pub">Public</span><span class="rdesc">Forked from 12dmodel/deep_motion_mag</span></li>
     </ul>
+    <p class="fullpage"><a href="/cybersecurity">The original Cybersecurity page →</a></p>
   </section>
 
   <!-- Layers -->
@@ -747,6 +752,7 @@
       <li><b>The Mathematics of Creativity</b> — quantity breeds quality (Simonton, Edison, Picasso); most ideas are noise, the signal is in the outliers; creativity is mostly recombination (Boden); time compounds like interest.</li>
     </ul>
     <p class="formula">Creativity = attempts × combinations × time × chaos-order</p>
+    <p class="fullpage"><a href="/education/layers">Read the full Layers page →</a></p>
   </section>
 
   <!-- OSCAL -->
@@ -772,6 +778,7 @@
       <a href="https://github.com/usnistgov/oscal-cli" target="_blank" rel="noopener">oscal-cli ↗</a>
       <a href="https://www.servicenow.com/docs/r/governance-risk-compliance/grc-continuous-authorization-and-monitoring-workspace/oscal-cam-ws.html" target="_blank" rel="noopener">ServiceNow CAM OSCAL ↗</a>
     </div>
+    <p class="fullpage"><a href="/oscal">Read the full OSCAL page →</a></p>
   </section>
 
   <!-- RMF / CSRMC -->
@@ -790,7 +797,7 @@
           <li><b>Value-only storage:</b> the clearing house knows “Setting A = 1,” never whose system it is. Need-to-know by query, not browsing.</li>
           <li>Aligned to the DoD Cybersecurity Reciprocity Playbook (March 2024): AO consortium, reciprocity search, artifact exchange, dispute resolution.</li>
         </ul>
-        <a class="go" href="https://www.mikelgore.com/rmf" target="_blank" rel="noopener">Read the full URG CONOPS ↗</a>
+        <a class="go" href="/rmf">Read the full URG CONOPS →</a>
       </article>
       <article>
         <span class="date">CONOPS · December 11, 2025</span>
@@ -802,10 +809,11 @@
           <li><b>Statistical assurance:</b> cryptographic proof that systems are identical removes human bias from reciprocity.</li>
           <li>Roadmap: DCSA pilot, gateway build, joint integration, full operational capability.</li>
         </ul>
-        <a class="go" href="https://www.mikelgore.com/rmf/csrmc-gateway" target="_blank" rel="noopener">Read the full UCG CONOPS ↗</a>
+        <a class="go" href="/rmf/csrmc-gateway">Read the full UCG CONOPS →</a>
       </article>
     </div>
     <p class="sec-sub" style="margin-top:24px">Both papers make the same bet: the bottleneck is not AO authority but the lack of an enterprise mechanism to reuse validated evidence across organizational boundaries. Package creation from months to days, without increasing risk ownership or staffing.</p>
+    <p class="fullpage"><a href="/rmf/csrmc-gateway/questions">Likely objections and responses →</a></p>
   </section>
 
   <!-- AI/ML -->
@@ -857,7 +865,7 @@
     </ul>
 
     <p class="subhead">AI Security Strategy</p>
-    <p style="max-width:760px; color:var(--soft); margin:0">The strategy page anchors on the same AIxCC archive: advance cybersecurity technology <em>and</em> ensure it is applied to secure the code we all rely on — finalist systems, infrastructure, challenges, and benchmarks, open for anyone to test, use, and build on. <a href="https://www.mikelgore.com/aiml-topics/ai-security-strategy" target="_blank" rel="noopener">AI Security Strategy page ↗</a> · <a href="https://aicyberchallenge.com/" target="_blank" rel="noopener">aicyberchallenge.com ↗</a></p>
+    <p style="max-width:760px; color:var(--soft); margin:0">The strategy page anchors on the same AIxCC archive: advance cybersecurity technology <em>and</em> ensure it is applied to secure the code we all rely on — finalist systems, infrastructure, challenges, and benchmarks, open for anyone to test, use, and build on. <a href="/aiml-topics/ai-security-strategy">AI Security Strategy page →</a> · <a href="https://aicyberchallenge.com/" target="_blank" rel="noopener">aicyberchallenge.com ↗</a></p>
 
     <p class="subhead">Courses on the shelf</p>
     <ul class="chips">
@@ -871,6 +879,8 @@
       <li>Generative AI with Large Language Models</li>
       <li>Change Management for Generative AI</li>
     </ul>
+    <p class="fullpage"><a href="/aiml-topics">Read the full AI / ML page →</a></p>
+    <p class="fullpage"><a href="/aiml-topics/ai-security-strategy">AI Security Strategy →</a></p>
   </section>
 
   <!-- Emergency Sites -->
@@ -934,11 +944,22 @@
       <li><a href="https://observablehq.com" target="_blank" rel="noopener"><span class="n">50.</span><span class="d">observablehq.com</span><span class="w">Visualize data with live code</span></a></li>
     </ol>
     <button type="button" class="showall" id="holes-toggle" aria-expanded="false" aria-controls="holes-list"></button>
+    <p class="fullpage"><a href="/emergency-sites-et-al">Weather, power, traffic and incident maps →</a></p>
+  </section>
+
+  <!-- Zero Trust -->
+  <section id="zerotrust">
+    <div class="sec-head"><span class="sec-no">XI.</span><h2>Zero Trust</h2></div>
+    <p class="sec-sub">“Achieving a mature Zero Trust Architecture is not a matter of purchasing a single product. It is an exercise in architecting an integrated ecosystem.”</p>
+    <ul class="directory">
+      <li><a href="/zero-trust"><span class="site">Zero Trust</span><span class="what">reference documents, vendor mappings and a comparative analysis</span></a></li>
+      <li><a href="/zero-trust/documents"><span class="site">Documents</span><span class="what">my meeting notes on ten vendor offerings</span></a></li>
+    </ul>
   </section>
 
   <!-- Constellation -->
   <section id="links">
-    <div class="sec-head"><span class="sec-no">XI.</span><h2>The constellation</h2></div>
+    <div class="sec-head"><span class="sec-no">XII.</span><h2>The constellation</h2></div>
     <p class="sec-sub">This page is one of several. Each site keeps its own job, and they point at one another.</p>
     <ul class="directory">
       <li>
@@ -1430,7 +1451,7 @@ BOOKS.forEach(function(book){
   if (book.report) {
     takeHtml = '<details class="take report"><summary><b>My take — book report</b><span class="read">read the excerpt</span></summary>' +
       book.report.map(function(p){ return '<p>' + p + '</p>'; }).join('') +
-      '<p class="full"><a href="https://www.mikelgore.com/education/book-reports" target="_blank" rel="noopener">Full report on the Book Reports page ↗</a></p></details>';
+      '<p class="full"><a href="/education/book-reports">Full report on the Book Reports page →</a></p></details>';
   } else {
     takeHtml = '<div class="take' + (book.takeLabel ? ' written' : '') + '"><b>' +
       (book.takeLabel || 'My take — to write') + '</b>' + book.take + '</div>';
@@ -1551,7 +1572,7 @@ sitenav.querySelectorAll("a").forEach(function(a){
 /* active-section indicator */
 var navLinks = {};
 sitenav.querySelectorAll("a[data-sec]").forEach(function(a){ navLinks[a.dataset.sec] = a; });
-var workshopSecs = {cyber:1, layers:1, oscal:1, rmf:1, aiml:1};
+var workshopSecs = {cyber:1, layers:1, oscal:1, rmf:1, aiml:1, zerotrust:1};
 function setActive(id){
   Object.keys(navLinks).forEach(function(k){
     var on = (k === id);
@@ -1567,7 +1588,7 @@ if ("IntersectionObserver" in window) {
       if (en.isIntersecting) setActive(en.target.id);
     });
   }, {rootMargin: "-30% 0px -60% 0px"});
-  ["questions","projects","books","cyber","layers","oscal","rmf","aiml","holes","links"]
+  ["questions","projects","books","cyber","layers","oscal","rmf","aiml","holes","zerotrust","links"]
     .forEach(function(id){
       var el = document.getElementById(id);
       if (el) spy.observe(el);
