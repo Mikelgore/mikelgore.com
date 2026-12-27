@@ -3,7 +3,7 @@
   "main": "worker.js",
   "compatibility_date": "2026-12-22",
   "vars": {
-    "ALLOWED_DOMAINS": "mikelgore.com,www.mikelgore.com,feature-decap-admin-mikelgore-com.mikel-goretech.workers.dev"
+    "ALLOWED_DOMAINS": "mikelgore.com,www.mikelgore.com,site-studio.mikel-goretech.workers.dev,feature-decap-admin-mikelgore-com.mikel-goretech.workers.dev"
   },
   "keep_vars": true
 }
