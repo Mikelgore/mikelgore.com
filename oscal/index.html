@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>OSCAL — folie à millions</title>
+<meta name="description" content="The Open Security Controls Assessment Language: why it matters and where to find the tools.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="folie à millions">
+<meta property="og:title" content="OSCAL — Mikel Gore">
+<meta property="og:description" content="The Open Security Controls Assessment Language: why it matters and where to find the tools.">
+<meta property="og:url" content="https://www.mikelgore.com/oscal">
+<link rel="canonical" href="https://www.mikelgore.com/oscal">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238a2b3b'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-style='italic' font-size='38' fill='%23fcfcfa' text-anchor='middle'%3Ef%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="/">folie à millions</a>
+  <nav aria-label="Library"><a href="/education">Education</a><a href="/books">Books</a><a href="/cybersecurity">Cybersecurity</a><a href="/zero-trust">Zero Trust</a><a href="/oscal" aria-current="page">OSCAL</a><a href="/rmf">RMF</a><a href="/aiml-topics">AI / ML</a><a href="/emergency-sites-et-al">Emergency sites</a></nav>
+</div></header>
+<main id="main">
+<p class="crumbs"><a href="/">Home</a></p>
+<h1>OSCAL</h1>
+
+<details class="toc"><summary>On this page</summary><ul><li><a href="#1-from-compliance-to-continuous-readiness">1. From Compliance to "Continuous Readiness"</a></li><li><a href="#3-interoperability-across-the-joint-force">3. Interoperability Across the Joint Force</a></li><li><a href="#4-policy-as-code">4. Policy-as-Code</a></li><li><a href="#project-status">Project Status</a></li></ul></details>
+<p><a href="https://pages.nist.gov/OSCAL/" target="_blank" rel="noopener"><strong>OSCAL: the Open Security Controls Assessment Language</strong></a></p>
+<p><strong><em>This is how you arrive at the future state of RMF</em><br>
+Providing control-related information in machine-readable formats.</strong></p>
+<p>The <strong>Open Security Controls Assessment Language (OSCAL)</strong> is a NIST-led initiative designed to move cybersecurity compliance from a slow, paper-based "check-the-box" activity to a high-speed, automated mission capability.</p>
+<p>For a military executive, here is how OSCAL impacts operational readiness and risk management:</p>
+<h2 id="1-from-compliance-to-continuous-readiness">1. From Compliance to "Continuous Readiness"</h2>
+<p>Currently, most security authorizations (like RMF packages) rely on static Word or Excel documents that are out of date the moment they are signed.</p>
+<p><strong>The OSCAL Shift:</strong> It converts these documents into <strong>machine-readable data</strong> (XML, JSON, YAML).<br>
+<strong>The Result:</strong> Instead of waiting months for a manual audit, leadership can see the real-time security posture of a system. It shifts the focus from "documentation" to "defensibility."</p>
+<p><strong>2. Accelerating the ATO Process</strong><br>
+The "Authority to Operate" (ATO) process is often a bottleneck for deploying new capabilities to the warfighter.<br>
+<strong>Automation:</strong> Because OSCAL is data-centric, security tools can "talk" to each other. An assessment tool can automatically check a system and update the Security Assessment Report (SAR) without manual data entry.<br>
+<strong>Speed:</strong> It can reduce audit durations from <strong>months to minutes</strong>, allowing faster deployment of critical software and weapon systems.</p>
+<h2 id="3-interoperability-across-the-joint-force">3. Interoperability Across the Joint Force</h2>
+<p>In a multi-service environment, sharing risk data is notoriously difficult because every agency uses different templates.</p>
+<p><strong>Standardization:</strong> OSCAL provides a universal language for security controls.<br>
+<strong>The Benefit:</strong> A security baseline developed by the Air Force can be digitally ingested and understood by the Army or Navy systems instantly, facilitating "Reciprocity" and joint operations.</p>
+<h2 id="4-policy-as-code">4. Policy-as-Code</h2>
+<p>OSCAL allows commanders to operationalize their intent.</p>
+<p><strong>Direct Control:</strong> Policies and regulatory requirements are baked into the code of the system.<br>
+<strong>Precision:</strong> Leadership can establish and share machine-readable control baselines, ensuring that every system under their command meets the exact same rigorous standards automatically.</p>
+<p><strong>Bottom Line:</strong> OSCAL is the foundational layer for <strong>Continuous Authorization</strong>. It replaces administrative overhead with automated oversight, ensuring that cybersecurity keeps pace with the speed of the mission. For more details on the framework, you can explore the <a href="https://pages.nist.gov/OSCAL/" target="_blank" rel="noopener">OSCAL project overview</a>.</p>
+<p><a href="https://www.servicenow.com/docs/r/governance-risk-compliance/grc-continuous-authorization-and-monitoring-workspace/oscal-cam-ws.html" target="_blank" rel="noopener"><strong>SERVICENOW CAM OSCAL</strong></a> Release version australia<br>
+Open Security Controls Assessment Language (OSCAL) provides a standardized way to express control-related information, enabling interoperability, consistency, and automation in IT security. It supports the JSON format only. CAM supports OSCAL version 1.1.2.</p>
+<p>OSCAL is a set of machine-readable formats developed by the National Institute of Standards and Technology (NIST). It’s designed to support the automation of security control assessments, compliance reporting, and risk management processes.</p>
+<p>CAM supports the export and import of OSCAL data for both Catalog and System Security Plan (SSP) models.</p>
+<p><strong>For Developers or people who wish to get better acquainted the</strong> <a href="https://github.com/usnistgov/OSCAL/wiki" target="_blank" rel="noopener"><strong>WIKI</strong></a> <strong>is the answer</strong> <a href="https://github.com/usnistgov/OSCAL/wiki" target="_blank" rel="noopener"><strong>https://github.com/usnistgov/OSCAL/wiki</strong></a><br>
+<a href="https://github.com/usnistgov/oscal-cli" target="_blank" rel="noopener"><strong>OSCAL Java Command Line Tool</strong></a><br>
+A Java tool, providing a command line interface, that performs common operations on Open Security Controls Assessment Language (OSCAL) and Metaschema content.<br>
+This open-source, tool offers a convenient way to manipulate OSCAL and Metaschema based content supporting the following operations:<br>
+Converting OSCAL content between the OSCAL XML, JSON, and YAML formats.<br>
+Validating an OSCAL resources to ensure it is well-formed and valid.<br>
+Resolving OSCAL Profiles.<br>
+Validating a Metaschema model definition to ensure it is well-formed and valid.<br>
+Generating XML and JSON Schemas from a Metaschema model definition.<br>
+This work is intended to make it easier for OSCAL and Metaschema content authors to work with related content.<br>
+This tool is based on the Metaschema Java Tools and OSCAL Java Library projects.<br>
+This effort is part of the National Institute of Standards and Technology (NIST) OSCAL Program.<br>
+A simple open source command line tool to support common operations over OSCAL content.<br>
+<a href="https://github.com/usnistgov/oscal-cli" target="_blank" rel="noopener">https://github.com/usnistgov/oscal-cli</a></p>
+<h3 id="resources">RESOURCES</h3>
+<p><a href="https://pages.nist.gov/OSCAL/" target="_blank" rel="noopener"><strong>Main Page for NIST OSCAL</strong></a><br>
+<a href="https://github.com/usnistgov/OSCAL/" target="_blank" rel="noopener"><strong>https://github.com/usnistgov/OSCAL/</strong></a></p>
+<p><a href="https://github.com/usnistgov/OSCAL/releases" target="_blank" rel="noopener"><strong>https://github.com/usnistgov/OSCAL/releases</strong></a><br>
+<strong>For Developers or people who wish to get better acquainted the</strong> <a href="https://github.com/usnistgov/OSCAL/wiki" target="_blank" rel="noopener"><strong>WIKI</strong></a> <strong>is the answer</strong> <a href="https://github.com/usnistgov/OSCAL/wiki" target="_blank" rel="noopener"><strong>https://github.com/usnistgov/OSCAL/wiki</strong></a><br>
+<strong>GitHub:</strong> <a href="https://github.com/ComplianceAsCode/oscal" target="_blank" rel="noopener"><strong>OSCAL SSP content for technologies shipped by Red Hat</strong></a></p>
+<p><strong>GitHub:</strong> <a href="https://github.com/oscal-compass" target="_blank" rel="noopener"><strong>OSCAL Compass project</strong></a></p>
+<p><strong>YouTube:</strong> <a href="https://youtu.be/xzEv2xcbvw4?si=ij6lm8y_KICzar7k" target="_blank" rel="noopener"><strong>OSCAL in Action: Real World Examples of Automating Policy &amp; Compliance - J. Power &amp; H. Braswell</strong></a></p>
+<p><strong>GitHub:</strong> <a href="https://github.com/ComplianceAsCode" target="_blank" rel="noopener"><strong>ComplianceAsCode</strong></a> <em>Various projects accomplishing compliance through code and automation.</em></p>
+<h3 id="mcp-server-for-oscal">MCP Server for OSCAL</h3>
+<p>Instant OSCAL expertise for your favorite AI agent</p>
+<p>A Model Context Protocol (MCP) server that provides AI assistants (Claude, Cline, Kiro, Claude Code, etc.) with tools to work with NIST's Open Security Controls Assessment Language (OSCAL). Like many early adopters, we needed help implementing OSCAL proofs-of-concept to demonstrate value to business stakeholders. Perhaps due to limited availability of examples in the public domain, we found that most AI agents/LLMs alone produced inconsistent results related to OSCAL. The tools in this MCP server minimized that problem for our use-case and we hope it does the same for you.</p>
+<ul>
+  <li><a href="https://github.com/awslabs/mcp-server-for-oscal" target="_blank" rel="noopener">https://github.com/awslabs/mcp-server-for-oscal</a></li>
+</ul>
+<h2 id="project-status">Project Status</h2>
+<p>To view the latest release of OSCAL check out <a href="https://github.com/usnistgov/OSCAL/releases" target="_blank" rel="noopener">GitHub releases</a>. Each release on that page provides a complete summary of the changes made in each release.</p>
+<p>The changes made in each release are based on the excellent feedback and contributions that are received from the OSCAL community. The NIST OSCAL team is very thankful for all of it.</p>
+<p>Any feedback may be emailed to the NIST OSCAL team at oscal@nist.gov or by <a href="https://github.com/usnistgov/OSCAL/issues" target="_blank" rel="noopener">creating an issue</a> on the GitHub repository.</p>
+<p>Looking forward, the NIST OSCAL team is excited to continue working with the <a href="https://pages.nist.gov/OSCAL/contribute/" target="_blank" rel="noopener">OSCAL community</a> to continue enhancing OSCAL through additional minor releases. Future efforts will include providing a more complete set of documentation for all the OSCAL layers and models, creating more examples, and providing a diverse set of tutorials.</p>
+<p>For additional information on the OSCAL project, please see the NIST’s Cybersecurity Insights blog: <a href="https://www.nist.gov/blogs/cybersecurity-insights/foundation-interoperable-and-portable-security-automation-revealed" target="_blank" rel="noopener"><em>“The Foundation for Interoperable and Portable Security Automation is Revealed in NIST’s OSCAL Project”</em></a> and the <a href="https://pages.nist.gov/OSCAL/" target="_blank" rel="noopener">OSCAL website</a>.</p>
+<p>The NIST team is also maintaining OSCAL content that is updated to the latest OSCAL revision. The <a href="https://github.com/usnistgov/oscal-content/" target="_blank" rel="noopener">OSCAL content repository</a> provides OSCAL examples, in addition to:</p>
+<ul>
+  <li>The <a href="https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-53/rev5" target="_blank" rel="noopener">NIST SP 800-53 revision 5 catalog</a> and the security and privacy <a href="https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-53/rev5" target="_blank" rel="noopener">NIST SP 800-53B baselines</a>.</li>
+  <li>The <a href="https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-53/rev4" target="_blank" rel="noopener">NIST SP 800-53 revision 4 catalog</a> and the <a href="https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-53/rev4" target="_blank" rel="noopener">three NIST SP 800-53 revision 4 baselines</a> - preserved for historic purpose.</li>
+  <li>The <a href="https://github.com/usnistgov/oscal-content/tree/main/nist.gov/CSF/v2.0" target="_blank" rel="noopener">CSF v2.0 catalog</a>.</li>
+  <li>The <a href="https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-171/rev3" target="_blank" rel="noopener">NIST SP 800-171 revision 3 catalog</a>.</li>
+  <li>The <a href="https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-218/ver1" target="_blank" rel="noopener">NIST SP 800-218 version 1 catalog</a>.</li>
+</ul>
+<p>All of this OSCAL content is provided in XML, JSON and YAML formats.</p>
+<p>NIST is also seeking tool developers, vendors, and service providers that would like to implement the OSCAL models in commercial and open-source offerings. NIST is also seeking software and service providers that are willing to work with us to represent control implementation information about their products.</p>
+<p>To provide feedback, to ask questions, or to let us know about an OSCAL implementation you are working on, please email the NIST OSCAL team at oscal@nist.gov. You can also post publicly to the OSCAL development list: oscal-dev@list.nist.gov or <a href="https://github.com/usnistgov/OSCAL/issues" target="_blank" rel="noopener">create an issue</a> on our GitHub repository.</p>
+<p>Please find instructions for joining the OSCAL development and update lists on our <a href="https://pages.nist.gov/OSCAL/contact/" target="_blank" rel="noopener">contacts page</a>. If you have any questions about OSCAL in general or if you would like to get involved in the OSCAL project, please contact us at: oscal@nist.gov or on <a href="https://gitter.im/usnistgov-OSCAL/Lobby" target="_blank" rel="noopener">Gitter</a>.</p>
+<p>Documentation:<br>
+Catalog, Profile, Component, SSP, SAP, SAR, POA&amp;M:<br>
+https://pages.nist.gov/OSCAL/documentation/</p>
+<p>Example:<br>
+Generic examples:<br>
+https://github.com/usnistgov/oscal-content/tree/master/examples<br>
+NIST SP 800-53 R4 and Rev5 catalog and baselines (XML &amp; JSON):<br>
+<a href="https://github.com/usnistgov/oscal-content/tree/master/nist.gov/" target="_blank" rel="noopener">https://github.com/usnistgov/oscal-content/tree/master/nist.gov/</a>SP800-53</p>
+<p>FedRAMP Automation:<br>
+Repository (FedRAMP catalog and baselines (XML &amp; JSON) included) :<br>
+https://github.com/GSA/fedramp-automation<br>
+https://www.fedramp.gov/using-the-fedramp-oscal-resources-and-templates/</p>
+<p>Tools<br>
+OSCAL Java Library:<br>
+https://github.com/usnistgov/liboscal-java</p>
+<p>XSLT Tooling:<br>
+https://github.com/usnistgov/oscal-tools/tree/master/xslt</p>
+<p>OSCAL Kit:<br>
+<a href="https://github.com/docker/oscalkit" target="_blank" rel="noopener">https://github.com/docker/oscalkit</a></p>
+<p>OSCAL GUI:<br>
+<a href="https://github.com/brianrufgsa/OSCAL-GUI" target="_blank" rel="noopener">https://github.com/brianrufgsa/OSCAL-GUI</a></p>
+<p>OMB'S OPAL:<br>
+OSCAL Policy Administration Library (OPAL):<br>
+<a href="https://github.com/EOP-OMB/opal" target="_blank" rel="noopener">https://github.com/EOP-OMB/opal</a></p>
+</main>
+<footer class="sitefoot"><p><a href="/">folie à millions</a> · Mikel Gore</p></footer>
+
+</body>
+</html>

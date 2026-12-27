@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URG: Concept of Operations</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Plotly.js -->
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+    
+    <!-- Custom Config & Palette -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#0F4C81',    // Primary Deep Blue
+                            teal: '#00C9A7',    // Secondary Vibrant Teal
+                            orange: '#FF6B6B',  // Accent Energetic Orange
+                            light: '#F8F9FA',   // Background
+                            dark: '#1F2937',    // Text
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Minimal chart container adjustments */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px; /* Max width constraint */
+            margin-left: auto;
+            margin-right: auto;
+            height: 400px;    /* Default height */
+            max-height: 400px;
+        }
+        @media (max-width: 768px) {
+            .chart-container {
+                height: 300px;
+            }
+        }
+        body {
+            background-color: #F8F9FA;
+            color: #1F2937;
+        }
+    </style>
+    <!-- HTML Comment: Selected Palette: "Brilliant Blues & Energetic Teal" (#0F4C81, #00C9A7, #FF6B6B) -->
+    <!-- HTML Comment: Narrative Plan:
+         1. Introduction/Hero: Define URG and the core mission (Speed to Capability).
+         2. The Problem: Visualize the current inefficiency (40% inheritance limit). Goal: Compare. Visualization: Donut Chart.
+         3. The Solution Architecture: Visual flow of the Anonymization Engine. Goal: Process/Organize. Visualization: CSS Flow Diagram.
+         4. Operational Workflow: Step-by-step user journey. Goal: Organize. Visualization: Vertical Timeline.
+         5. Benefits/Impact: Quantify time savings. Goal: Compare/Change. Visualization: Bar Chart.
+         6. Roadmap: Future phases. Goal: Timeline. Visualization: Horizontal Cards.
+         NO SVG OR MERMAID USED.
+    -->
+</head>
+<body class="font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-brand-blue shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-white text-2xl font-bold tracking-wider">URG</span>
+                    <span class="text-brand-teal ml-2 text-sm font-semibold hidden sm:block">Unified RMF Gateway</span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#problem" class="text-gray-200 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Problem</a>
+                    <a href="#solution" class="text-gray-200 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Solution</a>
+                    <a href="#impact" class="text-gray-200 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Impact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-white shadow-sm border-b-4 border-brand-teal">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-brand-blue mb-4">
+                Accelerating RMF Reciprocity
+            </h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                Transforming the authorization process from a manual, linear effort into a data-driven, automated ecosystem. 
+                Leveraging <strong>DoD Cloud IaC</strong> to move from months to days.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-10">
+                <div class="p-6 bg-brand-light rounded-lg border-l-4 border-brand-orange shadow-md">
+                    <div class="text-4xl font-bold text-brand-blue mb-2">100%</div>
+                    <div class="text-sm text-gray-500 uppercase tracking-wide">Potential Reciprocity</div>
+                </div>
+                <div class="p-6 bg-brand-light rounded-lg border-l-4 border-brand-teal shadow-md">
+                    <div class="text-4xl font-bold text-brand-blue mb-2">Days</div>
+                    <div class="text-sm text-gray-500 uppercase tracking-wide">Target Timeline</div>
+                </div>
+                <div class="p-6 bg-brand-light rounded-lg border-l-4 border-brand-blue shadow-md">
+                    <div class="text-4xl font-bold text-brand-blue mb-2">OPSEC</div>
+                    <div class="text-sm text-gray-500 uppercase tracking-wide">Fully Anonymized</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section: The Current Problem -->
+    <section id="problem" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-brand-blue">The Current Operating Environment</h2>
+                <div class="w-24 h-1 bg-brand-orange mx-auto mt-4 rounded"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <!-- Text Content -->
+                <div>
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">The "Inheritance Gap"</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Currently, standardized tools like <strong>DoD Cloud IaC</strong> provide a massive advantage by deploying mathematically identical environments. However, the current RMF process only allows for approximately <strong>40% control inheritance</strong> from the underlying PaaS/IaaS.
+                    </p>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        This leaves a <strong>60% gap</strong> where ISSOs must manually re-assess controls that are technically identical across thousands of installations. This redundancy creates bottlenecks and delays critical capabilities.
+                    </p>
+                    <div class="bg-white p-4 rounded-lg shadow border-l-4 border-brand-orange mt-6">
+                        <p class="font-bold text-brand-blue">Pain Point:</p>
+                        <p class="text-sm text-gray-600">5,000 identical web servers = 5,000 separate manual assessments.</p>
+                    </div>
+                </div>
+
+                <!-- Visualization: Chart.js Donut -->
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <h4 class="text-lg font-bold text-center text-gray-700 mb-6">Current RMF Workload Distribution</h4>
+                    <!-- Chart Container -->
+                    <div class="chart-container">
+                        <canvas id="inheritanceChart"></canvas>
+                    </div>
+                    <p class="text-center text-xs text-gray-400 mt-4">Source: DoD Enterprise DevSecOps Analysis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: The Solution (Architecture) -->
+    <section id="solution" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-brand-blue">The URG Solution</h2>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
+                    A secure "Middleware Clearing House" that aggregates configuration values while strictly stripping source attribution to maintain OPSEC.
+                </p>
+                <div class="w-24 h-1 bg-brand-teal mx-auto mt-4 rounded"></div>
+            </div>
+
+            <!-- CSS-Based Architecture Diagram (No SVG/Mermaid) -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch relative">
+                
+                <!-- Input Column -->
+                <div class="flex flex-col space-y-4 justify-center">
+                    <div class="p-6 bg-gray-100 rounded-lg border-2 border-gray-300 text-center relative">
+                        <div class="text-3xl mb-2">🏛️</div>
+                        <h4 class="font-bold text-gray-700">Agency A</h4>
+                        <p class="text-xs text-gray-500">eMASS Node</p>
+                        <div class="hidden lg:block absolute -right-6 top-1/2 transform -translate-y-1/2 text-brand-blue text-2xl font-bold">→</div>
+                    </div>
+                    <div class="p-6 bg-gray-100 rounded-lg border-2 border-gray-300 text-center relative">
+                        <div class="text-3xl mb-2">✈️</div>
+                        <h4 class="font-bold text-gray-700">Air Force Base</h4>
+                        <p class="text-xs text-gray-500">eMASS Node</p>
+                        <div class="hidden lg:block absolute -right-6 top-1/2 transform -translate-y-1/2 text-brand-blue text-2xl font-bold">→</div>
+                    </div>
+                    <div class="p-6 bg-gray-100 rounded-lg border-2 border-gray-300 text-center relative">
+                        <div class="text-3xl mb-2">🏭</div>
+                        <h4 class="font-bold text-gray-700">Contractor</h4>
+                        <p class="text-xs text-gray-500">eMASS Node</p>
+                        <div class="hidden lg:block absolute -right-6 top-1/2 transform -translate-y-1/2 text-brand-blue text-2xl font-bold">→</div>
+                    </div>
+                </div>
+
+                <!-- The Core Engine Column -->
+                <div class="flex flex-col justify-center">
+                    <div class="bg-brand-blue text-white rounded-xl shadow-2xl p-8 text-center border-t-8 border-brand-teal relative z-10">
+                        <h3 class="text-2xl font-extrabold mb-2">URG Core</h3>
+                        <p class="text-brand-teal font-semibold mb-6">Anonymization & Reciprocity Engine</p>
+                        
+                        <div class="bg-white/10 rounded p-4 mb-4 text-left">
+                            <h5 class="font-bold text-brand-orange mb-2 text-sm">🔒 Anonymization Layer</h5>
+                            <ul class="text-xs space-y-1 list-disc list-inside text-gray-200">
+                                <li>Strips IPs, FQDNs, Unit Names</li>
+                                <li>Hashes Source IDs</li>
+                                <li>Decouples "Who" from "What"</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-white/10 rounded p-4 text-left">
+                            <h5 class="font-bold text-brand-teal mb-2 text-sm">🧩 Matching Logic</h5>
+                            <ul class="text-xs space-y-1 list-disc list-inside text-gray-200">
+                                <li>Ingests DoD Cloud IaC Hashes</li>
+                                <li>Aggregates Control Values</li>
+                                <li>Calculates Confidence Scores</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Output Column -->
+                <div class="flex flex-col justify-center items-center">
+                    <div class="hidden lg:block text-brand-blue text-4xl font-bold mb-4">↓</div>
+                    <div class="w-full p-6 bg-white border-2 border-brand-teal rounded-lg shadow-lg text-center">
+                        <div class="text-4xl mb-3">📄</div>
+                        <h4 class="font-bold text-gray-800 text-lg">Sanitized Reciprocity Report</h4>
+                        <p class="text-sm text-gray-600 mt-2">
+                            "Identical configuration found in 4,200 active ATOs. Compliance Rate: 99.9%"
+                        </p>
+                        <div class="mt-4 inline-block bg-brand-teal text-white px-4 py-1 rounded-full text-sm font-bold shadow">
+                            Blind Reciprocity
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Operational Workflow -->
+    <section class="py-16 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-brand-blue">Concept of Use: The "Fast Track"</h2>
+                <p class="text-gray-600 mt-2">How an ISSO leverages URG to accelerate authorization.</p>
+            </div>
+
+            <div class="relative">
+                <!-- Vertical Line -->
+                <div class="absolute left-4 md:left-1/2 h-full w-1 bg-gray-300 transform -translate-x-1/2"></div>
+
+                <!-- Step 1 -->
+                <div class="relative mb-8 md:mb-12">
+                    <div class="md:flex items-center justify-between w-full">
+                        <div class="order-1 w-full md:w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-brand-blue shadow-xl w-10 h-10 rounded-full border-4 border-white justify-center absolute left-0 md:left-1/2 transform md:-translate-x-1/2 -translate-y-4 md:translate-y-0">
+                            <span class="text-white font-bold text-xs">1</span>
+                        </div>
+                        <div class="order-1 bg-white rounded-lg shadow-md w-full md:w-5/12 px-6 py-4 ml-12 md:ml-0">
+                            <h3 class="font-bold text-gray-800 text-lg">Initiation & Deployment</h3>
+                            <p class="text-sm text-gray-600 mt-1">ISSO deploys a server using an approved <strong>DoD Cloud IaC</strong> template. This establishes a "Trusted Baseline."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative mb-8 md:mb-12">
+                    <div class="md:flex items-center justify-between w-full">
+                        <div class="order-1 w-full md:w-5/12 px-6 py-4 bg-white rounded-lg shadow-md ml-12 md:ml-0 md:text-right">
+                            <h3 class="font-bold text-gray-800 text-lg">Query URG</h3>
+                            <p class="text-sm text-gray-600 mt-1">Inside eMASS, the ISSO selects "Search URG" and submits the Template Hash or candidate file.</p>
+                        </div>
+                        <div class="z-20 flex items-center order-1 bg-brand-teal shadow-xl w-10 h-10 rounded-full border-4 border-white justify-center absolute left-0 md:left-1/2 transform md:-translate-x-1/2 -translate-y-4 md:translate-y-0">
+                            <span class="text-white font-bold text-xs">2</span>
+                        </div>
+                        <div class="order-1 w-full md:w-5/12"></div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative mb-8 md:mb-12">
+                    <div class="md:flex items-center justify-between w-full">
+                        <div class="order-1 w-full md:w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-brand-orange shadow-xl w-10 h-10 rounded-full border-4 border-white justify-center absolute left-0 md:left-1/2 transform md:-translate-x-1/2 -translate-y-4 md:translate-y-0">
+                            <span class="text-white font-bold text-xs">3</span>
+                        </div>
+                        <div class="order-1 bg-white rounded-lg shadow-md w-full md:w-5/12 px-6 py-4 ml-12 md:ml-0">
+                            <h3 class="font-bold text-gray-800 text-lg">High Confidence Match</h3>
+                            <p class="text-sm text-gray-600 mt-1">URG identifies the IaC signature and matches it against thousands of anonymized, active ATOs.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative">
+                    <div class="md:flex items-center justify-between w-full">
+                        <div class="order-1 w-full md:w-5/12 px-6 py-4 bg-white rounded-lg shadow-md ml-12 md:ml-0 md:text-right border-r-4 border-brand-teal">
+                            <h3 class="font-bold text-gray-800 text-lg">Validation & ATO</h3>
+                            <p class="text-sm text-gray-600 mt-1">The AO reviews the reciprocity report. Seeing 99.9% compliance across the enterprise, the package is fast-tracked.</p>
+                        </div>
+                        <div class="z-20 flex items-center order-1 bg-brand-blue shadow-xl w-10 h-10 rounded-full border-4 border-white justify-center absolute left-0 md:left-1/2 transform md:-translate-x-1/2 -translate-y-4 md:translate-y-0">
+                            <span class="text-white font-bold text-xs">4</span>
+                        </div>
+                        <div class="order-1 w-full md:w-5/12"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Impact & Benefits -->
+    <section id="impact" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                
+                <!-- Chart: Time Savings -->
+                <div class="bg-brand-light p-6 rounded-xl shadow-lg">
+                    <h4 class="text-lg font-bold text-center text-gray-700 mb-6">Authorization Timeline Impact</h4>
+                    <p class="text-sm text-center text-gray-500 mb-4">Comparison of average days to ATO</p>
+                    <div class="chart-container">
+                        <canvas id="impactChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Benefits List -->
+                <div class="flex flex-col justify-center">
+                    <h3 class="text-2xl font-bold text-brand-blue mb-6">Strategic Advantages</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 h-12 w-12 rounded-lg bg-brand-teal text-white flex items-center justify-center text-2xl font-bold">🚀</div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-gray-800">Speed to Capability</h4>
+                                <p class="text-gray-600 text-sm">Reduces package creation and review time from months to days by leveraging pre-validated narratives.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 h-12 w-12 rounded-lg bg-brand-orange text-white flex items-center justify-center text-2xl font-bold">💰</div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-gray-800">Cost Savings</h4>
+                                <p class="text-gray-600 text-sm">Massive reduction in labor hours for ISSOs and SCAs by eliminating redundant manual entry.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 h-12 w-12 rounded-lg bg-brand-blue text-white flex items-center justify-center text-2xl font-bold">🤝</div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-gray-800">Blind Reciprocity</h4>
+                                <p class="text-gray-600 text-sm">Enables trust between agencies without revealing sensitive network topology or needing specific MOUs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Roadmap -->
+    <section class="py-16 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12 text-brand-teal">Implementation Roadmap</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Phase 1 -->
+                <div class="bg-gray-800 p-6 rounded-lg border-t-4 border-gray-500 hover:border-brand-orange transition-colors duration-300">
+                    <div class="text-sm font-bold text-gray-400 uppercase mb-2">Phase 1</div>
+                    <h3 class="text-xl font-bold mb-3">Pilot Program</h3>
+                    <p class="text-sm text-gray-400">Connect DCSA NISP eMASS instances. Normalize contractor data and integrate DoD Cloud IaC hashes.</p>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="bg-gray-800 p-6 rounded-lg border-t-4 border-gray-400 hover:border-brand-orange transition-colors duration-300">
+                    <div class="text-sm font-bold text-gray-400 uppercase mb-2">Phase 2</div>
+                    <h3 class="text-xl font-bold mb-3">Gateway Build</h3>
+                    <p class="text-sm text-gray-400">Develop the API structure and the core Anonymization/Sanitization algorithms.</p>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="bg-gray-800 p-6 rounded-lg border-t-4 border-brand-teal hover:border-brand-orange transition-colors duration-300">
+                    <div class="text-sm font-bold text-brand-teal uppercase mb-2">Phase 3</div>
+                    <h3 class="text-xl font-bold mb-3">Joint Integration</h3>
+                    <p class="text-sm text-gray-400">Connect DISA and Service-level eMASS instances to the central gateway.</p>
+                </div>
+
+                <!-- Phase 4 -->
+                <div class="bg-gray-800 p-6 rounded-lg border-t-4 border-brand-blue hover:border-brand-orange transition-colors duration-300">
+                    <div class="text-sm font-bold text-brand-blue uppercase mb-2">Phase 4</div>
+                    <h3 class="text-xl font-bold mb-3">Full Capability</h3>
+                    <p class="text-sm text-gray-400">AI-driven risk scoring, automated recommendations, and real-time enterprise reciprocity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-blue py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center text-white text-sm opacity-80">
+            <p>© 2025 Unified RMF Gateway (URG) Proposal.</p>
+            <p class="mt-2">UNCLASSIFIED // CONOPS DRAFT</p>
+        </div>
+    </footer>
+
+    <!-- Chart Scripts -->
+    <script>
+        // --- Shared Configurations ---
+        
+        // Palette
+        const palette = {
+            blue: '#0F4C81',
+            teal: '#00C9A7',
+            orange: '#FF6B6B',
+            grey: '#E5E7EB',
+            text: '#1F2937'
+        };
+
+        // Label Wrapping Logic (16 char limit)
+        function formatLabel(str, maxwidth) {
+            if (typeof str !== 'string') return str;
+            if (str.length <= maxwidth) return str;
+            
+            const words = str.split(' ');
+            const lines = [];
+            let currentLine = words[0];
+
+            for (let i = 1; i < words.length; i++) {
+                if (currentLine.length + 1 + words[i].length <= maxwidth) {
+                    currentLine += ' ' + words[i];
+                } else {
+                    lines.push(currentLine);
+                    currentLine = words[i];
+                }
+            }
+            lines.push(currentLine);
+            return lines;
+        }
+
+        // Tooltip Callback for Multiline Labels
+        const tooltipConfig = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            }
+        };
+
+        // --- Chart 1: The Inheritance Gap (Donut) ---
+        // Goal: Inform/Compare (40% vs 60%)
+        const ctxInheritance = document.getElementById('inheritanceChart').getContext('2d');
+        const inheritanceData = {
+            labels: ['Inherited (DoD Cloud IaC)', 'Manual Re-Work (Redundant)'],
+            datasets: [{
+                data: [40, 60],
+                backgroundColor: [palette.teal, palette.orange],
+                hoverOffset: 4
+            }]
+        };
+        
+        // Process labels
+        const processedInheritanceLabels = inheritanceData.labels.map(l => formatLabel(l, 16));
+        inheritanceData.labels = processedInheritanceLabels;
+
+        new Chart(ctxInheritance, {
+            type: 'doughnut',
+            data: inheritanceData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    tooltip: tooltipConfig,
+                    legend: {
+                        position: 'bottom',
+                        labels: { font: { size: 12 } }
+                    },
+                    title: {
+                        display: true,
+                        text: 'Control Inheritance Efficiency'
+                    }
+                }
+            }
+        });
+
+        // --- Chart 2: Impact Analysis (Bar) ---
+        // Goal: Change/Compare (Months vs Days)
+        const ctxImpact = document.getElementById('impactChart').getContext('2d');
+        const impactData = {
+            labels: ['Current Linear Process', 'URG Automated Process'],
+            datasets: [{
+                label: 'Days to Authorization (Estimated)',
+                data: [180, 14], // Estimating 6 months vs 2 weeks
+                backgroundColor: [palette.orange, palette.teal],
+                borderColor: [palette.orange, palette.teal],
+                borderWidth: 1
+            }]
+        };
+
+        // Process labels
+        const processedImpactLabels = impactData.labels.map(l => formatLabel(l, 16));
+        impactData.labels = processedImpactLabels;
+
+        new Chart(ctxImpact, {
+            type: 'bar',
+            data: impactData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: { display: true, text: 'Days' }
+                    }
+                },
+                plugins: {
+                    tooltip: tooltipConfig,
+                    legend: { display: false },
+                    title: {
+                        display: true,
+                        text: 'Time to ATO Reduction'
+                    }
+                }
+            }
+        });
+
+    </script>
+<script>(function(){function h(){parent.postMessage({infographic:document.body.scrollHeight},"*")}addEventListener("load",h);new ResizeObserver(h).observe(document.body)})()</script>
+</body>
+</html>
