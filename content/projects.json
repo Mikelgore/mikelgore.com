@@ -6,7 +6,8 @@
       "kind": "Local · four models",
       "title": "Roundtable",
       "body": "Claude, ChatGPT, Gemini, and Meta each answer the same question independently — then cross-examine one another before a synthesis. Agreement is cheap; watching where they disagree is the point.",
-      "nolink": "runs locally — no public link"
+      "link_label": "View the repo ↗",
+      "link_url": "https://github.com/Mikelgore/Roundtable"
     },
     {
       "kind": "Integration tracker",
